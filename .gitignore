@@ -3,8 +3,8 @@ raw/
 recon/
 
 # Media is committed to the repo so a clone is immediately usable.
-# Images (~117 MB) are normal Git objects.
-# Audio (~2.3 GB) is stored via Git LFS - see .gitattributes.
+# Images (~117 MB) and audio (~2.28 GB) are normal Git objects: GitHub's 100 MB
+# limit applies per file, and the largest audio file here is 3.2 MB.
 *.mp3
 !media/**/*.mp3
 
