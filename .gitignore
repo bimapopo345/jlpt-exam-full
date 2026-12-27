@@ -1,0 +1,29 @@
+# Raw scraped HTML (regenerable, large)
+raw/
+recon/
+
+# Media binary assets (regenerable via tools/fetch_media.py)
+media/
+*.m4a
+*.mp3
+*.jpg
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp
+*.part
+*.tmp
+*.log

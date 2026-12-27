@@ -1,0 +1,583 @@
+{
+ "level": "N2",
+ "exams": 32,
+ "questions": 3334,
+ "turns": {
+  "201007": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2010,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201012": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2010,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201107": {
+   "questions": 106,
+   "answered": 106,
+   "year": 2011,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 31
+   },
+   "media_missing": 1
+  },
+  "201112": {
+   "questions": 106,
+   "answered": 106,
+   "year": 2011,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 31
+   },
+   "media_missing": 1
+  },
+  "201207": {
+   "questions": 106,
+   "answered": 106,
+   "year": 2012,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 31
+   },
+   "media_missing": 1
+  },
+  "201212": {
+   "questions": 106,
+   "answered": 106,
+   "year": 2012,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 31
+   },
+   "media_missing": 1
+  },
+  "201307": {
+   "questions": 106,
+   "answered": 106,
+   "year": 2013,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 31
+   },
+   "media_missing": 1
+  },
+  "201312": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2013,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201407": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2014,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201412": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2014,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201507": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2015,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201512": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2015,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201607": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2016,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201612": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2016,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201707": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2017,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201712": {
+   "questions": 107,
+   "answered": 107,
+   "year": 2017,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 32
+   },
+   "media_missing": 1
+  },
+  "201807": {
+   "questions": 105,
+   "answered": 105,
+   "year": 2018,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 17,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "201812": {
+   "questions": 103,
+   "answered": 103,
+   "year": 2018,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "201907": {
+   "questions": 103,
+   "answered": 103,
+   "year": 2019,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 24,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "201912": {
+   "questions": 102,
+   "answered": 102,
+   "year": 2019,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 23,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202012": {
+   "questions": 102,
+   "answered": 102,
+   "year": 2020,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 23,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202107": {
+   "questions": 102,
+   "answered": 102,
+   "year": 2021,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 23,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202112": {
+   "questions": 101,
+   "answered": 101,
+   "year": 2021,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 4,
+    "kanji_writing": 6,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 22,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202207": {
+   "questions": 101,
+   "answered": 101,
+   "year": 2022,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 22,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202212": {
+   "questions": 101,
+   "answered": 101,
+   "year": 2022,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 22,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202307": {
+   "questions": 101,
+   "answered": 101,
+   "year": 2023,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 22,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 2
+  },
+  "202312": {
+   "questions": 101,
+   "answered": 101,
+   "year": 2023,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 22,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202407": {
+   "questions": 101,
+   "answered": 101,
+   "year": 2024,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 22,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202412": {
+   "questions": 101,
+   "answered": 101,
+   "year": 2024,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 22,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202507": {
+   "questions": 101,
+   "answered": 101,
+   "year": 2025,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 22,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202512": {
+   "questions": 101,
+   "answered": 101,
+   "year": 2025,
+   "month": 12,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 22,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  },
+  "202607": {
+   "questions": 101,
+   "answered": 101,
+   "year": 2026,
+   "month": 7,
+   "categories": {
+    "kanji_reading": 5,
+    "kanji_writing": 5,
+    "goi": 15,
+    "goi_meaning": 5,
+    "bunpou_fill": 12,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 22,
+    "bunpou": 2,
+    "choukai": 30
+   },
+   "media_missing": 1
+  }
+ }
+}

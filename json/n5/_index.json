@@ -1,0 +1,55 @@
+{
+ "level": "N5",
+ "exams": 4,
+ "questions": 316,
+ "turns": {
+  "201107": {
+   "questions": 91,
+   "answered": 91,
+   "year": 2011,
+   "month": 7,
+   "categories": {
+    "goi": 35,
+    "bunpou": 32,
+    "choukai": 24
+   },
+   "media_missing": 0
+  },
+  "201612": {
+   "questions": 91,
+   "answered": 91,
+   "year": 2016,
+   "month": 12,
+   "categories": {
+    "goi": 35,
+    "bunpou": 32,
+    "choukai": 24
+   },
+   "media_missing": 0
+  },
+  "202507": {
+   "questions": 67,
+   "answered": 67,
+   "year": 2025,
+   "month": 7,
+   "categories": {
+    "goi": 21,
+    "bunpou": 22,
+    "choukai": 24
+   },
+   "media_missing": 0
+  },
+  "202512": {
+   "questions": 67,
+   "answered": 67,
+   "year": 2025,
+   "month": 12,
+   "categories": {
+    "goi": 21,
+    "bunpou": 22,
+    "choukai": 24
+   },
+   "media_missing": 0
+  }
+ }
+}

@@ -1,0 +1,6518 @@
+{
+ "level": "N5",
+ "turn": "202507",
+ "year": 2025,
+ "month": 7,
+ "source": "https://testjlpt.com/en/jlpt-n5-test-202507/",
+ "sections": [
+  {
+   "key": "moji_goi",
+   "label_jp": "文字・語彙",
+   "label_en": "Vocabulary",
+   "count": 21,
+   "mondai_groups": [
+    {
+     "mondai": null,
+     "title": "",
+     "questions": [
+      {
+       "q_no": 1,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "1リーさんの 前(まえ)に いる ひとが たなかさん です。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "よこ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "まえ",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 3,
+         "text": "となり",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "うしろ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 2,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "2はやしさんも 飲(の)んで ください。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "ならんで",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "えらんで",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "のんで",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 4,
+         "text": "やすんで",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 3,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "3いま 店(みせ)の ちかくに います。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "みせ",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 2,
+         "text": "えき",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "うち",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "もん",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 4,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "4天気(てんき)が いいですね。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "てんき",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 2,
+         "text": "げんき",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "でんき",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "けんき",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 5,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "5さとうさんは とうきょうで 生(う)まれました。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "すまれました",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "おまれました",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "つまれました",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "うまれました",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 6,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "6これが いちばん 古(ふる)いです。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "おもい",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "ふるい",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 3,
+         "text": "ひくい",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "ながい",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 7,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "7四月(しがつ)に けっこん しました。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "よげつ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "よがつ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "しげつ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "しがつ",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 8,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "8はなの しゃしんを もらいました。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "川(かわ)",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "花(はな)",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 3,
+         "text": "山(やま)",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "空(そら)",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 9,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "9けさは しんぶんを よみませんでした。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "親聞",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "新聞(しんぶん)",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 3,
+         "text": "新分",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "親分(おやぶん)",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 10,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "10いま きたぐち にいます。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "北口(きたぐち)",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 2,
+         "text": "南口(みなみぐち)",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "東口(ひがしぐち)",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "西口(にしぐち)",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 11,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "11もういちど たって ください。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "位って",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "言(い)って",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "立(た)って",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 4,
+         "text": "信って",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 12,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "12それは ろくせんえんです。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "八万円(はちまんえん)",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "八千円(はっせんえん)",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "六万円(ろくまんえん)",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "六千円(ろくせんえん)",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 13,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "13あかちゃんが ねて いますから、ちいさな（ こえ ）で はなして ください。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "こえ",
+         "translations": [],
+         "correct": true,
+         "points": 2
+        },
+        {
+         "value": 2,
+         "text": "うた",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "くち",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "ことば",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 14,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "14これは ははの（ たいせつな ）とけいです。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "じょうずな",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "へたな",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "たいへんな",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "たいせつな",
+         "translations": [],
+         "correct": true,
+         "points": 2
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 15,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "15この りょうりは、バターを 20（ グラム ）つかいます。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "メートル",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "グラム",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 3,
+         "text": "ドル",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "ユーロ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 16,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "16さいふを わすれましたから、かいものの とき、（ こまりました ）。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "こまりました",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 2,
+         "text": "まちがえました",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "おぼえました",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "しまりました",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 17,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "17びょういんは、この みちを（ まっすぐ ）いって ください。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "よく",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "だんだん",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "まっすぐ",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 4,
+         "text": "すぐ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 18,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "18そこに ざっしが 2（ さつ ）あります。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "ほん",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "まい",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "さつ",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 4,
+         "text": "はい",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 19,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "19くだものは どこに ありますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "クッキーや チョコレートは どこに ありますか。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "りんごや みかんは どこに ありますか。",
+         "translations": [],
+         "correct": true,
+         "points": 4
+        },
+        {
+         "value": 3,
+         "text": "コーヒーや こうちゃは どこに ありますか。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "そばや うどんは どこに ありますか。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 20,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "20この こうえんは ひろいですね。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "この こうえんは ちいさいですね。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "この こうえんは おおきいですね。",
+         "translations": [],
+         "correct": true,
+         "points": 4
+        },
+        {
+         "value": 3,
+         "text": "この こうえんは きれいですね。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "この こうえんは しずかですね。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 21,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "moji_goi",
+       "stem": "21わたしは まいあさ さんぽして います。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "わたしは まいあさ あるいて います。",
+         "translations": [],
+         "correct": true,
+         "points": 4
+        },
+        {
+         "value": 2,
+         "text": "わたしは まいあさ およいで います。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "わたしは まいあさ はしって います。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "わたしは まいあさ はたらいて います。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q_no": 1,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "1リーさんの 前(まえ)に いる ひとが たなかさん です。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "よこ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "まえ",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 3,
+       "text": "となり",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "うしろ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 2,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "2はやしさんも 飲(の)んで ください。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "ならんで",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "えらんで",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "のんで",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 4,
+       "text": "やすんで",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 3,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "3いま 店(みせ)の ちかくに います。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "みせ",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 2,
+       "text": "えき",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "うち",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "もん",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 4,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "4天気(てんき)が いいですね。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "てんき",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 2,
+       "text": "げんき",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "でんき",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "けんき",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 5,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "5さとうさんは とうきょうで 生(う)まれました。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "すまれました",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "おまれました",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "つまれました",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "うまれました",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 6,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "6これが いちばん 古(ふる)いです。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "おもい",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "ふるい",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 3,
+       "text": "ひくい",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "ながい",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 7,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "7四月(しがつ)に けっこん しました。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "よげつ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "よがつ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "しげつ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "しがつ",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 8,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "8はなの しゃしんを もらいました。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "川(かわ)",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "花(はな)",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 3,
+       "text": "山(やま)",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "空(そら)",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 9,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "9けさは しんぶんを よみませんでした。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "親聞",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "新聞(しんぶん)",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 3,
+       "text": "新分",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "親分(おやぶん)",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 10,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "10いま きたぐち にいます。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "北口(きたぐち)",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 2,
+       "text": "南口(みなみぐち)",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "東口(ひがしぐち)",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "西口(にしぐち)",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 11,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "11もういちど たって ください。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "位って",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "言(い)って",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "立(た)って",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 4,
+       "text": "信って",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 12,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "12それは ろくせんえんです。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "八万円(はちまんえん)",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "八千円(はっせんえん)",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "六万円(ろくまんえん)",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "六千円(ろくせんえん)",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 13,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "13あかちゃんが ねて いますから、ちいさな（ こえ ）で はなして ください。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "こえ",
+       "translations": [],
+       "correct": true,
+       "points": 2
+      },
+      {
+       "value": 2,
+       "text": "うた",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "くち",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "ことば",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 14,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "14これは ははの（ たいせつな ）とけいです。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "じょうずな",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "へたな",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "たいへんな",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "たいせつな",
+       "translations": [],
+       "correct": true,
+       "points": 2
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 15,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "15この りょうりは、バターを 20（ グラム ）つかいます。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "メートル",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "グラム",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 3,
+       "text": "ドル",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "ユーロ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 16,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "16さいふを わすれましたから、かいものの とき、（ こまりました ）。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "こまりました",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 2,
+       "text": "まちがえました",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "おぼえました",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "しまりました",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 17,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "17びょういんは、この みちを（ まっすぐ ）いって ください。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "よく",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "だんだん",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "まっすぐ",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 4,
+       "text": "すぐ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 18,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "18そこに ざっしが 2（ さつ ）あります。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "ほん",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "まい",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "さつ",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 4,
+       "text": "はい",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 19,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "19くだものは どこに ありますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "クッキーや チョコレートは どこに ありますか。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "りんごや みかんは どこに ありますか。",
+       "translations": [],
+       "correct": true,
+       "points": 4
+      },
+      {
+       "value": 3,
+       "text": "コーヒーや こうちゃは どこに ありますか。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "そばや うどんは どこに ありますか。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 20,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "20この こうえんは ひろいですね。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "この こうえんは ちいさいですね。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "この こうえんは おおきいですね。",
+       "translations": [],
+       "correct": true,
+       "points": 4
+      },
+      {
+       "value": 3,
+       "text": "この こうえんは きれいですね。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "この こうえんは しずかですね。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    },
+    {
+     "q_no": 21,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "moji_goi",
+     "stem": "21わたしは まいあさ さんぽして います。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "わたしは まいあさ あるいて います。",
+       "translations": [],
+       "correct": true,
+       "points": 4
+      },
+      {
+       "value": 2,
+       "text": "わたしは まいあさ およいで います。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "わたしは まいあさ はしって います。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "わたしは まいあさ はたらいて います。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "goi"
+    }
+   ],
+   "categories": {
+    "goi": 21
+   }
+  },
+  {
+   "key": "bunpou_dokkai",
+   "label_jp": "文法・読解",
+   "label_en": "Grammar & Reading",
+   "count": 22,
+   "mondai_groups": [
+    {
+     "mondai": null,
+     "title": "",
+     "questions": [
+      {
+       "q_no": 1,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "1毎日まいにち 私わたしは 1時間じかん（ ぐらい ）さんぽします。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "が",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "に",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "ごろ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "ぐらい",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 2,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "2この 電車でんしゃは 10時じに 花川はなかわ駅えき（ に ）着つきます。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "で",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "が",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "に",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 4,
+         "text": "を",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 3,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "3みかんや りんご（ など ）の くだものが 好すきです。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "も",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "と",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "か",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "など",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 4,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "4私わたしの 兄あには 大学生だいがくせい（ で ）、京都きょうとに 住すんで います。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "で",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 2,
+         "text": "に",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "か",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "の",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 5,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "5中田なかた「山川やまかわさん、あした 私わたしと 林はやしさんは プールに 行いきます。山川やまかわさん（ も ）行いきませんか。」\n山川やまかわ「はい。行いきたいです。」",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "と",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "も",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 3,
+         "text": "で",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "に",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 6,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "6A「この 本ほんを 読よみましたか。」\nB「いいえ、（ まだ ）です。」",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "あまり",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "よく",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "まだ",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 4,
+         "text": "もう",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 7,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "7（デパートで）\n田中たなか「その ぼうしは いくらですか。」\n店みせの人ひと「6,000円えんです。」\n田中たなか「じゃあ、あの（ 青あおいの ）は いくらですか。」",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "青あおい",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "青あおいの",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 3,
+         "text": "青あおかった",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "青あおかったの",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 8,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "8私わたしは 子こどもの とき、ぎゅうにゅうが（ きらい ）でした。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "きらい",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 2,
+         "text": "きらいな",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "きらいだ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "きらいだった",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 9,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "9（会社かいしゃで）\nA「暑あついですね。」\nB「そうですね。エアコンを（ つけましょうか ）。」\nA「あ、おねがいします。ありがとうございます。」",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "つけないでください",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "つけませんでした",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "つけましょうか",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 4,
+         "text": "つけましたか",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 10,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "10そふの 家いえの にわ に 大おおきい ★ ★さくらの木き が あります。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "さくらの木き",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 2,
+         "text": "大おおきい",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "が",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "に",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 11,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "11私わたしは まいばん りょうりを します。 きのう の ★ ★夜よる は カレーを 作つくりました。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "は",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "の",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "きのう",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "夜よる",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 12,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "12弟おとうとは、私わたし が あげた ★ ★ぼうし を いつも かぶっています。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "ぼうし",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 2,
+         "text": "が",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "あげた",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "を",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 13,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "13としょかんに かさを わすれた から じゅぎょうの ★ ★あとで とりに 行いきます。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "から",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "あとで",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 3,
+         "text": "じゅぎょうの",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "とりに",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 14,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "りゅうがくせいの グスマンさんと タンさんは さくぶんを 書かいて、クラスの みんなの 前まえで 読よみました。\n（1）\nグスマンさんの さくぶん\n先週せんしゅうの 土曜日どようびは、朝あさ 10時じから 12時じまで 日本人にほんじんの ともだちと サッカーを しました。14それから、みんなで 昼ひるごはんを 食たべました。昼ひるごはんを 食たべながら、いろいろ 話はなして、たくさん わらいました。とても 15楽たのしかったです。\n（2）\nタンさんの さくぶん\n先週せんしゅうの 土曜日どようびと 日曜日にちようびに 東京とうきょうに 行いきました。東京とうきょうに 住すんで いるともだち 16に 会いに 行いきました。東京とうきょうで 私わたしたちは 買かい物ものを したり、ゆうめいな たてものや はしを 見みたり しました。\n来月らいげつは ともだちが 私わたしの 家いえに 17来きます。いっしょに いろいろな ところへ 出でかけたいです。\n14",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "それから",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 2,
+         "text": "でも",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "もっと",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "もう",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 15,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "りゅうがくせいの グスマンさんと タンさんは さくぶんを 書かいて、クラスの みんなの 前まえで 読よみました。\n（1）\nグスマンさんの さくぶん\n先週せんしゅうの 土曜日どようびは、朝あさ 10時じから 12時じまで 日本人にほんじんの ともだちと サッカーを しました。14それから、みんなで 昼ひるごはんを 食たべました。昼ひるごはんを 食たべながら、いろいろ 話はなして、たくさん わらいました。とても 15楽たのしかったです。\n（2）\nタンさんの さくぶん\n先週せんしゅうの 土曜日どようびと 日曜日にちようびに 東京とうきょうに 行いきました。東京とうきょうに 住すんで いるともだち 16に 会いに 行いきました。東京とうきょうで 私わたしたちは 買かい物ものを したり、ゆうめいな たてものや はしを 見みたり しました。\n来月らいげつは ともだちが 私わたしの 家いえに 17来きます。いっしょに いろいろな ところへ 出でかけたいです。\n15",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "楽たのしいですか",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "楽たのしかったですか",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "楽たのしいです",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "楽たのしかったです",
+         "translations": [],
+         "correct": true,
+         "points": 4
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 16,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "りゅうがくせいの グスマンさんと タンさんは さくぶんを 書かいて、クラスの みんなの 前まえで 読よみました。\n（1）\nグスマンさんの さくぶん\n先週せんしゅうの 土曜日どようびは、朝あさ 10時じから 12時じまで 日本人にほんじんの ともだちと サッカーを しました。14それから、みんなで 昼ひるごはんを 食たべました。昼ひるごはんを 食たべながら、いろいろ 話はなして、たくさん わらいました。とても 15楽たのしかったです。\n（2）\nタンさんの さくぶん\n先週せんしゅうの 土曜日どようびと 日曜日にちようびに 東京とうきょうに 行いきました。東京とうきょうに 住すんで いるともだち 16に 会いに 行いきました。東京とうきょうで 私わたしたちは 買かい物ものを したり、ゆうめいな たてものや はしを 見みたり しました。\n来月らいげつは ともだちが 私わたしの 家いえに 17来きます。いっしょに いろいろな ところへ 出でかけたいです。\n16",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "は",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "も",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "に",
+         "translations": [],
+         "correct": true,
+         "points": 4
+        },
+        {
+         "value": 4,
+         "text": "より",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 17,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "bunpou",
+       "stem": "りゅうがくせいの グスマンさんと タンさんは さくぶんを 書かいて、クラスの みんなの 前まえで 読よみました。\n（1）\nグスマンさんの さくぶん\n先週せんしゅうの 土曜日どようびは、朝あさ 10時じから 12時じまで 日本人にほんじんの ともだちと サッカーを しました。14それから、みんなで 昼ひるごはんを 食たべました。昼ひるごはんを 食たべながら、いろいろ 話はなして、たくさん わらいました。とても 15楽たのしかったです。\n（2）\nタンさんの さくぶん\n先週せんしゅうの 土曜日どようびと 日曜日にちようびに 東京とうきょうに 行いきました。東京とうきょうに 住すんで いるともだち 16に 会いに 行いきました。東京とうきょうで 私わたしたちは 買かい物ものを したり、ゆうめいな たてものや はしを 見みたり しました。\n来月らいげつは ともだちが 私わたしの 家いえに 17来きます。いっしょに いろいろな ところへ 出でかけたいです。\n17",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "来くるからです",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "来きます",
+         "translations": [],
+         "correct": true,
+         "points": 4
+        },
+        {
+         "value": 3,
+         "text": "来こないからです",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "来きません",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 18,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "dokkai",
+       "stem": "（1）（日本語にほんご学校がっこうで）学生がくせいが この 紙かみを 見みました。\n～じてんしゃはいりませんか～\nじてんしゃを あげます。2年ねん前まえに 買かった じてんしゃです。私わたしの 家いえは 学校がっこうの 近ちかくですから、とりに 来きて ください。\nほしい人ひとは 電話でんわを してください。\nヤン・タイゲン（012-345-6789）\n18ヤンさんは、どんな 人ひとに 「電話でんわを してください。」と 言いって いますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "だれかに じてんしゃを あげたい 人ひと",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2年ねん前まえに じてんしゃを 買かった 人ひと",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "学校がっこうの 近ちかくに 住すみたい 人ひと",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "ヤンさんに じてんしゃを もらいたい 人ひと",
+         "translations": [],
+         "correct": true,
+         "points": 8
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 19,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "dokkai",
+       "stem": "（2）\n私わたしの 町まちには 魚屋さかなやが 二ふたつ あります。本屋ほんやの となりの 店みせは おいしい 魚さかなが 多おおいですが、高たかいです。駅えきの 前まえの 店みせは 安やすいですが、あまり おいしく ありません。今日きょうは おいしい 魚さかなが 買かい たいですから、（ ）。\n19（ ）の 中なかに 入はいる 文ぶんは どれですか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "本屋ほんやの となりの 店みせに 行いきます。",
+         "translations": [],
+         "correct": true,
+         "points": 8
+        },
+        {
+         "value": 2,
+         "text": "駅えきの 前まえの 店みせに 行いきます。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "二ふたつの 店みせに 行いきます。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "魚屋さかなやに 行いきません。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 20,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "dokkai",
+       "stem": "マルタさんは 先月せんげつまで レストラン「花はな」で はたらいて いました。これは、マルタさんが レストラン「花はな」の みなさんに 書かいた 手紙てがみです。\n「花はな」の みなさんへ\nこんにちは。\n日本にほんでは さくらが さいていますか。わたしが 国くにに 帰かえって から もう 2週間しゅうかんです。\nみなさん、2年間ねんかん ありがとうございました。わたしは 日本にほんで とても 楽たのしかったです。みなさんと いっしょに はたらいて、いろいろな ことを べんきょうしました。\n来月らいげつからは 国くにの パークホテルの レストランで はたらきます。そして、9月がつに けっこんします。けっこん パーティーは パークホテルで します。\nそれでは また 手紙てがみを 書かきますね。少すこし 遠とおいですが、わたしの 国くにへも あそびに 来きて ください。\nみなさん、ほんとうに ありがとうございました。\n4月がつ15日にち\nマルタ\n20手紙てがみを 書かいた 後あと、マルタさんは どうしますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "2週間しゅうかん後ごに 国くにへ 帰かえります。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2年間ねんかん レストラン「花はな」で はたらきます。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "5月がつから パークホテルで しごとを します。",
+         "translations": [],
+         "correct": true,
+         "points": 9
+        },
+        {
+         "value": 4,
+         "text": "9月がつに 日本にほんで けっこん パーティーを します。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 21,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "dokkai",
+       "stem": "マルタさんは 先月せんげつまで レストラン「花はな」で はたらいて いました。これは、マルタさんが レストラン「花はな」の みなさんに 書かいた 手紙てがみです。\n「花はな」の みなさんへ\nこんにちは。\n日本にほんでは さくらが さいていますか。わたしが 国くにに 帰かえって から もう 2週間しゅうかんです。\nみなさん、2年間ねんかん ありがとうございました。わたしは 日本にほんで とても 楽たのしかったです。みなさんと いっしょに はたらいて、いろいろな ことを べんきょうしました。\n来月らいげつからは 国くにの パークホテルの レストランで はたらきます。そして、9月がつに けっこんします。けっこん パーティーは パークホテルで します。\nそれでは また 手紙てがみを 書かきますね。少すこし 遠とおいですが、わたしの 国くにへも あそびに 来きて ください。\nみなさん、ほんとうに ありがとうございました。\n4月がつ15日にち\nマルタ\n21この 手紙てがみで マルタさんは 何なにが いちばん 言いいたいですか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "みなさん お帰かえりなさい。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "いろいろ ありがとうございました。",
+         "translations": [],
+         "correct": true,
+         "points": 9
+        },
+        {
+         "value": 3,
+         "text": "けっこん おめでとうございます。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "パーティーに 来きてください。",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 22,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "dokkai",
+       "stem": "高田たかだ りょうり きょうしつ\n10月がつの クラス\n秋あきの やさいを 使つかった りょうりや あまくて おいしい おかしを 作つくりませんか。\n①とり肉にくと 秋あきの やさいを 使つかった カレー\n4日よっか（水すい）・12日にち（木もく） 10時じ～12時じ 1,500円えん\n②秋あきの やさいを 使つかった スパゲティ\n5日いつか（木もく）・21日にち（土ど） 10時じ～12時じ 1,200円えん\n③こうちゃの クッキーと チョコレートの アイスクリーム\n13日にち（金きん）・19日にち（木もく） 14時じ～16時じ 1,500円えん\n④秋あきの やさいを 使つかった うどん\n16日にち（月げつ）・26日にち（木もく） 14時じ～16時じ 1,200円えん\n同おなじ クラスが 2回かい あります。どちらか 1回かい 来きて ください。\n高田たかだ りょうり きょうしつ\n電話でんわ：01-2345-6789（月曜日げつようび～土曜日どようび 9時じ～17時じ）\n22ジスさんは、木曜日もくようびの 午後ごごに りょうりを 習ならいたいです。やさいを 使つかった りょうりが いいです。どの クラスの 何日なんにちに 行いきますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "①の 12日にち",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "②の 5日いつか",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "③の 19日にち",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "④の 26日にち",
+         "translations": [],
+         "correct": true,
+         "points": 10
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [],
+       "script": null,
+       "script_translations": []
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q_no": 1,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "1毎日まいにち 私わたしは 1時間じかん（ ぐらい ）さんぽします。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "が",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "に",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "ごろ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "ぐらい",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 2,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "2この 電車でんしゃは 10時じに 花川はなかわ駅えき（ に ）着つきます。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "で",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "が",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "に",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 4,
+       "text": "を",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 3,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "3みかんや りんご（ など ）の くだものが 好すきです。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "も",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "と",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "か",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "など",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 4,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "4私わたしの 兄あには 大学生だいがくせい（ で ）、京都きょうとに 住すんで います。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "で",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 2,
+       "text": "に",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "か",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "の",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 5,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "5中田なかた「山川やまかわさん、あした 私わたしと 林はやしさんは プールに 行いきます。山川やまかわさん（ も ）行いきませんか。」\n山川やまかわ「はい。行いきたいです。」",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "と",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "も",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 3,
+       "text": "で",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "に",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 6,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "6A「この 本ほんを 読よみましたか。」\nB「いいえ、（ まだ ）です。」",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "あまり",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "よく",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "まだ",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 4,
+       "text": "もう",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 7,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "7（デパートで）\n田中たなか「その ぼうしは いくらですか。」\n店みせの人ひと「6,000円えんです。」\n田中たなか「じゃあ、あの（ 青あおいの ）は いくらですか。」",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "青あおい",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "青あおいの",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 3,
+       "text": "青あおかった",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "青あおかったの",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 8,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "8私わたしは 子こどもの とき、ぎゅうにゅうが（ きらい ）でした。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "きらい",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 2,
+       "text": "きらいな",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "きらいだ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "きらいだった",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 9,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "9（会社かいしゃで）\nA「暑あついですね。」\nB「そうですね。エアコンを（ つけましょうか ）。」\nA「あ、おねがいします。ありがとうございます。」",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "つけないでください",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "つけませんでした",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "つけましょうか",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 4,
+       "text": "つけましたか",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 10,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "10そふの 家いえの にわ に 大おおきい ★ ★さくらの木き が あります。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "さくらの木き",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 2,
+       "text": "大おおきい",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "が",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "に",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 11,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "11私わたしは まいばん りょうりを します。 きのう の ★ ★夜よる は カレーを 作つくりました。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "は",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "の",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "きのう",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "夜よる",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 12,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "12弟おとうとは、私わたし が あげた ★ ★ぼうし を いつも かぶっています。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "ぼうし",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 2,
+       "text": "が",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "あげた",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "を",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 13,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "13としょかんに かさを わすれた から じゅぎょうの ★ ★あとで とりに 行いきます。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "から",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "あとで",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 3,
+       "text": "じゅぎょうの",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "とりに",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 14,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "りゅうがくせいの グスマンさんと タンさんは さくぶんを 書かいて、クラスの みんなの 前まえで 読よみました。\n（1）\nグスマンさんの さくぶん\n先週せんしゅうの 土曜日どようびは、朝あさ 10時じから 12時じまで 日本人にほんじんの ともだちと サッカーを しました。14それから、みんなで 昼ひるごはんを 食たべました。昼ひるごはんを 食たべながら、いろいろ 話はなして、たくさん わらいました。とても 15楽たのしかったです。\n（2）\nタンさんの さくぶん\n先週せんしゅうの 土曜日どようびと 日曜日にちようびに 東京とうきょうに 行いきました。東京とうきょうに 住すんで いるともだち 16に 会いに 行いきました。東京とうきょうで 私わたしたちは 買かい物ものを したり、ゆうめいな たてものや はしを 見みたり しました。\n来月らいげつは ともだちが 私わたしの 家いえに 17来きます。いっしょに いろいろな ところへ 出でかけたいです。\n14",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "それから",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 2,
+       "text": "でも",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "もっと",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "もう",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 15,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "りゅうがくせいの グスマンさんと タンさんは さくぶんを 書かいて、クラスの みんなの 前まえで 読よみました。\n（1）\nグスマンさんの さくぶん\n先週せんしゅうの 土曜日どようびは、朝あさ 10時じから 12時じまで 日本人にほんじんの ともだちと サッカーを しました。14それから、みんなで 昼ひるごはんを 食たべました。昼ひるごはんを 食たべながら、いろいろ 話はなして、たくさん わらいました。とても 15楽たのしかったです。\n（2）\nタンさんの さくぶん\n先週せんしゅうの 土曜日どようびと 日曜日にちようびに 東京とうきょうに 行いきました。東京とうきょうに 住すんで いるともだち 16に 会いに 行いきました。東京とうきょうで 私わたしたちは 買かい物ものを したり、ゆうめいな たてものや はしを 見みたり しました。\n来月らいげつは ともだちが 私わたしの 家いえに 17来きます。いっしょに いろいろな ところへ 出でかけたいです。\n15",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "楽たのしいですか",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "楽たのしかったですか",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "楽たのしいです",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "楽たのしかったです",
+       "translations": [],
+       "correct": true,
+       "points": 4
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 16,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "りゅうがくせいの グスマンさんと タンさんは さくぶんを 書かいて、クラスの みんなの 前まえで 読よみました。\n（1）\nグスマンさんの さくぶん\n先週せんしゅうの 土曜日どようびは、朝あさ 10時じから 12時じまで 日本人にほんじんの ともだちと サッカーを しました。14それから、みんなで 昼ひるごはんを 食たべました。昼ひるごはんを 食たべながら、いろいろ 話はなして、たくさん わらいました。とても 15楽たのしかったです。\n（2）\nタンさんの さくぶん\n先週せんしゅうの 土曜日どようびと 日曜日にちようびに 東京とうきょうに 行いきました。東京とうきょうに 住すんで いるともだち 16に 会いに 行いきました。東京とうきょうで 私わたしたちは 買かい物ものを したり、ゆうめいな たてものや はしを 見みたり しました。\n来月らいげつは ともだちが 私わたしの 家いえに 17来きます。いっしょに いろいろな ところへ 出でかけたいです。\n16",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "は",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "も",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "に",
+       "translations": [],
+       "correct": true,
+       "points": 4
+      },
+      {
+       "value": 4,
+       "text": "より",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 17,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "bunpou",
+     "stem": "りゅうがくせいの グスマンさんと タンさんは さくぶんを 書かいて、クラスの みんなの 前まえで 読よみました。\n（1）\nグスマンさんの さくぶん\n先週せんしゅうの 土曜日どようびは、朝あさ 10時じから 12時じまで 日本人にほんじんの ともだちと サッカーを しました。14それから、みんなで 昼ひるごはんを 食たべました。昼ひるごはんを 食たべながら、いろいろ 話はなして、たくさん わらいました。とても 15楽たのしかったです。\n（2）\nタンさんの さくぶん\n先週せんしゅうの 土曜日どようびと 日曜日にちようびに 東京とうきょうに 行いきました。東京とうきょうに 住すんで いるともだち 16に 会いに 行いきました。東京とうきょうで 私わたしたちは 買かい物ものを したり、ゆうめいな たてものや はしを 見みたり しました。\n来月らいげつは ともだちが 私わたしの 家いえに 17来きます。いっしょに いろいろな ところへ 出でかけたいです。\n17",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "来くるからです",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "来きます",
+       "translations": [],
+       "correct": true,
+       "points": 4
+      },
+      {
+       "value": 3,
+       "text": "来こないからです",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "来きません",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 18,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "dokkai",
+     "stem": "（1）（日本語にほんご学校がっこうで）学生がくせいが この 紙かみを 見みました。\n～じてんしゃはいりませんか～\nじてんしゃを あげます。2年ねん前まえに 買かった じてんしゃです。私わたしの 家いえは 学校がっこうの 近ちかくですから、とりに 来きて ください。\nほしい人ひとは 電話でんわを してください。\nヤン・タイゲン（012-345-6789）\n18ヤンさんは、どんな 人ひとに 「電話でんわを してください。」と 言いって いますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "だれかに じてんしゃを あげたい 人ひと",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2年ねん前まえに じてんしゃを 買かった 人ひと",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "学校がっこうの 近ちかくに 住すみたい 人ひと",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "ヤンさんに じてんしゃを もらいたい 人ひと",
+       "translations": [],
+       "correct": true,
+       "points": 8
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 19,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "dokkai",
+     "stem": "（2）\n私わたしの 町まちには 魚屋さかなやが 二ふたつ あります。本屋ほんやの となりの 店みせは おいしい 魚さかなが 多おおいですが、高たかいです。駅えきの 前まえの 店みせは 安やすいですが、あまり おいしく ありません。今日きょうは おいしい 魚さかなが 買かい たいですから、（ ）。\n19（ ）の 中なかに 入はいる 文ぶんは どれですか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "本屋ほんやの となりの 店みせに 行いきます。",
+       "translations": [],
+       "correct": true,
+       "points": 8
+      },
+      {
+       "value": 2,
+       "text": "駅えきの 前まえの 店みせに 行いきます。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "二ふたつの 店みせに 行いきます。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "魚屋さかなやに 行いきません。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 20,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "dokkai",
+     "stem": "マルタさんは 先月せんげつまで レストラン「花はな」で はたらいて いました。これは、マルタさんが レストラン「花はな」の みなさんに 書かいた 手紙てがみです。\n「花はな」の みなさんへ\nこんにちは。\n日本にほんでは さくらが さいていますか。わたしが 国くにに 帰かえって から もう 2週間しゅうかんです。\nみなさん、2年間ねんかん ありがとうございました。わたしは 日本にほんで とても 楽たのしかったです。みなさんと いっしょに はたらいて、いろいろな ことを べんきょうしました。\n来月らいげつからは 国くにの パークホテルの レストランで はたらきます。そして、9月がつに けっこんします。けっこん パーティーは パークホテルで します。\nそれでは また 手紙てがみを 書かきますね。少すこし 遠とおいですが、わたしの 国くにへも あそびに 来きて ください。\nみなさん、ほんとうに ありがとうございました。\n4月がつ15日にち\nマルタ\n20手紙てがみを 書かいた 後あと、マルタさんは どうしますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "2週間しゅうかん後ごに 国くにへ 帰かえります。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2年間ねんかん レストラン「花はな」で はたらきます。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "5月がつから パークホテルで しごとを します。",
+       "translations": [],
+       "correct": true,
+       "points": 9
+      },
+      {
+       "value": 4,
+       "text": "9月がつに 日本にほんで けっこん パーティーを します。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 21,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "dokkai",
+     "stem": "マルタさんは 先月せんげつまで レストラン「花はな」で はたらいて いました。これは、マルタさんが レストラン「花はな」の みなさんに 書かいた 手紙てがみです。\n「花はな」の みなさんへ\nこんにちは。\n日本にほんでは さくらが さいていますか。わたしが 国くにに 帰かえって から もう 2週間しゅうかんです。\nみなさん、2年間ねんかん ありがとうございました。わたしは 日本にほんで とても 楽たのしかったです。みなさんと いっしょに はたらいて、いろいろな ことを べんきょうしました。\n来月らいげつからは 国くにの パークホテルの レストランで はたらきます。そして、9月がつに けっこんします。けっこん パーティーは パークホテルで します。\nそれでは また 手紙てがみを 書かきますね。少すこし 遠とおいですが、わたしの 国くにへも あそびに 来きて ください。\nみなさん、ほんとうに ありがとうございました。\n4月がつ15日にち\nマルタ\n21この 手紙てがみで マルタさんは 何なにが いちばん 言いいたいですか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "みなさん お帰かえりなさい。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "いろいろ ありがとうございました。",
+       "translations": [],
+       "correct": true,
+       "points": 9
+      },
+      {
+       "value": 3,
+       "text": "けっこん おめでとうございます。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "パーティーに 来きてください。",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    },
+    {
+     "q_no": 22,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "dokkai",
+     "stem": "高田たかだ りょうり きょうしつ\n10月がつの クラス\n秋あきの やさいを 使つかった りょうりや あまくて おいしい おかしを 作つくりませんか。\n①とり肉にくと 秋あきの やさいを 使つかった カレー\n4日よっか（水すい）・12日にち（木もく） 10時じ～12時じ 1,500円えん\n②秋あきの やさいを 使つかった スパゲティ\n5日いつか（木もく）・21日にち（土ど） 10時じ～12時じ 1,200円えん\n③こうちゃの クッキーと チョコレートの アイスクリーム\n13日にち（金きん）・19日にち（木もく） 14時じ～16時じ 1,500円えん\n④秋あきの やさいを 使つかった うどん\n16日にち（月げつ）・26日にち（木もく） 14時じ～16時じ 1,200円えん\n同おなじ クラスが 2回かい あります。どちらか 1回かい 来きて ください。\n高田たかだ りょうり きょうしつ\n電話でんわ：01-2345-6789（月曜日げつようび～土曜日どようび 9時じ～17時じ）\n22ジスさんは、木曜日もくようびの 午後ごごに りょうりを 習ならいたいです。やさいを 使つかった りょうりが いいです。どの クラスの 何日なんにちに 行いきますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "①の 12日にち",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "②の 5日いつか",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "③の 19日にち",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "④の 26日にち",
+       "translations": [],
+       "correct": true,
+       "points": 10
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [],
+     "script": null,
+     "script_translations": [],
+     "category": "bunpou"
+    }
+   ],
+   "categories": {
+    "bunpou": 22
+   }
+  },
+  {
+   "key": "choukai",
+   "label_jp": "聴解",
+   "label_en": "Listening",
+   "count": 24,
+   "mondai_groups": [
+    {
+     "mondai": null,
+     "title": "",
+     "questions": [
+      {
+       "q_no": 1,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "れい\n\n 1 2 3 4\n1ばん\n\n家(いえ)で女(おんな)の人(ひと)と男(おとこ)の留学生(りゅうがくせい)が話(はな)しています。男(おとこ)の留学生(りゅうがくせい)はどのカップを出(だ)しますか。女(おんな)：\nキムさんカップを1つ出(だ)してください。男(おとこ)：\nはい。どのカップですか。女(おんな)：\n大(おお)きいのです。男(おとこ)：\n鳥(とり)の絵(え)のですか。車(くるま)の絵(え)のですか。女(おんな)：\nあ、鳥(とり)の絵(え)のです。男(おとこ)の留学生(りゅうがくせい)はどのカップを出(だ)しますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "4",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/20117N5ck1.r.jpg",
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.1.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n511",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(1).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 2,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "2ばん\n\nケーキ屋(や)で店(みせ)の男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。女(おんな)の人(ひと)はイチゴをどう置(お)きますか。男(おとこ)：\nケーキの上(うえ)にイチゴを2個(こ)置(お)いてください。丸(まる)いケーキです。女(おんな)：\nイチゴは2つですね。男(おとこ)：\nはい、そうです。女(おんな)の人(ひと)はイチゴをどう置(お)きますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "4",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        }
+       ],
+       "answer": 4,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.2.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n512",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(2).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 3,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "3ばん\n\n会社(かいしゃ)で男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。女(おんな)の人(ひと)は何(なに)をしますか。男(おとこ)：\n3時(じ)に田中(たなか)電機(でんき)の林(はやし)さんが来(き)ますねえ。隣(となり)の部屋(へや)のエアコンをつけてください。それから電気(でんき)もお願(ねが)いします。女(おんな)：\nはい。エアコンと電気(でんき)ですね。あのお茶(ちゃ)はどうしますか。男(おとこ)：\nすぐ終(お)わるからいりません。女(おんな)：\nはい。女(おんな)の人(ひと)は何(なに)をしますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "アイ",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 2,
+         "text": "アウ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "イウ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "アイウ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.3.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n513",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(3).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 4,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "4ばん\n電話(でんわ)で女(おんな)の人(ひと)が話(はな)しています。明日(あした)何時(なんじ)に駅(えき)のどこで会(あ)いますか。女(おんな)：\nもしもし、佐藤(さとう)です。明日(あした)9時(じ)半(はん)に駅(えき)の東口(ひがしぐち)で会(あ)いましょうと言(い)いましたが、すみません。西口(にしぐち)にきてください。駅(えき)からバスに乗(の)りますが、バス停(てい)は東口(ひがしぐち)じゃなくて西口(にしぐち)の方(ほう)でした。今(いま)、駅(えき)の地図(ちず)を見(み)ました。すみません。じゃあ、明日(あした)9時(じ)半(はん)に会(あ)いましょう。明日(あした)何時(なんじ)に駅(えき)のどこで会(あ)いますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "9:00 ひがしぐち",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "9:00 にしぐち",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "9:30 ひがしぐち",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "9:30 にしぐち",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [
+        {
+         "id": "n514",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(4).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 5,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "5ばん\n\n家(いえ)で女(おんな)の人(ひと)と男(おとこ)の留学生(りゅうがくせい)が話(はな)しています。男(おとこ)の留学生(りゅうがくせい)は何(なに)をしますか。女(おんな)：\nお昼(ひる)ですね。一緒(いっしょ)に卵(たまご)と野菜(やさい)のサンドイッチを作(つく)りましょう。男(おとこ)：\nはい。卵(たまご)のサンドイッチ大好(だいす)きです。女(おんな)：\n今(いま)、冷蔵庫(れいぞうこ)から野菜(やさい)を出(だ)しますから、野菜(やさい)を切(き)ってください。卵(たまご)は私(わたし)がやりますね。男(おとこ)：\n切(き)る前(まえ)に洗(あら)いますか。女(おんな)：\nいえ、洗(あら)ってから冷蔵庫(れいぞうこ)に入(い)れたから大丈夫(だいじょうぶ)です。男(おとこ)の留学生(りゅうがくせい)は何(なに)をしますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 4,
+         "text": "4",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.5.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n515",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(5).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 6,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "6ばん\n\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。男(おとこ)の人(ひと)はどこに行(い)きますか。男(おとこ)：\nすみません、郵便(ゆうびん)局(きょく)に行(い)きたいですが、どこですか。女(おんな)：\nああ、郵便(ゆうびん)局(きょく)ですね。あそこに本屋(ほんや)がありますね。男(おとこ)：\nはい。女(おんな)：\n本屋(ほんや)の左(ひだり)にレストランがあります。レストランの隣(となり)が郵便(ゆうびん)局(きょく)です。レストランと銀行(ぎんこう)の間(あいだ)です。男(おとこ)：\nわかりました。ありがとうございます。男(おとこ)の学生(がくせい)はどこに行(い)きますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "4",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.6.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n516",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(6).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 7,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "7ばん\n\n大学(だいがく)で女(おんな)の学生(がくせい)と男(おとこ)の学生(がくせい)が話(はな)して、います。女(おんな)の学生(がくせい)は山(やま)に何(なに)を持(も)っていきますか。男(おとこ)：\nあさって朝(あさ)から友達(ともだち)と南山(なんざん)へ行(い)きます。一緒(いっしょ)に行(い)きませんか。女(おんな)：\n行(い)きたいです。男(おとこ)：\n今(いま)は夏(なつ)ですが、山(やま)は朝(あさ)と夕方(ゆうがた)は寒(さむ)いから上着(うわぎ)を忘(わす)れないでくださいね。女(おんな)：\nはい。飲(の)み物(もの)や昼(ひる)ご飯(はん)は山(やま)で売(う)っていますか。男(おとこ)：\n飲(の)み物(もの)は朝(あさ)、店(みせ)が開(ひら)く前(まえ)に山(やま)に入(はい)りますから、自分(じぶん)で持(も)って行(い)ってください。昼(ひる)は山(やま)の上(うえ)に美味(おい)しいおにぎりの店(みせ)があるから買(か)いましょう。女(おんな)：\nはい。女(おんな)の学生(がくせい)は山(やま)に何(なに)を持(も)っていきますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "4",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.7.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n517",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(7).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 8,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "れい\n としょかんThư viện えきNhà ga デパートCửa hàng bách hóa レストランNhà hàng\n1ばん\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。女(おんな)の人(ひと)は手袋(てぶくろ)を誰(だれ)にもらいましたか。男(おとこ)：\nあ、佐藤(さとう)さん、きれいな色(いろ)の手袋(てぶくろ)をしていますね。どこで買(か)いましたか。女(おんな)：\nあ、これですか。弟(おとうと)が作(つく)った手袋(てぶくろ)です。去年(きょねん)の誕生日(たんじょうび)に弟(おとうと)にもらいました。男(おとこ)：\nいいですね。女(おんな)：\n父(ちち)と母(はは)も弟(おとうと)が作(つく)った手袋(てぶくろ)を持(も)っていますよ。男(おとこ)：\nそうですか。女(おんな)の人(ひと)は手袋(てぶくろ)を誰(だれ)にもらいましたか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "おとうさん",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "おかあさん",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "おとうと",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 4,
+         "text": "いもうと",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [
+        {
+         "id": "n521",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(1).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 9,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "2ばん\n会社(かいしゃ)で男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。2人(ふたり)は今晩(こんばん)何(なに)を食(た)べに行(い)きますか。男(おとこ)：\nきょう晩御飯(ばんごはん)を食(た)べに行(い)きませんか。女(おんな)：\nはい。男(おとこ)：\n駅(えき)の前(まえ)の新(あたら)しいレストランはもう行(い)きましたか。ピザが有名(ゆうめい)ですが、スパゲティも美味(おい)しいですよ。女(おんな)：\nああ、ラーメン屋(や)の隣(となり)の店(みせ)ですね。私(わたし)、今日(きょう)のお昼(ひる)に行(い)きました。ピザがとても美味(おい)しかったです。男(おとこ)：\nじゃあ他(た)の店(みせ)がいいですね。辛(から)いものは好(す)きですか。近(ちか)くに美味(おい)しいカレーの店(みせ)がありますよ。女(おんな)：\n辛(から)いもの大好(だいす)きです。行(い)きましょう。2人(ふたり)は今晩(こんばん)何(なに)を食(た)べに行(い)きますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "ピザ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "スパゲティ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "ラーメン",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "カレー",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        }
+       ],
+       "answer": 4,
+       "images": [],
+       "audio": [
+        {
+         "id": "n522",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(2).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 10,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "3ばん\n\n大学(だいがく)で男(おとこ)の学生(がくせい)と女(おんな)の学生(がくせい)が話(はな)しています。どの人(ひと)が男(おとこ)の学生(がくせい)の妹(いもうと)ですか。男(おとこ)：\nあそこに、僕(ぼく)の妹(いもうと)がいます。妹(いもうと)も今年(ことし)この大学(だいがく)に入(はい)りました。女(おんな)：\nそうですか。4人(にん)いますが、妹(いもうと)さんはどの学生(がくせい)ですか。男(おとこ)：\n髪(かみ)が短(みじか)いです。女(おんな)：\nああ、眼鏡(めがね)をかけていますね。男(おとこ)：\nいえ、かけていません。どの人(ひと)が男(おとこ)の学生(がくせい)の妹(いもうと)ですか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "4",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck2.3.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n523",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(3).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 11,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "4ばん\n日本語(にほんご)のクラスで、男(おとこ)の学生(がくせい)が自己(じこ)紹介(しょうかい)をしています。男(おとこ)の学生(がくせい)はいつ日本(にほん)に来(き)ましたか。男(おとこ)：\nはじめまして、ジョンです。昨日(きのう)この学校(がっこう)に入(はい)りました。国(くに)で日本語(にほんご)を1か月(げつ)勉強(べんきょう)して、一昨(いっさく)日(ひ)初(はじ)めて日本(にほん)に来(き)ました。このクラスで1年(ねん)勉強(べんきょう)をします。皆(みな)さんどうぞよろしくお願(ねが)いします。男(おとこ)の学生(がくせい)はいつ日本(にほん)に来(き)ましたか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "きのう",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "おととい",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 3,
+         "text": "いっかげつ まえ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "いちねん まえ",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [
+        {
+         "id": "n524",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(4).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 12,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "5ばん\n\n大学(だいがく)で男(おとこ)の学生(がくせい)と女(おんな)の学生(がくせい)が話(はな)しています。2人(ふたり)は土曜日(どようび)に一緒(いっしょ)に何(なに)をしますか。男(おとこ)：\n土曜日(どようび)か日曜日(にちようび)、暇(ひま)？女(おんな)：\n日曜(にちよう)は友達(ともだち)と一緒(いっしょ)に家(いえ)で勉強(べんきょう)する。土曜(どよう)はバスケットボールの練習(れんしゅう)に行(い)って、昼(ひる)頃(ころ)家(いえ)に帰(かえ)るよ。午後(ごご)は何(なに)もない。男(おとこ)：\nじゃあ一緒(いっしょ)に映画(えいが)を見(み)に行(い)く？女(おんな)：\nうーん、私(わたし)は海(うみ)を見(み)に行(い)きたい。男(おとこ)：\nあ、いいね、僕(ぼく)も行(い)きたい。女(おんな)：\nじゃあ土曜日(どようび)、うちに帰(かえ)ってから電話(でんわ)するね。2人(ふたり)は土曜日(どようび)に一緒(いっしょ)に何(なに)をしますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "4",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        }
+       ],
+       "answer": 4,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck2.5.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n525",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(5).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 13,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "6ばん\n日本語(にほんご)の学校(がっこう)で、男(おとこ)の学生(がくせい)と女(おんな)の学生(がくせい)が話(はな)しています。次(つぎ)のテストは来週(らいしゅう)の何曜(なんよう)日(ひ)ですか。男(おとこ)：\n次(つぎ)のテストは来週(らいしゅう)の水曜日(すいようび)の作文(さくぶん)のテストですね。女(おんな)：\nいいえ、来週(らいしゅう)の火曜(かよう)日(ひ)に言葉(ことば)のテストがありますよ。それから水曜(すいよう)の作文(さくぶん)のテスト、木曜(もくよう)の漢字(かんじ)のテストです。男(おとこ)：\n来週(らいしゅう)はテストが多(おお)いですね。月曜日(げつようび)一緒(いっしょ)にテストの勉強(べんきょう)をしませんか。女(おんな)：\nええ、いいですよ。次(つぎ)のテストは来週(らいしゅう)の何曜(なんよう)日(ひ)ですか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "げつようび",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "かようび",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 3,
+         "text": "すいようび",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 4,
+         "text": "もくようび",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [
+        {
+         "id": "n526",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(6).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 14,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "れい\n\n 1 2 3\n1ばん\n\n会社(かいしゃ)の人(ひと)が外(そと)で仕事(しごと)をして会社(かいしゃ)に帰(かえ)りました。何(なん)と言(い)いますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/20117N5ck3.r.jpg",
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck3.1.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n531",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD3%20(1).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 15,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "2ばん\n\n先生(せんせい)の部屋(へや)に入(はい)ります。何(なん)と言(い)いますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        }
+       ],
+       "answer": 3,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck3.2.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n532",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD3%20(2).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 16,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "3ばん\n\n友達(ともだち)が教室(きょうしつ)の窓(まど)を開(あ)けました。風(かぜ)が強(つよ)いです。友達(ともだち)に何(なん)と言(い)いますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck3.3.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n533",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD3%20(3).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 17,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "4ばん\n\n映画館(えいがかん)の中(なか)です。座(すわ)りたいです。何(なん)と言(い)いますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck3.4.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n534",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD3%20(4).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 18,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "5ばん\n\n友達(ともだち)の写真(しゃしん)を撮(と)りたいです。取(と)る前(まえ)に何(なん)と言(い)いますか。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": true,
+         "points": 3
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [
+        "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck3.5.jpg"
+       ],
+       "audio": [
+        {
+         "id": "n535",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD3%20(5).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 19,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "れい\n 1 2 3\n1ばん\nＡ：\n学校(がっこう)まで何(なに)で来(き)ますか。B：\n一人(ひとり)で来(き)ます。九(きゅう)時(じ)に来(き)ます。自転車(じてんしゃ)で来(き)ます。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [
+        {
+         "id": "n541",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(1).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 20,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "2ばん\nＡ：\nリンダさん作文(さくぶん)の宿題(しゅくだい)はもう終(お)わった？B：\nそれがいいね。ううん、まだ。宿題(しゅくだい)はあるよ。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [
+        {
+         "id": "n542",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(2).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 21,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "3ばん\nＡ：\n木村(きむら)さんは暇(ひま)な時(とき)何(なに)をしている？B：\n本(ほん)や雑誌(ざっし)を読(よ)んでいるよ。うん、今日(きょう)は暇(ひま)だよ。土曜日(どようび)と日曜日(にちようび)だよ。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [
+        {
+         "id": "n543",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(3).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 22,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "4ばん\nＡ：\n日本(にほん)でどこか旅行(りょこう)した？B：\n先週(せんしゅう)京都(きょうと)へ行(い)ったよ。いいね。どこに行(い)く？日本(にほん)に行(い)きたかった。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 1,
+       "images": [],
+       "audio": [
+        {
+         "id": "n544",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(4).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 23,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "5ばん\nＡ：\n今(いま)まで何(なん)年(ねん)ぐらい日本語(にほんご)を勉強(べんきょう)しましたか。B：\n日本(にほん)が好(す)きだからです。学校(がっこう)で4年間(ねんかん)習(なら)いました。よく練習(れんしゅう)しています。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        }
+       ],
+       "answer": 2,
+       "images": [],
+       "audio": [
+        {
+         "id": "n545",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(5).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      },
+      {
+       "q_no": 24,
+       "mondai": null,
+       "mondai_title": "",
+       "subgroup": "choukai",
+       "stem": "6ばん\nＡ：\n昼(ひる)ごはんはいつもどうしていますか。B：\nきょうは寿司(すし)がいいですね。食堂(しょくどう)はあそこですよ。自分(じぶん)で作(つく)って持(も)ってきています。",
+       "stem_translations": [],
+       "passage": null,
+       "passage_translations": [],
+       "options": [
+        {
+         "value": 1,
+         "text": "1",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 2,
+         "text": "2",
+         "translations": [],
+         "correct": false,
+         "points": 0
+        },
+        {
+         "value": 3,
+         "text": "3",
+         "translations": [],
+         "correct": true,
+         "points": 1
+        }
+       ],
+       "answer": 3,
+       "images": [],
+       "audio": [
+        {
+         "id": "n546",
+         "md": null,
+         "question": null,
+         "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(6).m4a"
+        }
+       ],
+       "script": null,
+       "script_translations": []
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q_no": 1,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "れい\n\n 1 2 3 4\n1ばん\n\n家(いえ)で女(おんな)の人(ひと)と男(おとこ)の留学生(りゅうがくせい)が話(はな)しています。男(おとこ)の留学生(りゅうがくせい)はどのカップを出(だ)しますか。女(おんな)：\nキムさんカップを1つ出(だ)してください。男(おとこ)：\nはい。どのカップですか。女(おんな)：\n大(おお)きいのです。男(おとこ)：\n鳥(とり)の絵(え)のですか。車(くるま)の絵(え)のですか。女(おんな)：\nあ、鳥(とり)の絵(え)のです。男(おとこ)の留学生(りゅうがくせい)はどのカップを出(だ)しますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "4",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/20117N5ck1.r.jpg",
+       "local": "media/jlptn5img/20117N5ck1.r.jpg",
+       "available": true
+      },
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.1.jpg",
+       "local": "media/jlptn5img/202507N5ck1.1.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n511",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(1).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD1 (1).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 2,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "2ばん\n\nケーキ屋(や)で店(みせ)の男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。女(おんな)の人(ひと)はイチゴをどう置(お)きますか。男(おとこ)：\nケーキの上(うえ)にイチゴを2個(こ)置(お)いてください。丸(まる)いケーキです。女(おんな)：\nイチゴは2つですね。男(おとこ)：\nはい、そうです。女(おんな)の人(ひと)はイチゴをどう置(お)きますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "4",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      }
+     ],
+     "answer": 4,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.2.jpg",
+       "local": "media/jlptn5img/202507N5ck1.2.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n512",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(2).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD1 (2).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 3,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "3ばん\n\n会社(かいしゃ)で男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。女(おんな)の人(ひと)は何(なに)をしますか。男(おとこ)：\n3時(じ)に田中(たなか)電機(でんき)の林(はやし)さんが来(き)ますねえ。隣(となり)の部屋(へや)のエアコンをつけてください。それから電気(でんき)もお願(ねが)いします。女(おんな)：\nはい。エアコンと電気(でんき)ですね。あのお茶(ちゃ)はどうしますか。男(おとこ)：\nすぐ終(お)わるからいりません。女(おんな)：\nはい。女(おんな)の人(ひと)は何(なに)をしますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "アイ",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 2,
+       "text": "アウ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "イウ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "アイウ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.3.jpg",
+       "local": "media/jlptn5img/202507N5ck1.3.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n513",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(3).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD1 (3).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 4,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "4ばん\n電話(でんわ)で女(おんな)の人(ひと)が話(はな)しています。明日(あした)何時(なんじ)に駅(えき)のどこで会(あ)いますか。女(おんな)：\nもしもし、佐藤(さとう)です。明日(あした)9時(じ)半(はん)に駅(えき)の東口(ひがしぐち)で会(あ)いましょうと言(い)いましたが、すみません。西口(にしぐち)にきてください。駅(えき)からバスに乗(の)りますが、バス停(てい)は東口(ひがしぐち)じゃなくて西口(にしぐち)の方(ほう)でした。今(いま)、駅(えき)の地図(ちず)を見(み)ました。すみません。じゃあ、明日(あした)9時(じ)半(はん)に会(あ)いましょう。明日(あした)何時(なんじ)に駅(えき)のどこで会(あ)いますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "9:00 ひがしぐち",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "9:00 にしぐち",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "9:30 ひがしぐち",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "9:30 にしぐち",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [
+      {
+       "id": "n514",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(4).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD1 (4).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 5,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "5ばん\n\n家(いえ)で女(おんな)の人(ひと)と男(おとこ)の留学生(りゅうがくせい)が話(はな)しています。男(おとこ)の留学生(りゅうがくせい)は何(なに)をしますか。女(おんな)：\nお昼(ひる)ですね。一緒(いっしょ)に卵(たまご)と野菜(やさい)のサンドイッチを作(つく)りましょう。男(おとこ)：\nはい。卵(たまご)のサンドイッチ大好(だいす)きです。女(おんな)：\n今(いま)、冷蔵庫(れいぞうこ)から野菜(やさい)を出(だ)しますから、野菜(やさい)を切(き)ってください。卵(たまご)は私(わたし)がやりますね。男(おとこ)：\n切(き)る前(まえ)に洗(あら)いますか。女(おんな)：\nいえ、洗(あら)ってから冷蔵庫(れいぞうこ)に入(い)れたから大丈夫(だいじょうぶ)です。男(おとこ)の留学生(りゅうがくせい)は何(なに)をしますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 4,
+       "text": "4",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.5.jpg",
+       "local": "media/jlptn5img/202507N5ck1.5.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n515",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(5).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD1 (5).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 6,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "6ばん\n\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。男(おとこ)の人(ひと)はどこに行(い)きますか。男(おとこ)：\nすみません、郵便(ゆうびん)局(きょく)に行(い)きたいですが、どこですか。女(おんな)：\nああ、郵便(ゆうびん)局(きょく)ですね。あそこに本屋(ほんや)がありますね。男(おとこ)：\nはい。女(おんな)：\n本屋(ほんや)の左(ひだり)にレストランがあります。レストランの隣(となり)が郵便(ゆうびん)局(きょく)です。レストランと銀行(ぎんこう)の間(あいだ)です。男(おとこ)：\nわかりました。ありがとうございます。男(おとこ)の学生(がくせい)はどこに行(い)きますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "4",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.6.jpg",
+       "local": "media/jlptn5img/202507N5ck1.6.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n516",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(6).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD1 (6).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 7,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "7ばん\n\n大学(だいがく)で女(おんな)の学生(がくせい)と男(おとこ)の学生(がくせい)が話(はな)して、います。女(おんな)の学生(がくせい)は山(やま)に何(なに)を持(も)っていきますか。男(おとこ)：\nあさって朝(あさ)から友達(ともだち)と南山(なんざん)へ行(い)きます。一緒(いっしょ)に行(い)きませんか。女(おんな)：\n行(い)きたいです。男(おとこ)：\n今(いま)は夏(なつ)ですが、山(やま)は朝(あさ)と夕方(ゆうがた)は寒(さむ)いから上着(うわぎ)を忘(わす)れないでくださいね。女(おんな)：\nはい。飲(の)み物(もの)や昼(ひる)ご飯(はん)は山(やま)で売(う)っていますか。男(おとこ)：\n飲(の)み物(もの)は朝(あさ)、店(みせ)が開(ひら)く前(まえ)に山(やま)に入(はい)りますから、自分(じぶん)で持(も)って行(い)ってください。昼(ひる)は山(やま)の上(うえ)に美味(おい)しいおにぎりの店(みせ)があるから買(か)いましょう。女(おんな)：\nはい。女(おんな)の学生(がくせい)は山(やま)に何(なに)を持(も)っていきますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "4",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck1.7.jpg",
+       "local": "media/jlptn5img/202507N5ck1.7.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n517",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD1%20(7).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD1 (7).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 8,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "れい\n としょかんThư viện えきNhà ga デパートCửa hàng bách hóa レストランNhà hàng\n1ばん\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。女(おんな)の人(ひと)は手袋(てぶくろ)を誰(だれ)にもらいましたか。男(おとこ)：\nあ、佐藤(さとう)さん、きれいな色(いろ)の手袋(てぶくろ)をしていますね。どこで買(か)いましたか。女(おんな)：\nあ、これですか。弟(おとうと)が作(つく)った手袋(てぶくろ)です。去年(きょねん)の誕生日(たんじょうび)に弟(おとうと)にもらいました。男(おとこ)：\nいいですね。女(おんな)：\n父(ちち)と母(はは)も弟(おとうと)が作(つく)った手袋(てぶくろ)を持(も)っていますよ。男(おとこ)：\nそうですか。女(おんな)の人(ひと)は手袋(てぶくろ)を誰(だれ)にもらいましたか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "おとうさん",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "おかあさん",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "おとうと",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 4,
+       "text": "いもうと",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [
+      {
+       "id": "n521",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(1).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD2 (1).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 9,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "2ばん\n会社(かいしゃ)で男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。2人(ふたり)は今晩(こんばん)何(なに)を食(た)べに行(い)きますか。男(おとこ)：\nきょう晩御飯(ばんごはん)を食(た)べに行(い)きませんか。女(おんな)：\nはい。男(おとこ)：\n駅(えき)の前(まえ)の新(あたら)しいレストランはもう行(い)きましたか。ピザが有名(ゆうめい)ですが、スパゲティも美味(おい)しいですよ。女(おんな)：\nああ、ラーメン屋(や)の隣(となり)の店(みせ)ですね。私(わたし)、今日(きょう)のお昼(ひる)に行(い)きました。ピザがとても美味(おい)しかったです。男(おとこ)：\nじゃあ他(た)の店(みせ)がいいですね。辛(から)いものは好(す)きですか。近(ちか)くに美味(おい)しいカレーの店(みせ)がありますよ。女(おんな)：\n辛(から)いもの大好(だいす)きです。行(い)きましょう。2人(ふたり)は今晩(こんばん)何(なに)を食(た)べに行(い)きますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "ピザ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "スパゲティ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "ラーメン",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "カレー",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      }
+     ],
+     "answer": 4,
+     "images": [],
+     "audio": [
+      {
+       "id": "n522",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(2).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD2 (2).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 10,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "3ばん\n\n大学(だいがく)で男(おとこ)の学生(がくせい)と女(おんな)の学生(がくせい)が話(はな)しています。どの人(ひと)が男(おとこ)の学生(がくせい)の妹(いもうと)ですか。男(おとこ)：\nあそこに、僕(ぼく)の妹(いもうと)がいます。妹(いもうと)も今年(ことし)この大学(だいがく)に入(はい)りました。女(おんな)：\nそうですか。4人(にん)いますが、妹(いもうと)さんはどの学生(がくせい)ですか。男(おとこ)：\n髪(かみ)が短(みじか)いです。女(おんな)：\nああ、眼鏡(めがね)をかけていますね。男(おとこ)：\nいえ、かけていません。どの人(ひと)が男(おとこ)の学生(がくせい)の妹(いもうと)ですか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "4",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck2.3.jpg",
+       "local": "media/jlptn5img/202507N5ck2.3.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n523",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(3).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD2 (3).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 11,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "4ばん\n日本語(にほんご)のクラスで、男(おとこ)の学生(がくせい)が自己(じこ)紹介(しょうかい)をしています。男(おとこ)の学生(がくせい)はいつ日本(にほん)に来(き)ましたか。男(おとこ)：\nはじめまして、ジョンです。昨日(きのう)この学校(がっこう)に入(はい)りました。国(くに)で日本語(にほんご)を1か月(げつ)勉強(べんきょう)して、一昨(いっさく)日(ひ)初(はじ)めて日本(にほん)に来(き)ました。このクラスで1年(ねん)勉強(べんきょう)をします。皆(みな)さんどうぞよろしくお願(ねが)いします。男(おとこ)の学生(がくせい)はいつ日本(にほん)に来(き)ましたか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "きのう",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "おととい",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 3,
+       "text": "いっかげつ まえ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "いちねん まえ",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [
+      {
+       "id": "n524",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(4).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD2 (4).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 12,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "5ばん\n\n大学(だいがく)で男(おとこ)の学生(がくせい)と女(おんな)の学生(がくせい)が話(はな)しています。2人(ふたり)は土曜日(どようび)に一緒(いっしょ)に何(なに)をしますか。男(おとこ)：\n土曜日(どようび)か日曜日(にちようび)、暇(ひま)？女(おんな)：\n日曜(にちよう)は友達(ともだち)と一緒(いっしょ)に家(いえ)で勉強(べんきょう)する。土曜(どよう)はバスケットボールの練習(れんしゅう)に行(い)って、昼(ひる)頃(ころ)家(いえ)に帰(かえ)るよ。午後(ごご)は何(なに)もない。男(おとこ)：\nじゃあ一緒(いっしょ)に映画(えいが)を見(み)に行(い)く？女(おんな)：\nうーん、私(わたし)は海(うみ)を見(み)に行(い)きたい。男(おとこ)：\nあ、いいね、僕(ぼく)も行(い)きたい。女(おんな)：\nじゃあ土曜日(どようび)、うちに帰(かえ)ってから電話(でんわ)するね。2人(ふたり)は土曜日(どようび)に一緒(いっしょ)に何(なに)をしますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "4",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      }
+     ],
+     "answer": 4,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck2.5.jpg",
+       "local": "media/jlptn5img/202507N5ck2.5.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n525",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(5).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD2 (5).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 13,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "6ばん\n日本語(にほんご)の学校(がっこう)で、男(おとこ)の学生(がくせい)と女(おんな)の学生(がくせい)が話(はな)しています。次(つぎ)のテストは来週(らいしゅう)の何曜(なんよう)日(ひ)ですか。男(おとこ)：\n次(つぎ)のテストは来週(らいしゅう)の水曜日(すいようび)の作文(さくぶん)のテストですね。女(おんな)：\nいいえ、来週(らいしゅう)の火曜(かよう)日(ひ)に言葉(ことば)のテストがありますよ。それから水曜(すいよう)の作文(さくぶん)のテスト、木曜(もくよう)の漢字(かんじ)のテストです。男(おとこ)：\n来週(らいしゅう)はテストが多(おお)いですね。月曜日(げつようび)一緒(いっしょ)にテストの勉強(べんきょう)をしませんか。女(おんな)：\nええ、いいですよ。次(つぎ)のテストは来週(らいしゅう)の何曜(なんよう)日(ひ)ですか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "げつようび",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "かようび",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 3,
+       "text": "すいようび",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 4,
+       "text": "もくようび",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [
+      {
+       "id": "n526",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD2%20(6).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD2 (6).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 14,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "れい\n\n 1 2 3\n1ばん\n\n会社(かいしゃ)の人(ひと)が外(そと)で仕事(しごと)をして会社(かいしゃ)に帰(かえ)りました。何(なん)と言(い)いますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/20117N5ck3.r.jpg",
+       "local": "media/jlptn5img/20117N5ck3.r.jpg",
+       "available": true
+      },
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck3.1.jpg",
+       "local": "media/jlptn5img/202507N5ck3.1.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n531",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD3%20(1).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD3 (1).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 15,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "2ばん\n\n先生(せんせい)の部屋(へや)に入(はい)ります。何(なん)と言(い)いますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      }
+     ],
+     "answer": 3,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck3.2.jpg",
+       "local": "media/jlptn5img/202507N5ck3.2.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n532",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD3%20(2).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD3 (2).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 16,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "3ばん\n\n友達(ともだち)が教室(きょうしつ)の窓(まど)を開(あ)けました。風(かぜ)が強(つよ)いです。友達(ともだち)に何(なん)と言(い)いますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck3.3.jpg",
+       "local": "media/jlptn5img/202507N5ck3.3.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n533",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD3%20(3).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD3 (3).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 17,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "4ばん\n\n映画館(えいがかん)の中(なか)です。座(すわ)りたいです。何(なん)と言(い)いますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck3.4.jpg",
+       "local": "media/jlptn5img/202507N5ck3.4.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n534",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD3%20(4).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD3 (4).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 18,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "5ばん\n\n友達(ともだち)の写真(しゃしん)を撮(と)りたいです。取(と)る前(まえ)に何(なん)と言(い)いますか。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": true,
+       "points": 3
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [
+      {
+       "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/202507N5ck3.5.jpg",
+       "local": "media/jlptn5img/202507N5ck3.5.jpg",
+       "available": true
+      }
+     ],
+     "audio": [
+      {
+       "id": "n535",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD3%20(5).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD3 (5).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 19,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "れい\n 1 2 3\n1ばん\nＡ：\n学校(がっこう)まで何(なに)で来(き)ますか。B：\n一人(ひとり)で来(き)ます。九(きゅう)時(じ)に来(き)ます。自転車(じてんしゃ)で来(き)ます。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [
+      {
+       "id": "n541",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(1).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD4 (1).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 20,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "2ばん\nＡ：\nリンダさん作文(さくぶん)の宿題(しゅくだい)はもう終(お)わった？B：\nそれがいいね。ううん、まだ。宿題(しゅくだい)はあるよ。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [
+      {
+       "id": "n542",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(2).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD4 (2).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 21,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "3ばん\nＡ：\n木村(きむら)さんは暇(ひま)な時(とき)何(なに)をしている？B：\n本(ほん)や雑誌(ざっし)を読(よ)んでいるよ。うん、今日(きょう)は暇(ひま)だよ。土曜日(どようび)と日曜日(にちようび)だよ。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [
+      {
+       "id": "n543",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(3).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD4 (3).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 22,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "4ばん\nＡ：\n日本(にほん)でどこか旅行(りょこう)した？B：\n先週(せんしゅう)京都(きょうと)へ行(い)ったよ。いいね。どこに行(い)く？日本(にほん)に行(い)きたかった。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 1,
+     "images": [],
+     "audio": [
+      {
+       "id": "n544",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(4).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD4 (4).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 23,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "5ばん\nＡ：\n今(いま)まで何(なん)年(ねん)ぐらい日本語(にほんご)を勉強(べんきょう)しましたか。B：\n日本(にほん)が好(す)きだからです。学校(がっこう)で4年間(ねんかん)習(なら)いました。よく練習(れんしゅう)しています。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      }
+     ],
+     "answer": 2,
+     "images": [],
+     "audio": [
+      {
+       "id": "n545",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(5).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD4 (5).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    },
+    {
+     "q_no": 24,
+     "mondai": null,
+     "mondai_title": "",
+     "subgroup": "choukai",
+     "stem": "6ばん\nＡ：\n昼(ひる)ごはんはいつもどうしていますか。B：\nきょうは寿司(すし)がいいですね。食堂(しょくどう)はあそこですよ。自分(じぶん)で作(つく)って持(も)ってきています。",
+     "stem_translations": [],
+     "passage": null,
+     "passage_translations": [],
+     "options": [
+      {
+       "value": 1,
+       "text": "1",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 2,
+       "text": "2",
+       "translations": [],
+       "correct": false,
+       "points": 0
+      },
+      {
+       "value": 3,
+       "text": "3",
+       "translations": [],
+       "correct": true,
+       "points": 1
+      }
+     ],
+     "answer": 3,
+     "images": [],
+     "audio": [
+      {
+       "id": "n546",
+       "md": null,
+       "question": null,
+       "src": "https://testjlpt.com/wp-content/uploads/jlptn5aud/u202507/JLPTN5-202507-MD4%20(6).m4a",
+       "local": "media/jlptn5aud/u202507/JLPTN5-202507-MD4 (6).m4a",
+       "available": true
+      }
+     ],
+     "script": null,
+     "script_translations": [],
+     "category": "choukai"
+    }
+   ],
+   "categories": {
+    "choukai": 24
+   }
+  }
+ ],
+ "total_questions": 67,
+ "answered": 67,
+ "answer_coverage": 1.0,
+ "category_counts": {
+  "goi": 21,
+  "bunpou": 22,
+  "choukai": 24
+ },
+ "media_missing": 0
+}

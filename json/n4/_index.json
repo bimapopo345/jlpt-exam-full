@@ -1,0 +1,127 @@
+{
+ "level": "N4",
+ "exams": 10,
+ "questions": 876,
+ "turns": {
+  "201107": {
+   "questions": 98,
+   "answered": 98,
+   "year": 2011,
+   "month": 7,
+   "categories": {
+    "goi": 35,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 0
+  },
+  "201612": {
+   "questions": 98,
+   "answered": 98,
+   "year": 2016,
+   "month": 12,
+   "categories": {
+    "goi": 35,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 0
+  },
+  "202107": {
+   "questions": 85,
+   "answered": 85,
+   "year": 2021,
+   "month": 7,
+   "categories": {
+    "goi": 28,
+    "bunpou": 29,
+    "choukai": 28
+   },
+   "media_missing": 0
+  },
+  "202112": {
+   "questions": 85,
+   "answered": 85,
+   "year": 2021,
+   "month": 12,
+   "categories": {
+    "goi": 28,
+    "bunpou": 29,
+    "choukai": 28
+   },
+   "media_missing": 0
+  },
+  "202307": {
+   "questions": 85,
+   "answered": 85,
+   "year": 2023,
+   "month": 7,
+   "categories": {
+    "goi": 28,
+    "bunpou": 29,
+    "choukai": 28
+   },
+   "media_missing": 0
+  },
+  "202407": {
+   "questions": 85,
+   "answered": 85,
+   "year": 2024,
+   "month": 7,
+   "categories": {
+    "goi": 28,
+    "bunpou": 29,
+    "choukai": 28
+   },
+   "media_missing": 0
+  },
+  "202412": {
+   "questions": 85,
+   "answered": 85,
+   "year": 2024,
+   "month": 12,
+   "categories": {
+    "goi": 28,
+    "bunpou": 29,
+    "choukai": 28
+   },
+   "media_missing": 0
+  },
+  "202507": {
+   "questions": 85,
+   "answered": 85,
+   "year": 2025,
+   "month": 7,
+   "categories": {
+    "goi": 28,
+    "bunpou": 29,
+    "choukai": 28
+   },
+   "media_missing": 0
+  },
+  "202512": {
+   "questions": 85,
+   "answered": 85,
+   "year": 2025,
+   "month": 12,
+   "categories": {
+    "goi": 28,
+    "bunpou": 29,
+    "choukai": 28
+   },
+   "media_missing": 0
+  },
+  "202607": {
+   "questions": 85,
+   "answered": 85,
+   "year": 2026,
+   "month": 7,
+   "categories": {
+    "goi": 28,
+    "bunpou": 29,
+    "choukai": 28
+   },
+   "media_missing": 0
+  }
+ }
+}

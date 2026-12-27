@@ -1,0 +1,18 @@
+{
+  "name": "jlpt-exam-full",
+  "version": "1.0.0",
+  "description": "Dataset soal JLPT N1-N5 terstruktur JSON — 109 ujian, 10.974 soal, kunci jawaban 100%, gambar & audio listening",
+  "keywords": [
+    "jlpt", "japanese", "language-test", "n1", "n2", "n3", "n4", "n5",
+    "kanji", "vocabulary", "grammar", "reading", "listening", "choukai",
+    "dokkai", "bunpou", "moji", "goi", "dataset", "json", "quiz", "bot",
+    "日本語能力試験", "過去問", "文字語彙", "文法読解", "聴解"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bimapopo345/jlpt-exam-full.git"
+  },
+  "files": ["json", "SCHEMA.md", "README.md"],
+  "main": "json/index.json"
+}
