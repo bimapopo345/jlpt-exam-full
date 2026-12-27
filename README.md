@@ -64,7 +64,7 @@ Semua soal dilengkapi **opsi jawaban (1–4)**, **kunci jawaban**, **gambar** (u
 | `bunpou` | 600 | Tata bahasa umum |
 | `kanji_reading` | 598 | Cara baca kanji |
 | `goi_meaning` | 507 | Arti kosakata |
-| `bunpou_ordering` | 475 | Susun kalimat (★) |
+| `bunpou_ordering` | 620 | Susun kalimat (★) |
 | `kanji_writing` | 347 | Penulisan kanji (表記) |
 
 ---
@@ -91,10 +91,13 @@ jlpt-exam-full/
 │   ├── n4/                    # 10 ujian
 │   └── n5/                    # 4 ujian
 │
-├── media/                     # Gambar & audio (tidak di-commit, lihat .gitignore)
-│   ├── jlptn1img/             # Gambar N1
-│   ├── jlptn1aud/             # Audio N1
-│   └── ...
+├── media/                     # ✅ Gambar DI-COMMIT ke repo (117 MB)
+│   ├── jlptn1img/             # 26 gambar N1
+│   ├── jlptn2img/             # 38 gambar N2
+│   ├── jlptn3img/             # 190 gambar N3
+│   ├── jlptn4img/             # 205 gambar N4
+│   ├── jlptn5img/             # 144 gambar N5
+│   └── jlptnXaud/             # Audio: unduh dari Releases (lihat di bawah)
 │
 ├── tools/                     # Script scraping & parsing
 │   ├── login.py               # Login sesi
@@ -159,6 +162,51 @@ Lihat **[SCHEMA.md](SCHEMA.md)** untuk dokumentasi lengkap.
   ]
 }
 ```
+
+---
+
+## Media: Gambar & Audio
+
+### Gambar — sudah ada di repo
+
+603 gambar (117 MB) tersimpan di `media/jlptnXimg/` dan **ikut ter-commit**. `git clone` biasa langsung mendapatkannya — tidak perlu langkah tambahan.
+
+```bash
+git clone https://github.com/bimapopo345/jlpt-exam-full.git
+# media/jlptn3img/20127N3dk7.38.1.jpg sudah tersedia
+```
+
+### Audio — unduh dari GitHub Releases
+
+3.709 file audio `m4a` (2,28 GB) **tidak** disimpan di Git history karena kuota Git LFS akun terlampaui (`This repository exceeded its LFS budget`). Audio dipublikasikan sebagai **Release assets** di tag [`audio-v1`](https://github.com/bimapopo345/jlpt-exam-full/releases/tag/audio-v1) — kuota terpisah dari LFS, dan `git clone` tetap cepat.
+
+```bash
+# 1. clone repo (json + gambar)
+git clone https://github.com/bimapopo345/jlpt-exam-full.git
+cd jlpt-exam-full
+
+# 2. unduh arsip audio per level
+gh release download audio-v1 --repo bimapopo345/jlpt-exam-full --pattern "*.zip"
+
+# 3. ekstrak ke media/ (tiap zip berisi jlptNaud/...)
+for f in jlpt-n*-audio.zip; do unzip -o "$f" -d media/; done
+```
+
+Tanpa `gh` CLI, unduh manual dari halaman Releases. Arsip dipecah **per level + per periode ujian** (mis. `jlpt-n3-201207.zip`) agar bot bisa menarik hanya ujian yang dibutuhkan tanpa mengunduh 2,28 GB sekaligus.
+
+```bash
+# contoh: hanya N3 Juli 2012
+gh release download audio-v1 --repo bimapopo345/jlpt-exam-full --pattern "jlpt-n3-201207.zip"
+unzip -o jlpt-n3-201207.zip -d media/
+```
+
+Pola nama arsip: `jlpt-n{level}-{YYYYMM}.zip`. Arsip yang melebihi ~95 MB otomatis dipecah menjadi `-p2`, `-p3`, dst.
+
+Setelah ekstrak, field `audio[].local` di setiap file JSON menunjuk langsung ke path yang benar (mis. `media/jlptn3aud/u201207/JLPTN3-201207-MD1 (1).m4a`).
+
+### Kalau audio belum ada
+
+JSON tetap 100% bisa dipakai — field `audio[].available` bernilai `false` sampai file diunduh. Bot bisa membaca `audio[].src` (URL sumber) sebagai fallback.
 
 ---
 
@@ -324,6 +372,22 @@ action=jlptExamShow_New
 ```
 
 > ⚠️ Handler ini **wajib login** — tanpa sesi valid, server membalas `HTTP 400` dengan body `0`.
+
+### Format opsi: 4 pilihan vs 3 pilihan
+
+JLPT memakai **dua format opsi**, dan keduanya sudah benar di dataset:
+
+| Format | Section | 問題 | Jumlah soal | Keterangan |
+|---|---|---|---:|---|
+| **4 pilihan (1–4)** | 文字・語彙, 文法・読解 | 問題1…問題14 | 11.025 | Format standar |
+| **3 pilihan (1–3)** | 聴解 | 問題4 (即時応答), 問題5 (統合理解) | 1.556 | Format asli JLPT |
+
+1.556 soal beropsi 3 itu **bukan cacat parsing** — 問題4 (即時応答 / immediate response) dan 問題5 (統合理解 / integrated understanding) memang hanya menyediakan tiga pilihan pada ujian JLPT sesungguhnya. Bot **wajib** membaca `len(options)` dan tidak mengasumsikan selalu 4.
+
+```python
+n = len(q['options'])          # 4 atau 3
+print(f"{q['answer']} dari 1-{n}")   # tampilkan sesuai jumlah opsi nyata
+```
 
 ### Kunci Jawaban
 
