@@ -167,46 +167,65 @@ Lihat **[SCHEMA.md](SCHEMA.md)** untuk dokumentasi lengkap.
 
 ## Media: Gambar & Audio
 
-### Gambar — sudah ada di repo
-
-603 gambar (117 MB) tersimpan di `media/jlptnXimg/` dan **ikut ter-commit**. `git clone` biasa langsung mendapatkannya — tidak perlu langkah tambahan.
+**Semua media ada di dalam repo.** Tidak ada Git LFS, tidak ada Release asset, tidak ada langkah unduh tambahan — satu `git clone` sudah membawa JSON + gambar + audio sekaligus.
 
 ```bash
-git clone https://github.com/bimapopo345/jlpt-exam-full.git
-# media/jlptn3img/20127N3dk7.38.1.jpg sudah tersedia
-```
-
-### Audio — unduh dari GitHub Releases
-
-3.709 file audio `m4a` (2,28 GB) **tidak** disimpan di Git history karena kuota Git LFS akun terlampaui (`This repository exceeded its LFS budget`). Audio dipublikasikan sebagai **Release assets** di tag [`audio-v1`](https://github.com/bimapopo345/jlpt-exam-full/releases/tag/audio-v1) — kuota terpisah dari LFS, dan `git clone` tetap cepat.
-
-```bash
-# 1. clone repo (json + gambar)
 git clone https://github.com/bimapopo345/jlpt-exam-full.git
 cd jlpt-exam-full
-
-# 2. unduh arsip audio per level
-gh release download audio-v1 --repo bimapopo345/jlpt-exam-full --pattern "*.zip"
-
-# 3. ekstrak ke media/ (tiap zip berisi jlptNaud/...)
-for f in jlpt-n*-audio.zip; do unzip -o "$f" -d media/; done
+ls media/jlptn3img/20127N3dk7.38.1.jpg      # gambar
+ls "media/jlptn3aud/u201207/JLPTN3-201207-MD1 (1).m4a"   # audio
 ```
 
-Tanpa `gh` CLI, unduh manual dari halaman Releases. Arsip dipecah **per level + per periode ujian** (mis. `jlpt-n3-201207.zip`) agar bot bisa menarik hanya ujian yang dibutuhkan tanpa mengunduh 2,28 GB sekaligus.
+| Jenis | Folder | File | Ukuran |
+|---|---|---:|---:|
+| Gambar | `media/jlptnXimg/` | 603 | 117 MB |
+| Audio | `media/jlptnXaud/uYYYYMM/` | 3.709 | 2,28 GB |
+| **Total** | `media/` | **4.312** | **2,4 GB** |
 
-```bash
-# contoh: hanya N3 Juli 2012
-gh release download audio-v1 --repo bimapopo345/jlpt-exam-full --pattern "jlpt-n3-201207.zip"
-unzip -o jlpt-n3-201207.zip -d media/
+### Kenapa aman tanpa Git LFS
+
+Batas GitHub adalah **100 MB per file**, bukan total repo. File audio terbesar di sini hanya **3,23 MB**, jadi 2,4 GB media masuk sebagai objek Git biasa. Git LFS tidak dipakai sama sekali — `.gitattributes` sengaja tidak ada agar `*.m4a` tidak dialihkan ke LFS.
+
+> Catatan operasional: push awal sebesar 2,28 GB dalam satu request ditolak server (`RPC failed; HTTP 500`). Media di-commit bertahap per level (± 180–730 MB per push) agar berhasil.
+
+### Memetakan audio ke soal
+
+Setiap soal `聴解` menyimpan path lokalnya, jadi bot tidak perlu menebak nama file:
+
+```json
+{
+  "q_no": 1,
+  "audio": [
+    {
+      "id": "n311",
+      "md": 1,
+      "src": "https://testjlpt.com/wp-content/uploads/jlptn3aud/u201207/JLPTN3-201207-MD1%20(1).m4a",
+      "local": "media/jlptn3aud/u201207/JLPTN3-201207-MD1 (1).m4a",
+      "available": true
+    }
+  ]
+}
 ```
 
-Pola nama arsip: `jlpt-n{level}-{YYYYMM}.zip`. Arsip yang melebihi ~95 MB otomatis dipecah menjadi `-p2`, `-p3`, dst.
+```python
+import json, os
 
-Setelah ekstrak, field `audio[].local` di setiap file JSON menunjuk langsung ke path yang benar (mis. `media/jlptn3aud/u201207/JLPTN3-201207-MD1 (1).m4a`).
+exam = json.load(open('json/n3/201207.json', encoding='utf-8'))
+for section in exam['sections']:
+    for q in section['questions']:
+        for a in q.get('audio', []):
+            if a['available']:
+                path = a['local']          # dipakai langsung oleh bot
+                assert os.path.exists(path)
+```
 
-### Kalau audio belum ada
+### Gambar kunci jawaban (kotae)
 
-JSON tetap 100% bisa dipakai — field `audio[].available` bernilai `false` sampai file diunduh. Bot bisa membaca `audio[].src` (URL sumber) sebagai fallback.
+Sumber menyimpan dua gambar untuk sebagian soal dokkai: soal dan kunci bergambar. Keduanya terpisah dan keduanya tersedia lokal — `ShinN5D4dk32.jpg` (soal) dan `ShinN5D4dk32-kotae.jpg` (kunci). Nama berakhiran `-kotae` itu sendiri adalah penanda bahwa gambar berisi jawaban.
+
+### Aset yang benar-benar hilang di sumber
+
+3 file mengembalikan HTTP 404 dan tidak punya varian nama lain maupun salinan Wayback: 1 audio N2 202307 (`MD4 (11).m4a`) dan 2 gambar N5 shin4. Daftarnya di [`json/_missing_media.json`](json/_missing_media.json). Semua soal lain bertanda `available: true`.
 
 ---
 
