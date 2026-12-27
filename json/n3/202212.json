@@ -1,8 +1,5 @@
 {
  "level": "N3",
- "turn": "202212",
- "year": 2022,
- "month": 12,
  "source": "https://testjlpt.com/en/jlpt-n3-test-202212/",
  "sections": [
   {
@@ -9656,6 +9653,10 @@
    }
   }
  ],
+ "turn": "202212",
+ "year": 2022,
+ "month": 12,
+ "exam_type": "official_past_paper",
  "total_questions": 101,
  "answered": 101,
  "answer_coverage": 1.0,

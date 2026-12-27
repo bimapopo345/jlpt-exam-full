@@ -1,7 +1,7 @@
 {
  "level": "N4",
- "exams": 10,
- "questions": 876,
+ "exams": 19,
+ "questions": 1755,
  "turns": {
   "201107": {
    "questions": 98,
@@ -122,6 +122,114 @@
     "choukai": 28
    },
    "media_missing": 0
+  },
+  "shin1": {
+   "questions": 98,
+   "answered": 98,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 44
+  },
+  "shin2": {
+   "questions": 98,
+   "answered": 98,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 42
+  },
+  "shin3": {
+   "questions": 98,
+   "answered": 98,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 38
+  },
+  "shin4": {
+   "questions": 98,
+   "answered": 98,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 42
+  },
+  "shin5": {
+   "questions": 98,
+   "answered": 98,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 38
+  },
+  "shin6": {
+   "questions": 98,
+   "answered": 98,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 37
+  },
+  "zet1": {
+   "questions": 97,
+   "answered": 97,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 34,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 38
+  },
+  "zet2": {
+   "questions": 97,
+   "answered": 97,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 34,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 42
+  },
+  "zet3": {
+   "questions": 97,
+   "answered": 97,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 34,
+    "bunpou": 35,
+    "choukai": 28
+   },
+   "media_missing": 38
   }
  }
 }

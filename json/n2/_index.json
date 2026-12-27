@@ -19,7 +19,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201012": {
    "questions": 107,
@@ -37,7 +37,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201107": {
    "questions": 106,
@@ -55,7 +55,7 @@
     "bunpou": 2,
     "choukai": 31
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201112": {
    "questions": 106,
@@ -73,7 +73,7 @@
     "bunpou": 2,
     "choukai": 31
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201207": {
    "questions": 106,
@@ -91,7 +91,7 @@
     "bunpou": 2,
     "choukai": 31
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201212": {
    "questions": 106,
@@ -109,7 +109,7 @@
     "bunpou": 2,
     "choukai": 31
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201307": {
    "questions": 106,
@@ -127,7 +127,7 @@
     "bunpou": 2,
     "choukai": 31
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201312": {
    "questions": 107,
@@ -145,7 +145,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201407": {
    "questions": 107,
@@ -163,7 +163,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201412": {
    "questions": 107,
@@ -181,7 +181,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201507": {
    "questions": 107,
@@ -199,7 +199,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201512": {
    "questions": 107,
@@ -217,7 +217,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201607": {
    "questions": 107,
@@ -235,7 +235,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201612": {
    "questions": 107,
@@ -253,7 +253,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201707": {
    "questions": 107,
@@ -271,7 +271,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201712": {
    "questions": 107,
@@ -289,7 +289,7 @@
     "bunpou": 2,
     "choukai": 32
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201807": {
    "questions": 105,
@@ -307,7 +307,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201812": {
    "questions": 103,
@@ -325,7 +325,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201907": {
    "questions": 103,
@@ -343,7 +343,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "201912": {
    "questions": 102,
@@ -361,7 +361,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202012": {
    "questions": 102,
@@ -379,7 +379,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202107": {
    "questions": 102,
@@ -397,7 +397,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202112": {
    "questions": 101,
@@ -415,7 +415,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202207": {
    "questions": 101,
@@ -433,7 +433,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202212": {
    "questions": 101,
@@ -451,7 +451,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202307": {
    "questions": 101,
@@ -469,7 +469,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 2
+   "media_missing": 1
   },
   "202312": {
    "questions": 101,
@@ -487,7 +487,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202407": {
    "questions": 101,
@@ -505,7 +505,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202412": {
    "questions": 101,
@@ -523,7 +523,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202507": {
    "questions": 101,
@@ -541,7 +541,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202512": {
    "questions": 101,
@@ -559,7 +559,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   },
   "202607": {
    "questions": 101,
@@ -577,7 +577,7 @@
     "bunpou": 2,
     "choukai": 30
    },
-   "media_missing": 1
+   "media_missing": 0
   }
  }
 }

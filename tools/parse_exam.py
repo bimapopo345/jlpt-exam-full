@@ -203,15 +203,29 @@ SECTION_MAP = [('moji_goi.html', 'moji_goi', '文字・語彙', 'Vocabulary'),
                ('choukai.html', 'choukai', '聴解', 'Listening')]
 
 
+SLUG_KIND = {'shin': 'textbook', 'zet': 'mock'}
+
+
+def turn_meta(turn):
+    """Date turns are YYYYMM; the extra exams use slugs (shin1-8, zet1-3)."""
+    t = str(turn)
+    if t.isdigit() and len(t) == 6:
+        return {'turn': t, 'year': int(t[:4]), 'month': int(t[4:]),
+                'exam_type': 'official_past_paper'}
+    base = t.rstrip('0123456789') or t
+    num = t[len(base):]
+    return {'turn': t, 'year': None, 'month': None,
+            'exam_type': SLUG_KIND.get(base, 'supplementary'),
+            'series': base, 'series_no': int(num) if num.isdigit() else None}
+
+
 def build_exam(level, turn, raw_dir):
     exam = {
         'level': level.upper(),
-        'turn': str(turn),
-        'year': int(str(turn)[:4]),
-        'month': int(str(turn)[4:]),
         'source': 'https://testjlpt.com/en/jlpt-%s-test-%s/' % (level, turn),
         'sections': [],
     }
+    exam.update(turn_meta(turn))
     total = 0
     answered = 0
     for fname, key, label_jp, label_en in SECTION_MAP:

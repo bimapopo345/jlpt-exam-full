@@ -15,6 +15,21 @@ def url_to_rel(url):
     return os.path.join(MEDIA, rel)
 
 
+def resolve_audio(url):
+    """The source publishes some audio with a broken 'MDs (n).m4a' name while the
+    real file on disk is 'MD1 (n).m4a'. Keep the original URL untouched and
+    return the resolved variant + which local path satisfied it."""
+    direct = url_to_rel(url)
+    if os.path.exists(direct):
+        return None, direct
+    fixed = re.sub(r'MD([sS])((?:\s|%20)*\(\d+\))?\.', r'MD1\2.', url)
+    if fixed != url:
+        alt = url_to_rel(fixed)
+        if os.path.exists(alt):
+            return fixed, alt
+    return None, direct
+
+
 def classify(section_key, mondai, title):
     """Map 問題N -> fine-grained JLPT category.
 
@@ -83,18 +98,22 @@ def main():
                     # media presence
                     imgs = []
                     for u in q['images']:
-                        rel = url_to_rel(u)
-                        imgs.append({'url': u, 'local': rel.replace('\\', '/'),
+                        # idempotent: a re-run sees the already-expanded dict
+                        url = u['url'] if isinstance(u, dict) else u
+                        rel = url_to_rel(url)
+                        imgs.append({'url': url, 'local': rel.replace('\\', '/'),
                                      'available': os.path.exists(rel)})
                     q['images'] = imgs
                     auds = []
                     for a in q['audio']:
                         if not a.get('src'):
                             continue
-                        rel = url_to_rel(a['src'])
+                        resolved, rel = resolve_audio(a['src'])
                         a2 = dict(a)
                         a2['local'] = rel.replace('\\', '/')
                         a2['available'] = os.path.exists(rel)
+                        if resolved:
+                            a2['resolved_src'] = resolved
                         auds.append(a2)
                     q['audio'] = auds
                     miss = sum(1 for i in imgs if not i['available']) + \
@@ -130,7 +149,7 @@ def main():
         root['levels'][lv.upper()] = {
             'exams': len(turns),
             'questions': sum(v['questions'] for v in turns.values()),
-            'years': sorted({v['year'] for v in turns.values()}),
+            'years': sorted({v['year'] for v in turns.values() if v['year']}),
             'turns': sorted(turns),
         }
         root['total_questions'] += sum(v['questions'] for v in turns.values())

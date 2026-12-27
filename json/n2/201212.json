@@ -1,8 +1,5 @@
 {
  "level": "N2",
- "turn": "201212",
- "year": 2012,
- "month": 12,
  "source": "https://testjlpt.com/en/jlpt-n2-test-201212/",
  "sections": [
   {
@@ -10088,13 +10085,12 @@
        "question": null,
        "src": "https://testjlpt.com/wp-content/uploads/jlptn2aud/u201212/JLPTN2-201212-MDs%20(1).m4a",
        "local": "media/jlptn2aud/u201212/JLPTN2-201212-MDs (1).m4a",
-       "available": false
+       "available": true
       }
      ],
      "script": null,
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 31,
@@ -10148,6 +10144,10 @@
    }
   }
  ],
+ "turn": "201212",
+ "year": 2012,
+ "month": 12,
+ "exam_type": "official_past_paper",
  "total_questions": 106,
  "answered": 106,
  "answer_coverage": 1.0,
@@ -10162,5 +10162,5 @@
   "bunpou": 2,
   "choukai": 31
  },
- "media_missing": 1
+ "media_missing": 0
 }

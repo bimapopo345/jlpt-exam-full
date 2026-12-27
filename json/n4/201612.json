@@ -1,8 +1,5 @@
 {
  "level": "N4",
- "turn": "201612",
- "year": 2016,
- "month": 12,
  "source": "https://testjlpt.com/en/jlpt-n4-test-201612/",
  "sections": [
   {
@@ -9349,6 +9346,10 @@
    }
   }
  ],
+ "turn": "201612",
+ "year": 2016,
+ "month": 12,
+ "exam_type": "official_past_paper",
  "total_questions": 98,
  "answered": 98,
  "answer_coverage": 1.0,

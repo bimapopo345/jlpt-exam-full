@@ -1,7 +1,7 @@
 {
  "level": "N5",
- "exams": 4,
- "questions": 316,
+ "exams": 12,
+ "questions": 1044,
  "turns": {
   "201107": {
    "questions": 91,
@@ -50,6 +50,102 @@
     "choukai": 24
    },
    "media_missing": 0
+  },
+  "shin1": {
+   "questions": 91,
+   "answered": 91,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 32,
+    "choukai": 24
+   },
+   "media_missing": 35
+  },
+  "shin2": {
+   "questions": 91,
+   "answered": 91,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 32,
+    "choukai": 24
+   },
+   "media_missing": 35
+  },
+  "shin3": {
+   "questions": 91,
+   "answered": 91,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 32,
+    "choukai": 24
+   },
+   "media_missing": 34
+  },
+  "shin4": {
+   "questions": 91,
+   "answered": 91,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 32,
+    "choukai": 24
+   },
+   "media_missing": 36
+  },
+  "shin5": {
+   "questions": 91,
+   "answered": 91,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 32,
+    "choukai": 24
+   },
+   "media_missing": 34
+  },
+  "shin6": {
+   "questions": 91,
+   "answered": 91,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 32,
+    "choukai": 24
+   },
+   "media_missing": 35
+  },
+  "shin7": {
+   "questions": 91,
+   "answered": 91,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 32,
+    "choukai": 24
+   },
+   "media_missing": 36
+  },
+  "shin8": {
+   "questions": 91,
+   "answered": 91,
+   "year": null,
+   "month": null,
+   "categories": {
+    "goi": 35,
+    "bunpou": 32,
+    "choukai": 24
+   },
+   "media_missing": 35
   }
  }
 }

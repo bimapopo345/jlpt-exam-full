@@ -1,8 +1,5 @@
 {
  "level": "N1",
- "turn": "201912",
- "year": 2019,
- "month": 12,
  "source": "https://testjlpt.com/en/jlpt-n1-test-201912/",
  "sections": [
   {
@@ -9933,13 +9930,12 @@
        "question": null,
        "src": "https://testjlpt.com/wp-content/uploads/jlptn1aud/u201912/JLPTN1-201912-MDs%20(1).m4a",
        "local": "media/jlptn1aud/u201912/JLPTN1-201912-MDs (1).m4a",
-       "available": false
+       "available": true
       }
      ],
      "script": null,
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 35,
@@ -9993,6 +9989,10 @@
    }
   }
  ],
+ "turn": "201912",
+ "year": 2019,
+ "month": 12,
+ "exam_type": "official_past_paper",
  "total_questions": 104,
  "answered": 104,
  "answer_coverage": 1.0,
@@ -10006,5 +10006,5 @@
   "bunpou": 2,
   "choukai": 35
  },
- "media_missing": 1
+ "media_missing": 0
 }

@@ -1,8 +1,5 @@
 {
  "level": "N5",
- "turn": "201612",
- "year": 2016,
- "month": 12,
  "source": "https://testjlpt.com/en/jlpt-n5-test-201612/",
  "sections": [
   {
@@ -8698,6 +8695,10 @@
    }
   }
  ],
+ "turn": "201612",
+ "year": 2016,
+ "month": 12,
+ "exam_type": "official_past_paper",
  "total_questions": 91,
  "answered": 91,
  "answer_coverage": 1.0,

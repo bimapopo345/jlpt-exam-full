@@ -172,8 +172,8 @@
    ]
   },
   "N4": {
-   "exams": 10,
-   "questions": 876,
+   "exams": 19,
+   "questions": 1755,
    "years": [
     2011,
     2016,
@@ -193,12 +193,21 @@
     "202412",
     "202507",
     "202512",
-    "202607"
+    "202607",
+    "shin1",
+    "shin2",
+    "shin3",
+    "shin4",
+    "shin5",
+    "shin6",
+    "zet1",
+    "zet2",
+    "zet3"
    ]
   },
   "N5": {
-   "exams": 4,
-   "questions": 316,
+   "exams": 12,
+   "questions": 1044,
    "years": [
     2011,
     2016,
@@ -208,10 +217,18 @@
     "201107",
     "201612",
     "202507",
-    "202512"
+    "202512",
+    "shin1",
+    "shin2",
+    "shin3",
+    "shin4",
+    "shin5",
+    "shin6",
+    "shin7",
+    "shin8"
    ]
   }
  },
- "total_questions": 10974,
- "total_exams": 109
+ "total_questions": 12581,
+ "total_exams": 126
 }

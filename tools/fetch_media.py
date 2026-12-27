@@ -26,14 +26,32 @@ def collect():
         if not os.path.isdir(d):
             continue
         for fn in os.listdir(d):
-            if not fn.endswith('.json'):
+            if not fn.endswith('.json') or fn.startswith('_'):
                 continue
             e = json.load(open(os.path.join(d, fn), encoding='utf-8'))
+            if 'sections' not in e:
+                continue
             for s in e['sections']:
                 for q in s['questions']:
-                    urls.update(q['images'])
-                    urls.update(a['src'] for a in q['audio'] if a.get('src'))
+                    for img in q['images']:
+                        # postprocess.py rewrites images into {url, local, available}
+                        urls.add(img['url'] if isinstance(img, dict) else img)
+                    for a in q['audio']:
+                        if a.get('src'):
+                            urls.add(a['src'])
     return sorted(urls)
+
+
+def url_candidates(url):
+    """Some audio URLs on the source use a broken 'MDs' marker where the real
+    file is 'MD1'. Verified: JLPTN1-201012-MDs (1).m4a -> 404,
+    JLPTN1-201012-MD1 (1).m4a -> 200. Yield the original first, then fixes."""
+    yield url
+    # source URLs are percent-encoded ("%20(1)"), so match both forms
+    fixed = re.sub(r'MD([sS])((?:\s|%20)*\(\d+\))?\.', r'MD1\2.', url)
+    if fixed != url:
+        yield fixed
+        yield fixed.replace('%20', ' ')
 
 
 def download(url):
@@ -42,27 +60,30 @@ def download(url):
         return rel, 'cached', os.path.getsize(rel)
     os.makedirs(os.path.dirname(rel), exist_ok=True)
     delay = 2.0
-    for attempt in range(5):
-        try:
-            req = urllib.request.Request(url, headers={
-                'User-Agent': UA, 'Referer': 'https://testjlpt.com/',
-                'Accept': '*/*'})
-            with urllib.request.urlopen(req, timeout=90) as r:
-                data = r.read()
-            tmp = rel + '.part'
-            open(tmp, 'wb').write(data)
-            os.replace(tmp, rel)
-            return rel, 'ok', len(data)
-        except urllib.error.HTTPError as e:
-            if e.code in (429, 503):
+    last = 'fail'
+    for candidate in url_candidates(url):
+        for attempt in range(4):
+            try:
+                req = urllib.request.Request(candidate, headers={
+                    'User-Agent': UA, 'Referer': 'https://testjlpt.com/',
+                    'Accept': '*/*'})
+                with urllib.request.urlopen(req, timeout=90) as r:
+                    data = r.read()
+                tmp = rel + '.part'
+                open(tmp, 'wb').write(data)
+                os.replace(tmp, rel)
+                return rel, 'ok' if candidate == url else 'ok-fixed', len(data)
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 503):
+                    time.sleep(delay)
+                    delay = min(delay * 2, 45)
+                    continue
+                last = 'http%d' % e.code
+                break  # try next candidate variant
+            except Exception:
                 time.sleep(delay)
                 delay = min(delay * 2, 45)
-                continue
-            return rel, 'http%d' % e.code, 0
-        except Exception as e:
-            time.sleep(delay)
-            delay = min(delay * 2, 45)
-    return rel, 'fail', 0
+    return rel, last, 0
 
 
 def main():
@@ -75,6 +96,9 @@ def main():
             rel, st, n = f.result()
             if st in ('ok', 'cached'):
                 ok += 1
+            elif st == 'ok-fixed':
+                ok += 1
+                print('  FIXED MDs->MD1:', rel)
             else:
                 fail += 1
                 print('  FAIL', st, rel)

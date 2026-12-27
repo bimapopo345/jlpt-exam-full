@@ -1,8 +1,5 @@
 {
  "level": "N4",
- "turn": "202512",
- "year": 2025,
- "month": 12,
  "source": "https://testjlpt.com/en/jlpt-n4-test-202512/",
  "sections": [
   {
@@ -8158,6 +8155,10 @@
    }
   }
  ],
+ "turn": "202512",
+ "year": 2025,
+ "month": 12,
+ "exam_type": "official_past_paper",
  "total_questions": 85,
  "answered": 85,
  "answer_coverage": 1.0,

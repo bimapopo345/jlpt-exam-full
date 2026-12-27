@@ -1,0 +1,23 @@
+[
+ {
+  "type": "audio",
+  "file": "json\\n2\\202307.json",
+  "section": "choukai",
+  "q_no": 11,
+  "url": "https://testjlpt.com/wp-content/uploads/jlptn2aud/u202307/JLPTN2-202307-MD4%20(11).m4a"
+ },
+ {
+  "type": "img",
+  "file": "json\\n5\\shin4.json",
+  "section": "bunpou_dokkai",
+  "q_no": 32,
+  "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/ShinN5D4dk32-kotae.jpg"
+ },
+ {
+  "type": "img",
+  "file": "json\\n5\\shin4.json",
+  "section": "bunpou_dokkai",
+  "q_no": 32,
+  "url": "https://testjlpt.com/wp-content/uploads/jlptn5img/ShinN5D4dk32.jpg"
+ }
+]
