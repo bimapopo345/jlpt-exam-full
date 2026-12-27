@@ -10,7 +10,8 @@
    "month": 7,
    "categories": {
     "goi": 35,
-    "bunpou": 32,
+    "bunpou": 27,
+    "bunpou_ordering": 5,
     "choukai": 24
    },
    "media_missing": 0
@@ -22,7 +23,8 @@
    "month": 12,
    "categories": {
     "goi": 35,
-    "bunpou": 32,
+    "bunpou": 27,
+    "bunpou_ordering": 5,
     "choukai": 24
    },
    "media_missing": 0
@@ -34,7 +36,8 @@
    "month": 7,
    "categories": {
     "goi": 21,
-    "bunpou": 22,
+    "bunpou": 18,
+    "bunpou_ordering": 4,
     "choukai": 24
    },
    "media_missing": 0
@@ -46,7 +49,8 @@
    "month": 12,
    "categories": {
     "goi": 21,
-    "bunpou": 22,
+    "bunpou": 18,
+    "bunpou_ordering": 4,
     "choukai": 24
    },
    "media_missing": 0
@@ -58,7 +62,8 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 32,
+    "bunpou": 27,
+    "bunpou_ordering": 5,
     "choukai": 24
    },
    "media_missing": 0
@@ -70,7 +75,8 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 32,
+    "bunpou": 27,
+    "bunpou_ordering": 5,
     "choukai": 24
    },
    "media_missing": 0
@@ -82,7 +88,8 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 32,
+    "bunpou": 27,
+    "bunpou_ordering": 5,
     "choukai": 24
    },
    "media_missing": 0
@@ -94,7 +101,8 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 32,
+    "bunpou": 27,
+    "bunpou_ordering": 5,
     "choukai": 24
    },
    "media_missing": 2
@@ -106,7 +114,8 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 32,
+    "bunpou": 27,
+    "bunpou_ordering": 5,
     "choukai": 24
    },
    "media_missing": 0
@@ -118,7 +127,8 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 32,
+    "bunpou": 27,
+    "bunpou_ordering": 5,
     "choukai": 24
    },
    "media_missing": 0
@@ -130,7 +140,8 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 32,
+    "bunpou": 27,
+    "bunpou_ordering": 5,
     "choukai": 24
    },
    "media_missing": 0
@@ -142,7 +153,8 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 32,
+    "bunpou": 27,
+    "bunpou_ordering": 5,
     "choukai": 24
    },
    "media_missing": 0

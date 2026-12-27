@@ -10,7 +10,9 @@
    "month": 7,
    "categories": {
     "goi": 35,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0
@@ -22,7 +24,9 @@
    "month": 12,
    "categories": {
     "goi": 35,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0
@@ -34,7 +38,9 @@
    "month": 7,
    "categories": {
     "goi": 28,
-    "bunpou": 29,
+    "bunpou": 15,
+    "bunpou_ordering": 4,
+    "dokkai_passage": 10,
     "choukai": 28
    },
    "media_missing": 0
@@ -46,7 +52,9 @@
    "month": 12,
    "categories": {
     "goi": 28,
-    "bunpou": 29,
+    "bunpou": 15,
+    "bunpou_ordering": 4,
+    "dokkai_passage": 10,
     "choukai": 28
    },
    "media_missing": 0
@@ -58,7 +66,9 @@
    "month": 7,
    "categories": {
     "goi": 28,
-    "bunpou": 29,
+    "bunpou": 15,
+    "bunpou_ordering": 4,
+    "dokkai_passage": 10,
     "choukai": 28
    },
    "media_missing": 0
@@ -70,7 +80,9 @@
    "month": 7,
    "categories": {
     "goi": 28,
-    "bunpou": 29,
+    "bunpou": 15,
+    "bunpou_ordering": 4,
+    "dokkai_passage": 10,
     "choukai": 28
    },
    "media_missing": 0
@@ -82,7 +94,9 @@
    "month": 12,
    "categories": {
     "goi": 28,
-    "bunpou": 29,
+    "bunpou": 15,
+    "bunpou_ordering": 4,
+    "dokkai_passage": 10,
     "choukai": 28
    },
    "media_missing": 0
@@ -94,7 +108,9 @@
    "month": 7,
    "categories": {
     "goi": 28,
-    "bunpou": 29,
+    "bunpou": 15,
+    "bunpou_ordering": 4,
+    "dokkai_passage": 10,
     "choukai": 28
    },
    "media_missing": 0
@@ -106,7 +122,9 @@
    "month": 12,
    "categories": {
     "goi": 28,
-    "bunpou": 29,
+    "bunpou": 15,
+    "bunpou_ordering": 4,
+    "dokkai_passage": 10,
     "choukai": 28
    },
    "media_missing": 0
@@ -118,7 +136,9 @@
    "month": 7,
    "categories": {
     "goi": 28,
-    "bunpou": 29,
+    "bunpou": 15,
+    "bunpou_ordering": 4,
+    "dokkai_passage": 10,
     "choukai": 28
    },
    "media_missing": 0
@@ -130,7 +150,9 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0
@@ -142,7 +164,9 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0
@@ -154,7 +178,9 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0
@@ -166,7 +192,9 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0
@@ -178,7 +206,9 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0
@@ -190,7 +220,9 @@
    "month": null,
    "categories": {
     "goi": 35,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0
@@ -202,7 +234,9 @@
    "month": null,
    "categories": {
     "goi": 34,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0
@@ -214,7 +248,9 @@
    "month": null,
    "categories": {
     "goi": 34,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0
@@ -226,7 +262,9 @@
    "month": null,
    "categories": {
     "goi": 34,
-    "bunpou": 35,
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13,
     "choukai": 28
    },
    "media_missing": 0

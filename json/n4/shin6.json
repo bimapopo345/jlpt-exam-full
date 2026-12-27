@@ -9,13 +9,13 @@
    "count": 35,
    "mondai_groups": [
     {
-     "mondai": null,
-     "title": "",
+     "mondai": "問題1",
+     "title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "questions": [
       {
        "q_no": 1,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "1妹(いもうと)と 町(まち)へ お祭(まつ)りを 見(み)に 行(い)った。(Tui) đã đi thị trấn để xem lễ hội cùng với em gái.",
        "stem_translations": [],
@@ -59,8 +59,8 @@
       },
       {
        "q_no": 2,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "2水着(みずぎ)を 着(き)た 姿(すがた)を 写真(しゃしん)に とった。(Tui) đã chụp ảnh dáng vẻ (khi) mặc đồ tắm.",
        "stem_translations": [],
@@ -104,8 +104,8 @@
       },
       {
        "q_no": 3,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "3おばあさんが 昔(むかし)の いろんな 物語(ものがたり)を 話(はな)して くれた。Bà đã kể cho (tui) nhiều câu chuyện của ngày xưa.",
        "stem_translations": [],
@@ -149,8 +149,8 @@
       },
       {
        "q_no": 4,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "4野菜(やさい)は 適当(てきとう)な 大(おお)きさに 切(き)れば いい。Rau thì nên cắt ra thành kích cỡ phù hợp.",
        "stem_translations": [],
@@ -194,8 +194,8 @@
       },
       {
        "q_no": 5,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "5会議室(かいぎしつ)での 喫煙(きつえん)は 絶対(ぜったい) 禁止(きんし)。Việc hút thuốc ở phòng họp thì cấm tuyệt đối.",
        "stem_translations": [],
@@ -239,8 +239,8 @@
       },
       {
        "q_no": 6,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "6もっと 詳(くわ)しく 説明(せつめい)して ください。Hãy giải thích chi tiết hơn nữa.",
        "stem_translations": [],
@@ -284,8 +284,8 @@
       },
       {
        "q_no": 7,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "76時(じ)5分(ふん)の 電車(でんしゃ)に 遅(おく)れて しまった。(Tui) đã trễ chuyến tàu 6h5 mất rồi.",
        "stem_translations": [],
@@ -329,8 +329,8 @@
       },
       {
        "q_no": 8,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "8お金(かね)を 数(かぞ)える 仕事(しごと)って?Cái công việc đếm tiền? 銀行員(ぎんこういん)だろう。Chắc là nhân viên ngân hàng hả?",
        "stem_translations": [],
@@ -374,8 +374,8 @@
       },
       {
        "q_no": 9,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "9冷(ひ)えた 体(からだ)を 温(あたた)めようと 思(おも)って、ストーブを つけた。(Tui) định làm ấm cơ thể lạnh lẽo, nên đã bật lò sưởi.",
        "stem_translations": [],
@@ -416,11 +416,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題2",
+     "title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+     "questions": [
       {
        "q_no": 10,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "10まわりの 人ひとたちから いろいろ お世話せわに なった。(Tui) đã được giúp đỡ nhiều thứ từ mọi người xung quanh.",
        "stem_translations": [],
@@ -464,8 +470,8 @@
       },
       {
        "q_no": 11,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "11もりの 緑みどりを 守まもらなければ ならない。Phải gìn giữ cây xanh của rừng.",
        "stem_translations": [],
@@ -509,8 +515,8 @@
       },
       {
        "q_no": 12,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "12毎日まいにち 家族かぞくと いっしょに いるのは しあわせです。Việc ở cùng gia đình mỗi ngày là niềm hạnh phúc.",
        "stem_translations": [],
@@ -554,8 +560,8 @@
       },
       {
        "q_no": 13,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "13彼かれは 人ひとに とても やさしい。Anh ấy rất hòa nhã với (mọi) người.",
        "stem_translations": [],
@@ -599,8 +605,8 @@
       },
       {
        "q_no": 14,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "14はずかしい 話はなしですが、昨日きのうの 試験しけんに パスしませんでした。Là chuyện xấu hổ nhưng, (tui) đã không đậu kỳ thi hôm qua.",
        "stem_translations": [],
@@ -644,8 +650,8 @@
       },
       {
        "q_no": 15,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "15口くちげんかから、なぐり合あう ように なった。Vì cãi nhau, nên đã trở nên đánh nhau.",
        "stem_translations": [],
@@ -686,11 +692,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題3",
+     "title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+     "questions": [
       {
        "q_no": 16,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "16親おやは 兄弟きょうだいを 育そだてるために、たいへん（ 苦労くろう ）しました。Cha mẹ đã rất gian khổ để nuôi dạy anh chị em (chúng mình).",
        "stem_translations": [],
@@ -734,8 +746,8 @@
       },
       {
        "q_no": 17,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "17今度こんどの 道路どうろ（ 工事こうじ ）は、材料ざいりょうの 値段ねだんが 上あがったので、お金かねが 足たりなく なりそうだ。Công trình xây dựng đường lần này thì, vì giá nguyên vật liệu tăng, nên có vẻ đã trở nên không đủ tiền.",
        "stem_translations": [],
@@ -779,8 +791,8 @@
       },
       {
        "q_no": 18,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "18この品物しなものは 壊こわれやすいので、（ 乱暴らんぼうに ）しないように。Vì hàng hóa này dễ vỡ, nên cố gắng đừng làm ẩu.",
        "stem_translations": [],
@@ -824,8 +836,8 @@
       },
       {
        "q_no": 19,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "19おおぜいの 前まえで 話はなしをすると、（ かたく ）なって 言いいたい ことが うまく 言いえない。Hễ mà nói chuyện trước nhiều người, thì (tui) sẽ trở nên cứng (miệng) và không thể nói trôi chảy đều muốn nói.",
        "stem_translations": [],
@@ -869,8 +881,8 @@
       },
       {
        "q_no": 20,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "20郵便局ゆうびんきょくでの 用事ようじが（ すんだら ）、すぐに そちらへ 行いきます。Sau khi xong việc ở bưu điện, (tui) sẽ đến đó ngay.",
        "stem_translations": [],
@@ -914,8 +926,8 @@
       },
       {
        "q_no": 21,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "21贈おくり物ものだから、店員てんいんに きれいな 紙かみで（ つつんで ）もらった。Vì là quà tặng, nên (tui) đã được nhân viên gói giùm bằng giấy đẹp.",
        "stem_translations": [],
@@ -959,8 +971,8 @@
       },
       {
        "q_no": 22,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "22あまり 人ひとに 知しられて いないが、（ なかなか ）おもしろい 映画えいがだった。Tuy được ít người biết nhưng, là bộ phim rất thú vị.",
        "stem_translations": [],
@@ -1004,8 +1016,8 @@
       },
       {
        "q_no": 23,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "23今日きょうから タバコを 止とめようと 思おもったけど、（ やっぱり ）だめだった。(Tui) đã định bỏ thuốc lá từ hôm nay nhưng, cuối cùng đã không được.",
        "stem_translations": [],
@@ -1049,8 +1061,8 @@
       },
       {
        "q_no": 24,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "24A「ぼくには 時間じかんがないよ。」Tớ thì không có thời gian đâu.\nB「時間じかんが ないって?（ つまり ）君きみも 行いきたくないというんだね。」(Nói) không có thời gian? Tóm lại, nghĩa là cậu cũng không muốn đi chứ gì.",
        "stem_translations": [],
@@ -1094,8 +1106,8 @@
       },
       {
        "q_no": 25,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "25田中たなかさんは 放送局ほうそうきょくの（ アナウンサー ）を しているので、声こえが いいです。Vì Tanaka là phát thanh viên của đài truyền hình, nên giọng tốt.",
        "stem_translations": [],
@@ -1136,11 +1148,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題4",
+     "title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+     "questions": [
       {
        "q_no": 26,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "26きみの かんがえどおりに すれば いいんじゃないか。Nếu làm theo suy nghĩ của cậu thì chẳng phải sẽ tốt sao?",
        "stem_translations": [],
@@ -1184,8 +1202,8 @@
       },
       {
        "q_no": 27,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "27この機械きかいに さわるな、と 注意ちゅういされました。(Tui) đã được nhắc nhở rằng cấm sờ vào cái máy này.",
        "stem_translations": [],
@@ -1229,8 +1247,8 @@
       },
       {
        "q_no": 28,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "28荷物にもつは 昨日きのう おくったから、今日きょう つかないはず はない。Vì hành lý đã gửi hôm qua, cho nên không có chuyện là hôm nay sẽ không tới.",
        "stem_translations": [],
@@ -1274,8 +1292,8 @@
       },
       {
        "q_no": 29,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "29彼かれの 書かいた 本ほんは ほとんど 読よみました。Sách mà anh ấy đã viết thì hầu như (tui) đã đọc.",
        "stem_translations": [],
@@ -1319,8 +1337,8 @@
       },
       {
        "q_no": 30,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "30日本製にほんせいの デジカメは 世界せかいで 有名ゆうめいです。Máy ảnh kỹ thuật số của Nhật thì nổi tiếng thế giới.",
        "stem_translations": [],
@@ -1361,11 +1379,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題5",
+     "title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
+     "questions": [
       {
        "q_no": 31,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "31支度したくSửa soạn, chuẩn bị (chủ yếu là cơm nước, quần áo, đồ đạc,...)",
        "stem_translations": [],
@@ -1409,8 +1433,8 @@
       },
       {
        "q_no": 32,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "32特別とくべつĐặc biệt",
        "stem_translations": [],
@@ -1454,8 +1478,8 @@
       },
       {
        "q_no": 33,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "33植うわるĐược trồng, mọc",
        "stem_translations": [],
@@ -1499,8 +1523,8 @@
       },
       {
        "q_no": 34,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "34そろそろSắp sửa; đến lúc",
        "stem_translations": [],
@@ -1544,8 +1568,8 @@
       },
       {
        "q_no": 35,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "35それともHoặc là",
        "stem_translations": [],
@@ -1593,8 +1617,8 @@
    "questions": [
     {
      "q_no": 1,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "1妹(いもうと)と 町(まち)へ お祭(まつ)りを 見(み)に 行(い)った。(Tui) đã đi thị trấn để xem lễ hội cùng với em gái.",
      "stem_translations": [],
@@ -1639,8 +1663,8 @@
     },
     {
      "q_no": 2,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "2水着(みずぎ)を 着(き)た 姿(すがた)を 写真(しゃしん)に とった。(Tui) đã chụp ảnh dáng vẻ (khi) mặc đồ tắm.",
      "stem_translations": [],
@@ -1685,8 +1709,8 @@
     },
     {
      "q_no": 3,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "3おばあさんが 昔(むかし)の いろんな 物語(ものがたり)を 話(はな)して くれた。Bà đã kể cho (tui) nhiều câu chuyện của ngày xưa.",
      "stem_translations": [],
@@ -1731,8 +1755,8 @@
     },
     {
      "q_no": 4,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "4野菜(やさい)は 適当(てきとう)な 大(おお)きさに 切(き)れば いい。Rau thì nên cắt ra thành kích cỡ phù hợp.",
      "stem_translations": [],
@@ -1777,8 +1801,8 @@
     },
     {
      "q_no": 5,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "5会議室(かいぎしつ)での 喫煙(きつえん)は 絶対(ぜったい) 禁止(きんし)。Việc hút thuốc ở phòng họp thì cấm tuyệt đối.",
      "stem_translations": [],
@@ -1823,8 +1847,8 @@
     },
     {
      "q_no": 6,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "6もっと 詳(くわ)しく 説明(せつめい)して ください。Hãy giải thích chi tiết hơn nữa.",
      "stem_translations": [],
@@ -1869,8 +1893,8 @@
     },
     {
      "q_no": 7,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "76時(じ)5分(ふん)の 電車(でんしゃ)に 遅(おく)れて しまった。(Tui) đã trễ chuyến tàu 6h5 mất rồi.",
      "stem_translations": [],
@@ -1915,8 +1939,8 @@
     },
     {
      "q_no": 8,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "8お金(かね)を 数(かぞ)える 仕事(しごと)って?Cái công việc đếm tiền? 銀行員(ぎんこういん)だろう。Chắc là nhân viên ngân hàng hả?",
      "stem_translations": [],
@@ -1961,8 +1985,8 @@
     },
     {
      "q_no": 9,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "9冷(ひ)えた 体(からだ)を 温(あたた)めようと 思(おも)って、ストーブを つけた。(Tui) định làm ấm cơ thể lạnh lẽo, nên đã bật lò sưởi.",
      "stem_translations": [],
@@ -2007,8 +2031,8 @@
     },
     {
      "q_no": 10,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "10まわりの 人ひとたちから いろいろ お世話せわに なった。(Tui) đã được giúp đỡ nhiều thứ từ mọi người xung quanh.",
      "stem_translations": [],
@@ -2053,8 +2077,8 @@
     },
     {
      "q_no": 11,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "11もりの 緑みどりを 守まもらなければ ならない。Phải gìn giữ cây xanh của rừng.",
      "stem_translations": [],
@@ -2099,8 +2123,8 @@
     },
     {
      "q_no": 12,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "12毎日まいにち 家族かぞくと いっしょに いるのは しあわせです。Việc ở cùng gia đình mỗi ngày là niềm hạnh phúc.",
      "stem_translations": [],
@@ -2145,8 +2169,8 @@
     },
     {
      "q_no": 13,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "13彼かれは 人ひとに とても やさしい。Anh ấy rất hòa nhã với (mọi) người.",
      "stem_translations": [],
@@ -2191,8 +2215,8 @@
     },
     {
      "q_no": 14,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "14はずかしい 話はなしですが、昨日きのうの 試験しけんに パスしませんでした。Là chuyện xấu hổ nhưng, (tui) đã không đậu kỳ thi hôm qua.",
      "stem_translations": [],
@@ -2237,8 +2261,8 @@
     },
     {
      "q_no": 15,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "15口くちげんかから、なぐり合あう ように なった。Vì cãi nhau, nên đã trở nên đánh nhau.",
      "stem_translations": [],
@@ -2283,8 +2307,8 @@
     },
     {
      "q_no": 16,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "16親おやは 兄弟きょうだいを 育そだてるために、たいへん（ 苦労くろう ）しました。Cha mẹ đã rất gian khổ để nuôi dạy anh chị em (chúng mình).",
      "stem_translations": [],
@@ -2329,8 +2353,8 @@
     },
     {
      "q_no": 17,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "17今度こんどの 道路どうろ（ 工事こうじ ）は、材料ざいりょうの 値段ねだんが 上あがったので、お金かねが 足たりなく なりそうだ。Công trình xây dựng đường lần này thì, vì giá nguyên vật liệu tăng, nên có vẻ đã trở nên không đủ tiền.",
      "stem_translations": [],
@@ -2375,8 +2399,8 @@
     },
     {
      "q_no": 18,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "18この品物しなものは 壊こわれやすいので、（ 乱暴らんぼうに ）しないように。Vì hàng hóa này dễ vỡ, nên cố gắng đừng làm ẩu.",
      "stem_translations": [],
@@ -2421,8 +2445,8 @@
     },
     {
      "q_no": 19,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "19おおぜいの 前まえで 話はなしをすると、（ かたく ）なって 言いいたい ことが うまく 言いえない。Hễ mà nói chuyện trước nhiều người, thì (tui) sẽ trở nên cứng (miệng) và không thể nói trôi chảy đều muốn nói.",
      "stem_translations": [],
@@ -2467,8 +2491,8 @@
     },
     {
      "q_no": 20,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "20郵便局ゆうびんきょくでの 用事ようじが（ すんだら ）、すぐに そちらへ 行いきます。Sau khi xong việc ở bưu điện, (tui) sẽ đến đó ngay.",
      "stem_translations": [],
@@ -2513,8 +2537,8 @@
     },
     {
      "q_no": 21,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "21贈おくり物ものだから、店員てんいんに きれいな 紙かみで（ つつんで ）もらった。Vì là quà tặng, nên (tui) đã được nhân viên gói giùm bằng giấy đẹp.",
      "stem_translations": [],
@@ -2559,8 +2583,8 @@
     },
     {
      "q_no": 22,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "22あまり 人ひとに 知しられて いないが、（ なかなか ）おもしろい 映画えいがだった。Tuy được ít người biết nhưng, là bộ phim rất thú vị.",
      "stem_translations": [],
@@ -2605,8 +2629,8 @@
     },
     {
      "q_no": 23,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "23今日きょうから タバコを 止とめようと 思おもったけど、（ やっぱり ）だめだった。(Tui) đã định bỏ thuốc lá từ hôm nay nhưng, cuối cùng đã không được.",
      "stem_translations": [],
@@ -2651,8 +2675,8 @@
     },
     {
      "q_no": 24,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "24A「ぼくには 時間じかんがないよ。」Tớ thì không có thời gian đâu.\nB「時間じかんが ないって?（ つまり ）君きみも 行いきたくないというんだね。」(Nói) không có thời gian? Tóm lại, nghĩa là cậu cũng không muốn đi chứ gì.",
      "stem_translations": [],
@@ -2697,8 +2721,8 @@
     },
     {
      "q_no": 25,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "25田中たなかさんは 放送局ほうそうきょくの（ アナウンサー ）を しているので、声こえが いいです。Vì Tanaka là phát thanh viên của đài truyền hình, nên giọng tốt.",
      "stem_translations": [],
@@ -2743,8 +2767,8 @@
     },
     {
      "q_no": 26,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "26きみの かんがえどおりに すれば いいんじゃないか。Nếu làm theo suy nghĩ của cậu thì chẳng phải sẽ tốt sao?",
      "stem_translations": [],
@@ -2789,8 +2813,8 @@
     },
     {
      "q_no": 27,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "27この機械きかいに さわるな、と 注意ちゅういされました。(Tui) đã được nhắc nhở rằng cấm sờ vào cái máy này.",
      "stem_translations": [],
@@ -2835,8 +2859,8 @@
     },
     {
      "q_no": 28,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "28荷物にもつは 昨日きのう おくったから、今日きょう つかないはず はない。Vì hành lý đã gửi hôm qua, cho nên không có chuyện là hôm nay sẽ không tới.",
      "stem_translations": [],
@@ -2881,8 +2905,8 @@
     },
     {
      "q_no": 29,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "29彼かれの 書かいた 本ほんは ほとんど 読よみました。Sách mà anh ấy đã viết thì hầu như (tui) đã đọc.",
      "stem_translations": [],
@@ -2927,8 +2951,8 @@
     },
     {
      "q_no": 30,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "30日本製にほんせいの デジカメは 世界せかいで 有名ゆうめいです。Máy ảnh kỹ thuật số của Nhật thì nổi tiếng thế giới.",
      "stem_translations": [],
@@ -2973,8 +2997,8 @@
     },
     {
      "q_no": 31,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "31支度したくSửa soạn, chuẩn bị (chủ yếu là cơm nước, quần áo, đồ đạc,...)",
      "stem_translations": [],
@@ -3019,8 +3043,8 @@
     },
     {
      "q_no": 32,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "32特別とくべつĐặc biệt",
      "stem_translations": [],
@@ -3065,8 +3089,8 @@
     },
     {
      "q_no": 33,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "33植うわるĐược trồng, mọc",
      "stem_translations": [],
@@ -3111,8 +3135,8 @@
     },
     {
      "q_no": 34,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "34そろそろSắp sửa; đến lúc",
      "stem_translations": [],
@@ -3157,8 +3181,8 @@
     },
     {
      "q_no": 35,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの ことばの つかいかたで いちばん いい ものを 1・2・3・4から ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "35それともHoặc là",
      "stem_translations": [],
@@ -3213,13 +3237,13 @@
    "count": 35,
    "mondai_groups": [
     {
-     "mondai": null,
-     "title": "",
+     "mondai": "問題1",
+     "title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "questions": [
       {
        "q_no": 1,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "1この仕事しごとは 明日あしたまでに 終おわりそう（ は ）ありません。Công việc này không có vẻ sẽ hoàn thành vào ngày mai.",
        "stem_translations": [],
@@ -3263,8 +3287,8 @@
       },
       {
        "q_no": 2,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "2いい（ とか ）悪わるい（ とか ）みんなは 自分じぶんの 意見いけんばかり 言いって います。Nào là tốt, xấu, mọi người đang nói chỉ toàn là ý kiến của bản thân mình.",
        "stem_translations": [],
@@ -3308,8 +3332,8 @@
       },
       {
        "q_no": 3,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "3早はやく 病気びょうきが 治なおる（ と ）いいですね。Phải chi nhanh khỏi bệnh thì tốt nhỉ.",
        "stem_translations": [],
@@ -3353,8 +3377,8 @@
       },
       {
        "q_no": 4,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "4学生がくせいに 毎日まいにち 聞きく 練習れんしゅうを させる（ ように ）しています。(Tui) đang cho học sinh luyện nghe mỗi ngày.",
        "stem_translations": [],
@@ -3398,8 +3422,8 @@
       },
       {
        "q_no": 5,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "5おとうさん（ の ）入いれた コーヒーは とても おいしいです。Cà phê bố đã pha thì rất ngon.",
        "stem_translations": [],
@@ -3443,8 +3467,8 @@
       },
       {
        "q_no": 6,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "6そんなに（ 急いそがなくても ）いい。まだ 1時間じかんも あるから。Không cần phải vội đến thế. Vì vẫn còn cả 1 tiếng mà.",
        "stem_translations": [],
@@ -3488,8 +3512,8 @@
       },
       {
        "q_no": 7,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "7A「お子こさんも 連つれて 行いく?」Con (của bạn) cũng dẫn theo phải không?\nB「ううん。連つれて（ 行いかないつもりだ ）。」Không, (tui) định không dẫn theo.",
        "stem_translations": [],
@@ -3533,8 +3557,8 @@
       },
       {
        "q_no": 8,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "8もう少すこしで 前まえを 走はしって いる 車くるまに（ ぶつかりそうだった ）。Xém chút nữa là va chạm vào chiếc xe chạy phía trước rồi.",
        "stem_translations": [],
@@ -3578,8 +3602,8 @@
       },
       {
        "q_no": 9,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "9今いま、地震じしんが 起おこった A市しに 住すんで いる 彼女かのじょからの 連絡れんらくを（ 待まって いる ）。Hiện tại, (tui) đang chờ liên lạc từ bạn gái đang sinh sống ở thành phố A đã xãy ra động đất.",
        "stem_translations": [],
@@ -3623,8 +3647,8 @@
       },
       {
        "q_no": 10,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "10何回なんかいも タバコを やめなさいと 注意ちゅういして あげたのに、ちっとも（ 聞きいて くれようとは しない ）。(Tui) đã nhiều lần chú ý rằng \"hãy bỏ thuốc lá\" vậy mà, chẳng chịu nghe giùm.",
        "stem_translations": [],
@@ -3668,8 +3692,8 @@
       },
       {
        "q_no": 11,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "11あなた（ みたいに ）お金かねを たくさん 持もって いる 人ひとに なりたいなあ。(Tui) muốn trở thành người có rất nhiều tiền giống như bạn.",
        "stem_translations": [],
@@ -3713,8 +3737,8 @@
       },
       {
        "q_no": 12,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "12彼かれは いつも ドアを 開あけた（ ままで ）出でて 行いくので、いやだ。Vì anh ấy luôn để cửa mở y nguyên mà đi ra ngoài, nên (tui) không ưa.",
        "stem_translations": [],
@@ -3758,8 +3782,8 @@
       },
       {
        "q_no": 13,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "13嫁よめに（ 行いった ばかり ）のころ、娘むすめは 毎月まいつき 4回かいぐらい 帰かえって いたが、最近さいきんでは…。Hồi mới đi làm dâu, con gái (tui) về nhà mỗi tháng khoảng 4 lần nhưng, dạo gần đây thì...",
        "stem_translations": [],
@@ -3803,8 +3827,8 @@
       },
       {
        "q_no": 14,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "14A「山口やまぐちさんが 明日あした 帰国きこくするということは、（ ご存ぞんじでしょうか ）。」Chuyện Yammaguchi ngày mai sẽ về nước, (bạn) biết không?\nB「はい、昨日きのう 電話でんわを もらいました。」Biết, hôm qua (tui) đã nhận được điện thoại.",
        "stem_translations": [],
@@ -3848,8 +3872,8 @@
       },
       {
        "q_no": 15,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "15A「いつも 小説を 読よんで いるんですか。」(Bạn) luôn đọc tiểu thuyết hả?\nB「ええ。毎晩まいばん 寝ねる前まえに 少すこしでも 好すきな 小説しょうせつを（ 読よむ ように して います ）。」Vâng. mỗi tối (tui) luôn đọc tiểu thuyết yêu thích một chút trước khi ngủ.",
        "stem_translations": [],
@@ -3890,11 +3914,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題2",
+     "title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+     "questions": [
       {
        "q_no": 16,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "16A「車くるまを 田中たなかさんに 貸かしたと 聞ききましたが。」Nghe nói \"(bạn) đã cho Tanaka mượn xe hơi\".\nB「ええ。 彼女かのじょが ★ ★車くるまを借かりたい というので 貸かして あげました。」Vâng. Vì cô ấy (nói) muốn mượn xe nên (tui) đã cho mượn.",
        "stem_translations": [],
@@ -3938,8 +3968,8 @@
       },
       {
        "q_no": 17,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "17このテキストを 使つかって 勉強べんきょうすれば ★ ★日本語にほんごが できる ように なります。Nếu dùng sách này và học, sẽ trở nên có thể (biết) tiếng Nhật.",
        "stem_translations": [],
@@ -3983,8 +4013,8 @@
       },
       {
        "q_no": 18,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "18このレストランには ★ ★わたしの 好すきな 料理りょうりは 一ひとつも ない と言いっても いい。Cũng có thể nói rằng ở nhà hàng này chẳng có món ăn nào mà tui thích.",
        "stem_translations": [],
@@ -4028,8 +4058,8 @@
       },
       {
        "q_no": 19,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "19何なにか あったら いつでも よろしいが ★ ★私わたしに 電話でんわを ください。Nếu gặp chuyện gì thì cứ gọi điện cho tui bất cứ lúc nào cũng được.",
        "stem_translations": [],
@@ -4073,8 +4103,8 @@
       },
       {
        "q_no": 20,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "20昔むかし、あの 公園こうえんには 外国人がいこくじん しか ★ ★入はいれなかった そうだ。Ngày xưa, nghe nói là ở công viên này thì chỉ có người nước ngoài mới có thể vào được.",
        "stem_translations": [],
@@ -4115,11 +4145,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題3",
+     "title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+     "questions": [
       {
        "q_no": 21,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "我わが家やでは昨年さくねん、自転車じてんしゃ3台だいが次々つぎつぎと盗ぬすまれた。Năm ngoái nhà tui đã bị trộm lần lượt 3 chiếc xe đạp.どれも、自分じぶんの家いえの前まえでかぎをかけ忘わすれた夜よるのことだった。Vụ nào cũng, là vụ vào buổi tối đã quên khóa xe ở ngay trước nhà mình.2台だいはあとで21見みつかったが、2 chiếc đã được tìm thấy sau đó nhưng,中学生ちゅうがくせいの息子むすこの自転車じてんしゃは出でてこなかった。chiếc của đứa con trai là học sinh cấp 2 (của tui) thì đã không tìm ra.息子むすこが学校がっこうに通かようのに必要ひつようですので、Vì (xe đạp) cần thiết cho việc con trai (tui) đi học,新あたらしいのを買かった。nên đã mua chiếc mới.\n22それから半年はんとし。Sau đó nửa năm.すっかり忘わすれていたころ、Lúc (tui) đã hoàn toàn quên,交番こうばんから自転車じてんしゃが見みつかったと23連絡れんらくが入はいった。thì có liên lạc đã tìm thấy xe từ cảnh sát.取とりに行いくと、Khi đi lấy (xe),若わかい警察官けいさつかんの方かたがタイヤに空気くうきを入いれ、ほこりをふいて渡わたしてくれた。thì vị cảnh sát trẻ đã bơm bánh xe, lau bụi giùm rồi trao cho (tui).発見場所はっけんばしょから交番こうばんまで15分ふんもかけてかぎのかかった自転車じてんしゃを持もって運はこんでくれたということだった。Nghe nói (họ) đã mất tới 15 phút để mang chiếc xe đạp đã khóa từ nơi phát hiện đến đồn cảnh sát giùm (tui).警察官けいさつかんの仕事しごとだが、Tuy là công việc của cảnh sát nhưng,感謝かんしゃの24気持きもちでいっぱいになった。(tui) đã rất biết ơn.今いまでは短時間たんじかんの駐輪ちゅうりんでも、Bây giờ thì dù đậu xe trong thời gian ngắn,きちんとかぎをかける25ことにしている。(tui) cũng khóa xe cẩn thận.\n21",
        "stem_translations": [],
@@ -4163,8 +4199,8 @@
       },
       {
        "q_no": 22,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "我わが家やでは昨年さくねん、自転車じてんしゃ3台だいが次々つぎつぎと盗ぬすまれた。Năm ngoái nhà tui đã bị trộm lần lượt 3 chiếc xe đạp.どれも、自分じぶんの家いえの前まえでかぎをかけ忘わすれた夜よるのことだった。Vụ nào cũng, là vụ vào buổi tối đã quên khóa xe ở ngay trước nhà mình.2台だいはあとで21見みつかったが、2 chiếc đã được tìm thấy sau đó nhưng,中学生ちゅうがくせいの息子むすこの自転車じてんしゃは出でてこなかった。chiếc của đứa con trai là học sinh cấp 2 (của tui) thì đã không tìm ra.息子むすこが学校がっこうに通かようのに必要ひつようですので、Vì (xe đạp) cần thiết cho việc con trai (tui) đi học,新あたらしいのを買かった。nên đã mua chiếc mới.\n22それから半年はんとし。Sau đó nửa năm.すっかり忘わすれていたころ、Lúc (tui) đã hoàn toàn quên,交番こうばんから自転車じてんしゃが見みつかったと23連絡れんらくが入はいった。thì có liên lạc đã tìm thấy xe từ cảnh sát.取とりに行いくと、Khi đi lấy (xe),若わかい警察官けいさつかんの方かたがタイヤに空気くうきを入いれ、ほこりをふいて渡わたしてくれた。thì vị cảnh sát trẻ đã bơm bánh xe, lau bụi giùm rồi trao cho (tui).発見場所はっけんばしょから交番こうばんまで15分ふんもかけてかぎのかかった自転車じてんしゃを持もって運はこんでくれたということだった。Nghe nói (họ) đã mất tới 15 phút để mang chiếc xe đạp đã khóa từ nơi phát hiện đến đồn cảnh sát giùm (tui).警察官けいさつかんの仕事しごとだが、Tuy là công việc của cảnh sát nhưng,感謝かんしゃの24気持きもちでいっぱいになった。(tui) đã rất biết ơn.今いまでは短時間たんじかんの駐輪ちゅうりんでも、Bây giờ thì dù đậu xe trong thời gian ngắn,きちんとかぎをかける25ことにしている。(tui) cũng khóa xe cẩn thận.\n22",
        "stem_translations": [],
@@ -4208,8 +4244,8 @@
       },
       {
        "q_no": 23,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "我わが家やでは昨年さくねん、自転車じてんしゃ3台だいが次々つぎつぎと盗ぬすまれた。Năm ngoái nhà tui đã bị trộm lần lượt 3 chiếc xe đạp.どれも、自分じぶんの家いえの前まえでかぎをかけ忘わすれた夜よるのことだった。Vụ nào cũng, là vụ vào buổi tối đã quên khóa xe ở ngay trước nhà mình.2台だいはあとで21見みつかったが、2 chiếc đã được tìm thấy sau đó nhưng,中学生ちゅうがくせいの息子むすこの自転車じてんしゃは出でてこなかった。chiếc của đứa con trai là học sinh cấp 2 (của tui) thì đã không tìm ra.息子むすこが学校がっこうに通かようのに必要ひつようですので、Vì (xe đạp) cần thiết cho việc con trai (tui) đi học,新あたらしいのを買かった。nên đã mua chiếc mới.\n22それから半年はんとし。Sau đó nửa năm.すっかり忘わすれていたころ、Lúc (tui) đã hoàn toàn quên,交番こうばんから自転車じてんしゃが見みつかったと23連絡れんらくが入はいった。thì có liên lạc đã tìm thấy xe từ cảnh sát.取とりに行いくと、Khi đi lấy (xe),若わかい警察官けいさつかんの方かたがタイヤに空気くうきを入いれ、ほこりをふいて渡わたしてくれた。thì vị cảnh sát trẻ đã bơm bánh xe, lau bụi giùm rồi trao cho (tui).発見場所はっけんばしょから交番こうばんまで15分ふんもかけてかぎのかかった自転車じてんしゃを持もって運はこんでくれたということだった。Nghe nói (họ) đã mất tới 15 phút để mang chiếc xe đạp đã khóa từ nơi phát hiện đến đồn cảnh sát giùm (tui).警察官けいさつかんの仕事しごとだが、Tuy là công việc của cảnh sát nhưng,感謝かんしゃの24気持きもちでいっぱいになった。(tui) đã rất biết ơn.今いまでは短時間たんじかんの駐輪ちゅうりんでも、Bây giờ thì dù đậu xe trong thời gian ngắn,きちんとかぎをかける25ことにしている。(tui) cũng khóa xe cẩn thận.\n23",
        "stem_translations": [],
@@ -4253,8 +4289,8 @@
       },
       {
        "q_no": 24,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "我わが家やでは昨年さくねん、自転車じてんしゃ3台だいが次々つぎつぎと盗ぬすまれた。Năm ngoái nhà tui đã bị trộm lần lượt 3 chiếc xe đạp.どれも、自分じぶんの家いえの前まえでかぎをかけ忘わすれた夜よるのことだった。Vụ nào cũng, là vụ vào buổi tối đã quên khóa xe ở ngay trước nhà mình.2台だいはあとで21見みつかったが、2 chiếc đã được tìm thấy sau đó nhưng,中学生ちゅうがくせいの息子むすこの自転車じてんしゃは出でてこなかった。chiếc của đứa con trai là học sinh cấp 2 (của tui) thì đã không tìm ra.息子むすこが学校がっこうに通かようのに必要ひつようですので、Vì (xe đạp) cần thiết cho việc con trai (tui) đi học,新あたらしいのを買かった。nên đã mua chiếc mới.\n22それから半年はんとし。Sau đó nửa năm.すっかり忘わすれていたころ、Lúc (tui) đã hoàn toàn quên,交番こうばんから自転車じてんしゃが見みつかったと23連絡れんらくが入はいった。thì có liên lạc đã tìm thấy xe từ cảnh sát.取とりに行いくと、Khi đi lấy (xe),若わかい警察官けいさつかんの方かたがタイヤに空気くうきを入いれ、ほこりをふいて渡わたしてくれた。thì vị cảnh sát trẻ đã bơm bánh xe, lau bụi giùm rồi trao cho (tui).発見場所はっけんばしょから交番こうばんまで15分ふんもかけてかぎのかかった自転車じてんしゃを持もって運はこんでくれたということだった。Nghe nói (họ) đã mất tới 15 phút để mang chiếc xe đạp đã khóa từ nơi phát hiện đến đồn cảnh sát giùm (tui).警察官けいさつかんの仕事しごとだが、Tuy là công việc của cảnh sát nhưng,感謝かんしゃの24気持きもちでいっぱいになった。(tui) đã rất biết ơn.今いまでは短時間たんじかんの駐輪ちゅうりんでも、Bây giờ thì dù đậu xe trong thời gian ngắn,きちんとかぎをかける25ことにしている。(tui) cũng khóa xe cẩn thận.\n24",
        "stem_translations": [],
@@ -4298,8 +4334,8 @@
       },
       {
        "q_no": 25,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "我わが家やでは昨年さくねん、自転車じてんしゃ3台だいが次々つぎつぎと盗ぬすまれた。Năm ngoái nhà tui đã bị trộm lần lượt 3 chiếc xe đạp.どれも、自分じぶんの家いえの前まえでかぎをかけ忘わすれた夜よるのことだった。Vụ nào cũng, là vụ vào buổi tối đã quên khóa xe ở ngay trước nhà mình.2台だいはあとで21見みつかったが、2 chiếc đã được tìm thấy sau đó nhưng,中学生ちゅうがくせいの息子むすこの自転車じてんしゃは出でてこなかった。chiếc của đứa con trai là học sinh cấp 2 (của tui) thì đã không tìm ra.息子むすこが学校がっこうに通かようのに必要ひつようですので、Vì (xe đạp) cần thiết cho việc con trai (tui) đi học,新あたらしいのを買かった。nên đã mua chiếc mới.\n22それから半年はんとし。Sau đó nửa năm.すっかり忘わすれていたころ、Lúc (tui) đã hoàn toàn quên,交番こうばんから自転車じてんしゃが見みつかったと23連絡れんらくが入はいった。thì có liên lạc đã tìm thấy xe từ cảnh sát.取とりに行いくと、Khi đi lấy (xe),若わかい警察官けいさつかんの方かたがタイヤに空気くうきを入いれ、ほこりをふいて渡わたしてくれた。thì vị cảnh sát trẻ đã bơm bánh xe, lau bụi giùm rồi trao cho (tui).発見場所はっけんばしょから交番こうばんまで15分ふんもかけてかぎのかかった自転車じてんしゃを持もって運はこんでくれたということだった。Nghe nói (họ) đã mất tới 15 phút để mang chiếc xe đạp đã khóa từ nơi phát hiện đến đồn cảnh sát giùm (tui).警察官けいさつかんの仕事しごとだが、Tuy là công việc của cảnh sát nhưng,感謝かんしゃの24気持きもちでいっぱいになった。(tui) đã rất biết ơn.今いまでは短時間たんじかんの駐輪ちゅうりんでも、Bây giờ thì dù đậu xe trong thời gian ngắn,きちんとかぎをかける25ことにしている。(tui) cũng khóa xe cẩn thận.\n25",
        "stem_translations": [],
@@ -4340,11 +4376,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題4",
+     "title": "つぎの（ 1 ）から（ 4 ）の文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
+     "questions": [
       {
        "q_no": 26,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "つぎの（ 1 ）から（ 4 ）の文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
        "subgroup": "dokkai",
        "stem": "（ 1 ）\n中学校ちゅうがっこう3年生ねんせいのぼくはもうすぐ卒業そつぎょうです。Tui là học sinh (cấp 2) năm 3 sắp tốt nghiệp.1、2年生ねんせいの時ときに学校がっこうに行いかずに休やすんでばかりいました。Hồi năm 1 và 2 (tui) đã không đến trường mà toàn là nghỉ.でも、たくさんの友ともだちが心配しんぱいして家いえに来きてくれました。Nhưng, nhiều bạn bè đã lo lắng và đến nhà (tui).その助たすけもあり、Với sự giúp đỡ đó,3年ねんになってからはあまり休やすまずに毎日学校まいにちがっこうに通かようようになりました。mà sau khi sang năm 3 thì (tui) đã có thể tới trường mỗi ngày mà không nghỉ.\n1、2年生ねんせいの勉強べんきょうが分わからなかった時ときに、Khi không hiểu bài (học) của năm 1 và 2,「いっしょに勉強べんきょうしよう」と言いってくれた友ともだちもいました。thì cũng có bạn đã nói với (tui) rằng \"cùng học chung nhé!\".おかげで、これからの仕事しごとのことも決きまりました。Nhờ trời, mà chuyện về công việc từ bây giờ cũng đã được quyết định.もう卒業そつぎょうまで残のこりが少すくないですが、(thời gian học) còn lại cho đến khi tốt nghiệp cũng không nhiều nhưng,最後さいごまで中学校ちゅうがっこうの生活せいかつを楽たのしみたいと思おもいますtui muốn tận hưởng cuộc sống (học sinh) cấp 2 cho đến cuối cùng.\n(林佳樹はやしよしき「友ともだちの助たすけで卒業そつぎょう」より、一部改いちぶかい)Theo Hayasshiyoshiki \"Tốt nghiệp nhờ sự trợ giúp của bạn bè\", đã chỉnh sửa 1 phần\n26この人はこれからどうしますか。Người này từ nay sẽ thế nào?",
        "stem_translations": [],
@@ -4388,8 +4430,8 @@
       },
       {
        "q_no": 27,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "つぎの（ 1 ）から（ 4 ）の文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
        "subgroup": "dokkai",
        "stem": "（ 2 ）\n日本にほんに来きて驚おどろいたことは、どこでもタバコを吸すう人ひとがいることだ。Đến Nhật, điều (tui) ngạc nhiên là việc \"ở đâu cũng có người hút thuốc\".それにタバコを吸すう女性じょせいも多おおい。Hơn nữa, phụ nữ hút thuốc cũng đông.タバコの煙けむりはとても臭くさいし、Khói thuốc lá rất hôi,病気びょうきの原因げんいんにもなる。và cũng là nguyên nhân gây bệnh.なぜ吸すいたがるのか。Tại sao (người ta) lại muốn hút vậy?日本にほんの会社かいしゃは忙いそがしいし、Công ty ở Nhật thì (công việc) bận rộn,競争きょうそうも激はげしい。rồi nào là cạnh tranh cũng dữ dội.みんなが疲つかれを感かんじているから、Vì mọi người cảm thấy mệt mỏi,その疲つかれを取とりたがるのだろう。nên chắc là muốn thoát khỏi sự mệt mỏi đó.ほかにも、若者わかものがタバコを吸すうことをりっぱで、大人おとならしいと思おもっていることもあるし、Ngoài ra, cũng có trường hợp người trẻ nghĩ việc hút thuốc là hay ho, trưởng thành,タバコ店みせや自動販売機じどうはんばいきなどの数かずが多おおく、買かいやすいこともある。rồi nào là số lượng cửa hàng thuốc lá hay máy bán thuốc lá tự động cũng nhiều, nên dễ mua.もし、買かいにくくすれば吸すう人ひとが少すこしは減へるのではないか。Nếu làm cho khó mua thì chắc là người hút sẽ giảm một chút.\n(日本語検定試験研究会にほんごけんていしけんけんきゅうかい「雑文集ざつぶんしゅう」による)Theo Nhóm nghiên cứu kỳ thi năng lực tiếng Nhật\n27筆者ひっしゃはタバコを吸すうことについて、どう思おもっていますか。Tác giả đang nghĩ sao về việc hút thuốc.",
        "stem_translations": [],
@@ -4433,8 +4475,8 @@
       },
       {
        "q_no": 28,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "つぎの（ 1 ）から（ 4 ）の文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
        "subgroup": "dokkai",
        "stem": "（ 3 ）\n先日せんじつ5歳さいの娘むすめと雨あめの中なか、車くるまで出でかけた時ときのことです。(Đây) là chuyện của lúc đi ra ngoài trong mưa bằng xe hơi với đứa con gái 5 tuổi (của tui) mấy hôm trước.雨あめに濡ぬれた桜さくらを見みて、私わたしが「桜さくらが散ちっちゃうね。かわいそうだね」というと、Khi (tui) nói \"hoa anh đào sẽ rụng mất thôi. Tội nghiệp nhỉ.\" vì thấy hoa anh đào bị ướt mưa,娘むすめは「でも、昨日きのうはいいお天気てんきだったから、きっとお花はなも喉のどが渇かわいてたんだよ。雨あめが降ふって、おいしいおいしいと言いってるよ」と言いった。thì con gái (tui) đã nói rằng \"Nhưng, vì hôm qua thời tiết tốt, nên chắc chắn hoa cũng đã khát nước đấy. Trời mưa, và rồi (hoa) đang nói là \"ngon quá ngon quá\" đấy\".\nたしかに、前日ぜんじつの日曜日にちようびは天気てんきもよく、とてもいい花見はなみの日ひなのに、Đúng là, chủ nhật mấy hôm trước đó là ngày trời đẹp, rất tốt để ngắm hoa vậy mà,当日とうじつは雨あめが降ふっていると、hôm nay khi trời đang mưa,「散ちってしまう」と寂さびしく思おもうが、(tui) đã suy nghĩ tiêu cực rằng \"sẽ rụng mất thôi\", nhưng,娘むすめのように考かんがえたら、雨あめの中なかでいっぱい咲さいた桜さくらも楽たのしく見みられるものだなと思おもった。(tui) nghĩ \"nếu suy nghĩ giống như con gái (tui), sẽ thấy được rằng rất nhiều hoa anh đào đã nỡ cũng vui vẻ trong mưa\".大人おとなになると、Khi trở thành người lớn,物事ものごとをこれもよくない、それもよくないと思おもうことが多おおくなるが、sẽ hay suy nghĩ mọi chuyện rằng cái này cũng không tốt, cái kia cũng không tốt nhưng,娘むすめには今いまのまま、どんなことも美うつくしく考かんがえられる人間にんげんに育そだってほしい。(tui) muốn con gái (tui) khôn lớn thành người có thể suy nghĩ đẹp đẽ về mọi thứ giống như hiện tại.\n(大内弥鈴おおうちやすずの文ぶんより、一部改いちぶかい)Theo văn của Oouchiyasuzu, đã chỉnh sửa 1 phần\n28子こどもは大人おとなとどこが違ちがっていますか。Trẻ con khác với người lớn ở chỗ nào?",
        "stem_translations": [],
@@ -4478,8 +4520,8 @@
       },
       {
        "q_no": 29,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "つぎの（ 1 ）から（ 4 ）の文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
        "subgroup": "dokkai",
        "stem": "（ 4 ）\nわが店みせのカレーは最初さいしょ、Cà ri của quán chúng tui thì lúc đầu,そのからさが今いままでにないというので、100人中にんちゅう80人にんが好すきだと言いいました。vì (người ta) nói rằng cho đến nay thì độ cay đó chưa từng có, nên trong 100 người thì 80 người đã nói là thích.ですけど、からいのは体からだによくないと言いわれ始はじめてから、Nhưng, từ khi được đồn rằng (đồ ăn) cay sẽ không tốt cho sức khỏe,半分はんぶんになってしまいました。thì (số người nói thích) đã trở nên (giảm) còn 1 nửa.そこで、味あじをソフトに変かえました。Do đó, (chúng tui) đã thay đổi nhẹ mùi vị.すると、60人にんにまで上あがりました。Khi đó, đã tăng lên đến thành 60 người.それでは普通ふつうのカレーと変かわらないというので、Sau đó vì (người ta) nói rằng (mùi vị) không khác với cà ri bình thường,今いまは最初さいしょの4分ぷんの1まで落おちています。nên hiện tại đã rớt xuống đến 1/4 của lúc đầu.\nどのようにお客きゃくさんの口くちに合あうカレーを作つくるのかこれから考かんがえなければならないことです。Từ bây giờ, (chúng tui) phải suy nghĩ sẽ làm món cà ri như thế nào đó để vừa miệng khách hàng.\n\n29今いま、お客きゃくさんはこの店みせのカレーをどう思おもっていますか。Hiện tại, khách đang nghĩ sao về cà ri của quán này?",
        "stem_translations": [],
@@ -4522,11 +4564,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題5",
+     "title": "つぎの文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
+     "questions": [
       {
        "q_no": 30,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
        "subgroup": "dokkai",
        "stem": "1964年ねんの東京とうきょうオリンピックのころから、Từ hồi Olympic Tokyo năm 1964,日本にほんの経済けいざいは速はやいスピードで発展はってんし始はじめた。kinh tế Nhật Bản đã bắt đầu phát triển với tốc độ nhanh.それと一緒いっしょに東京とうきょうはごみがどんどん多おおくなってきました。Cùng với điều đó, Tokyo, rác đã dần trở nên nhiều.30みんながものを大切たいせつに使つかうより、捨すてるほうがいいと思おもって何なんでも捨すてるようになったからです。Do mọi người đã trở nên vứt bỏ mọi thứ vì nghĩ rằng vứt bỏ sẽ tốt hơn là sử dụng đồ vật 1 cách trân trọng.\n東京とうきょうの町まちのごみ置おき場ばにはいろいろなものが捨すてられています。Ở nơi để rác của (các) thị trấn ở Tokyo thì có rất nhiều thứ được vứt.まだ使つかえるテレビやステレオ、冷蔵庫れいぞうこや椅子いすなどが捨すててあります。(Người ta) vứt những thứ vẫn còn sử dụng được như là tivi, dàn âm thanh, tủ lạnh, ghế,...そのほか、家庭かていではプラスチック製品せいひんをたくさん使つかっています。Ngoài ra, ở nhà thì sử dụng rất nhiều đồ nhựa.スーパーでは肉にくも果物くだものもプラスチックに入いれて売うっています。Ở siêu thị thì cả thịt lẫn trái cây đều cho vào (túi,...) nhựa và bán.ですから、それを毎日買まいにちかうとプラスチックのごみが増ふえてしまいます。Vì vậy, nếu mua cái đó mỗi ngày, rác nhựa sẽ tăng lên mất thôi.スーパーでの買かい物ものは便利べんりでいいのですが、Mua sắm ở siêu thị thì tiện lợi và tốt nhưng,これが困こまった問題もんだいです。đó là vấn đề rắc rối.若わかい人ひとはコーラやジュースをよく飲のみますが、Người trẻ thường uống cocacola hay nước ép trái cây nhưng,飲のんだ後あとの缶かんもごみになります。lon sau khi uống cũng sẽ trở thành rác.また、会社かいしゃではコピーやファクシミリを使つかうので、Ngoài ra, vì ở công ty thì sử dụng (máy) photo hay fax,紙かみがたくさん捨すてられます。nên giấy bị vứt đi rất nhiều.\nそれで、東京とうきょうにはごみを捨すてる場所ばしょがなくなって困こまっています。Do đó, ở Tokyo mà không có nơi đổ rác thì sẽ rắc rối.今いままでは、何なにも考かんがえないですぐ捨すてていました。Cho đến nay, (tui) đã vứt (rác) ngay mà chẳng nghĩ ngợi gì cả.31しかし、新聞紙しんぶんしからはトイレットペーパーやノートを作つくることができます。Nhưng, từ giấy báo thì có thể làm ra giấy vệ sinh hay vở.このようにこれからは使つかったものをもう一度使いちどつかうことを考かんがえなければならないでしょう。Như vậy, từ bây giờ chắc là phải suy nghĩ cách sử dụng lại đồ đã sử dụng giống như thế.32日本にほんは外国がいこくから石油せきゆ・木材もくざいなどたくさんの資源しげんを輸入ゆにゅうして、いろいろなものを作つくっています。Nhật Bản đang nhập khẩu rất nhiều tài nguyên như dầu mỏ hay nguyên liệu gỗ từ nước ngoài, rồi làm ra nhiều thứ.一度使いちどつかったものをまた使つかえば、Nếu dùng lại đồ đã sử dụng 1 lần,その資源しげんを大切たいせつに使つかうことができるのです。thì có thể sử dụng nguồn tài nguyên đó 1 cách tiết kiệm.\n30東京とうきょうでは人々ひとびとはどうしてそんなにたくさんゴミを捨すてるのか。Ở Tokyo thì tại sao người ta vứt rác nhiều như vậy?",
        "stem_translations": [],
@@ -4570,8 +4618,8 @@
       },
       {
        "q_no": 31,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
        "subgroup": "dokkai",
        "stem": "1964年ねんの東京とうきょうオリンピックのころから、Từ hồi Olympic Tokyo năm 1964,日本にほんの経済けいざいは速はやいスピードで発展はってんし始はじめた。kinh tế Nhật Bản đã bắt đầu phát triển với tốc độ nhanh.それと一緒いっしょに東京とうきょうはごみがどんどん多おおくなってきました。Cùng với điều đó, Tokyo, rác đã dần trở nên nhiều.30みんながものを大切たいせつに使つかうより、捨すてるほうがいいと思おもって何なんでも捨すてるようになったからです。Do mọi người đã trở nên vứt bỏ mọi thứ vì nghĩ rằng vứt bỏ sẽ tốt hơn là sử dụng đồ vật 1 cách trân trọng.\n東京とうきょうの町まちのごみ置おき場ばにはいろいろなものが捨すてられています。Ở nơi để rác của (các) thị trấn ở Tokyo thì có rất nhiều thứ được vứt.まだ使つかえるテレビやステレオ、冷蔵庫れいぞうこや椅子いすなどが捨すててあります。(Người ta) vứt những thứ vẫn còn sử dụng được như là tivi, dàn âm thanh, tủ lạnh, ghế,...そのほか、家庭かていではプラスチック製品せいひんをたくさん使つかっています。Ngoài ra, ở nhà thì sử dụng rất nhiều đồ nhựa.スーパーでは肉にくも果物くだものもプラスチックに入いれて売うっています。Ở siêu thị thì cả thịt lẫn trái cây đều cho vào (túi,...) nhựa và bán.ですから、それを毎日買まいにちかうとプラスチックのごみが増ふえてしまいます。Vì vậy, nếu mua cái đó mỗi ngày, rác nhựa sẽ tăng lên mất thôi.スーパーでの買かい物ものは便利べんりでいいのですが、Mua sắm ở siêu thị thì tiện lợi và tốt nhưng,これが困こまった問題もんだいです。đó là vấn đề rắc rối.若わかい人ひとはコーラやジュースをよく飲のみますが、Người trẻ thường uống cocacola hay nước ép trái cây nhưng,飲のんだ後あとの缶かんもごみになります。lon sau khi uống cũng sẽ trở thành rác.また、会社かいしゃではコピーやファクシミリを使つかうので、Ngoài ra, vì ở công ty thì sử dụng (máy) photo hay fax,紙かみがたくさん捨すてられます。nên giấy bị vứt đi rất nhiều.\nそれで、東京とうきょうにはごみを捨すてる場所ばしょがなくなって困こまっています。Do đó, ở Tokyo mà không có nơi đổ rác thì sẽ rắc rối.今いままでは、何なにも考かんがえないですぐ捨すてていました。Cho đến nay, (tui) đã vứt (rác) ngay mà chẳng nghĩ ngợi gì cả.31しかし、新聞紙しんぶんしからはトイレットペーパーやノートを作つくることができます。Nhưng, từ giấy báo thì có thể làm ra giấy vệ sinh hay vở.このようにこれからは使つかったものをもう一度使いちどつかうことを考かんがえなければならないでしょう。Như vậy, từ bây giờ chắc là phải suy nghĩ cách sử dụng lại đồ đã sử dụng giống như thế.32日本にほんは外国がいこくから石油せきゆ・木材もくざいなどたくさんの資源しげんを輸入ゆにゅうして、いろいろなものを作つくっています。Nhật Bản đang nhập khẩu rất nhiều tài nguyên như dầu mỏ hay nguyên liệu gỗ từ nước ngoài, rồi làm ra nhiều thứ.一度使いちどつかったものをまた使つかえば、Nếu dùng lại đồ đã sử dụng 1 lần,その資源しげんを大切たいせつに使つかうことができるのです。thì có thể sử dụng nguồn tài nguyên đó 1 cách tiết kiệm.\n31「このように」とあるが、どのようにすることか。Có từ \"このように\", (đó) là việc làm như thế nào?",
        "stem_translations": [],
@@ -4615,8 +4663,8 @@
       },
       {
        "q_no": 32,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
        "subgroup": "dokkai",
        "stem": "1964年ねんの東京とうきょうオリンピックのころから、Từ hồi Olympic Tokyo năm 1964,日本にほんの経済けいざいは速はやいスピードで発展はってんし始はじめた。kinh tế Nhật Bản đã bắt đầu phát triển với tốc độ nhanh.それと一緒いっしょに東京とうきょうはごみがどんどん多おおくなってきました。Cùng với điều đó, Tokyo, rác đã dần trở nên nhiều.30みんながものを大切たいせつに使つかうより、捨すてるほうがいいと思おもって何なんでも捨すてるようになったからです。Do mọi người đã trở nên vứt bỏ mọi thứ vì nghĩ rằng vứt bỏ sẽ tốt hơn là sử dụng đồ vật 1 cách trân trọng.\n東京とうきょうの町まちのごみ置おき場ばにはいろいろなものが捨すてられています。Ở nơi để rác của (các) thị trấn ở Tokyo thì có rất nhiều thứ được vứt.まだ使つかえるテレビやステレオ、冷蔵庫れいぞうこや椅子いすなどが捨すててあります。(Người ta) vứt những thứ vẫn còn sử dụng được như là tivi, dàn âm thanh, tủ lạnh, ghế,...そのほか、家庭かていではプラスチック製品せいひんをたくさん使つかっています。Ngoài ra, ở nhà thì sử dụng rất nhiều đồ nhựa.スーパーでは肉にくも果物くだものもプラスチックに入いれて売うっています。Ở siêu thị thì cả thịt lẫn trái cây đều cho vào (túi,...) nhựa và bán.ですから、それを毎日買まいにちかうとプラスチックのごみが増ふえてしまいます。Vì vậy, nếu mua cái đó mỗi ngày, rác nhựa sẽ tăng lên mất thôi.スーパーでの買かい物ものは便利べんりでいいのですが、Mua sắm ở siêu thị thì tiện lợi và tốt nhưng,これが困こまった問題もんだいです。đó là vấn đề rắc rối.若わかい人ひとはコーラやジュースをよく飲のみますが、Người trẻ thường uống cocacola hay nước ép trái cây nhưng,飲のんだ後あとの缶かんもごみになります。lon sau khi uống cũng sẽ trở thành rác.また、会社かいしゃではコピーやファクシミリを使つかうので、Ngoài ra, vì ở công ty thì sử dụng (máy) photo hay fax,紙かみがたくさん捨すてられます。nên giấy bị vứt đi rất nhiều.\nそれで、東京とうきょうにはごみを捨すてる場所ばしょがなくなって困こまっています。Do đó, ở Tokyo mà không có nơi đổ rác thì sẽ rắc rối.今いままでは、何なにも考かんがえないですぐ捨すてていました。Cho đến nay, (tui) đã vứt (rác) ngay mà chẳng nghĩ ngợi gì cả.31しかし、新聞紙しんぶんしからはトイレットペーパーやノートを作つくることができます。Nhưng, từ giấy báo thì có thể làm ra giấy vệ sinh hay vở.このようにこれからは使つかったものをもう一度使いちどつかうことを考かんがえなければならないでしょう。Như vậy, từ bây giờ chắc là phải suy nghĩ cách sử dụng lại đồ đã sử dụng giống như thế.32日本にほんは外国がいこくから石油せきゆ・木材もくざいなどたくさんの資源しげんを輸入ゆにゅうして、いろいろなものを作つくっています。Nhật Bản đang nhập khẩu rất nhiều tài nguyên như dầu mỏ hay nguyên liệu gỗ từ nước ngoài, rồi làm ra nhiều thứ.一度使いちどつかったものをまた使つかえば、Nếu dùng lại đồ đã sử dụng 1 lần,その資源しげんを大切たいせつに使つかうことができるのです。thì có thể sử dụng nguồn tài nguyên đó 1 cách tiết kiệm.\n32筆者ひっしゃの考かんがえに合あうものはどれか。Câu khớp với suy nghĩ của tác giả là câu nào?",
        "stem_translations": [],
@@ -4660,8 +4708,8 @@
       },
       {
        "q_no": 33,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
        "subgroup": "dokkai",
        "stem": "1964年ねんの東京とうきょうオリンピックのころから、Từ hồi Olympic Tokyo năm 1964,日本にほんの経済けいざいは速はやいスピードで発展はってんし始はじめた。kinh tế Nhật Bản đã bắt đầu phát triển với tốc độ nhanh.それと一緒いっしょに東京とうきょうはごみがどんどん多おおくなってきました。Cùng với điều đó, Tokyo, rác đã dần trở nên nhiều.30みんながものを大切たいせつに使つかうより、捨すてるほうがいいと思おもって何なんでも捨すてるようになったからです。Do mọi người đã trở nên vứt bỏ mọi thứ vì nghĩ rằng vứt bỏ sẽ tốt hơn là sử dụng đồ vật 1 cách trân trọng.\n東京とうきょうの町まちのごみ置おき場ばにはいろいろなものが捨すてられています。Ở nơi để rác của (các) thị trấn ở Tokyo thì có rất nhiều thứ được vứt.まだ使つかえるテレビやステレオ、冷蔵庫れいぞうこや椅子いすなどが捨すててあります。(Người ta) vứt những thứ vẫn còn sử dụng được như là tivi, dàn âm thanh, tủ lạnh, ghế,...そのほか、家庭かていではプラスチック製品せいひんをたくさん使つかっています。Ngoài ra, ở nhà thì sử dụng rất nhiều đồ nhựa.スーパーでは肉にくも果物くだものもプラスチックに入いれて売うっています。Ở siêu thị thì cả thịt lẫn trái cây đều cho vào (túi,...) nhựa và bán.ですから、それを毎日買まいにちかうとプラスチックのごみが増ふえてしまいます。Vì vậy, nếu mua cái đó mỗi ngày, rác nhựa sẽ tăng lên mất thôi.スーパーでの買かい物ものは便利べんりでいいのですが、Mua sắm ở siêu thị thì tiện lợi và tốt nhưng,これが困こまった問題もんだいです。đó là vấn đề rắc rối.若わかい人ひとはコーラやジュースをよく飲のみますが、Người trẻ thường uống cocacola hay nước ép trái cây nhưng,飲のんだ後あとの缶かんもごみになります。lon sau khi uống cũng sẽ trở thành rác.また、会社かいしゃではコピーやファクシミリを使つかうので、Ngoài ra, vì ở công ty thì sử dụng (máy) photo hay fax,紙かみがたくさん捨すてられます。nên giấy bị vứt đi rất nhiều.\nそれで、東京とうきょうにはごみを捨すてる場所ばしょがなくなって困こまっています。Do đó, ở Tokyo mà không có nơi đổ rác thì sẽ rắc rối.今いままでは、何なにも考かんがえないですぐ捨すてていました。Cho đến nay, (tui) đã vứt (rác) ngay mà chẳng nghĩ ngợi gì cả.31しかし、新聞紙しんぶんしからはトイレットペーパーやノートを作つくることができます。Nhưng, từ giấy báo thì có thể làm ra giấy vệ sinh hay vở.このようにこれからは使つかったものをもう一度使いちどつかうことを考かんがえなければならないでしょう。Như vậy, từ bây giờ chắc là phải suy nghĩ cách sử dụng lại đồ đã sử dụng giống như thế.32日本にほんは外国がいこくから石油せきゆ・木材もくざいなどたくさんの資源しげんを輸入ゆにゅうして、いろいろなものを作つくっています。Nhật Bản đang nhập khẩu rất nhiều tài nguyên như dầu mỏ hay nguyên liệu gỗ từ nước ngoài, rồi làm ra nhiều thứ.一度使いちどつかったものをまた使つかえば、Nếu dùng lại đồ đã sử dụng 1 lần,その資源しげんを大切たいせつに使つかうことができるのです。thì có thể sử dụng nguồn tài nguyên đó 1 cách tiết kiệm.\n33ゴミはどのように生うまれたのか。Rác được sinh ra như thế nào?",
        "stem_translations": [],
@@ -4702,11 +4750,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題6",
+     "title": "下(した)を 見(み)て、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
+     "questions": [
       {
        "q_no": 34,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題6",
+       "mondai_title": "下(した)を 見(み)て、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
        "subgroup": "dokkai",
        "stem": "外国料理がいこくりょうりを楽たのしむ会かいHội thưởng thức món ăn ngoại quốcアパートのみなさんMọi người ở chung cư ơiおいしい料理交流会りょうりこうりゅうかいのお知しらせです。Thông báo về hội giao lưu thức ăn ngon.35東洋料理とうようりょうりから西洋料理せいようりょうりまでの各国かっこくの料理作りょうりづくりを楽たのしみながら、世界せかいの食文化しょくぶんかを体験たいけんしてみませんか。Cùng thử vừa thưởng thức nấu các món ăn của các nước từ phương Đông đến phương Tây vừa trải nghiệm văn hóa ăn uống của thế giới không?六むっつの国くにの調理師ちょうりしがわざわざ自分じぶんの国くにから会場かいじょうへいらっしゃいます。Có các đầu bếp của 6 nước cất công đến hội trường từ đất nước của họ.みなさん、どうぞ、ご参加さんかください。Mọi người, xin mời hãy tham gia.- - - - - - - - -35日時にちじ：11月がつ6日むいか（土ど）～ 11月がつ7日なのか（日にち）10時じ ～ 15時じNgày giờ: từ 6/11 (thứ 7) đến 7/11 (chủ nhật), 10h đến 15h場所ばしょ：市民しみんセンターĐịa điểm: trung tâm thị dân内容ないよう：中国ちゅうごく、タイ、韓国かんこく、フランス、イタリア、ブラジルNội dung: Trung Quốc, Thái, Hàn Quốc, Pháp, Ý, Brazil34対象たいしょう：アパートに住すんでいる日本人にほんじん（18歳以上さいいじょう、30人にん）Đối tượng: người Nhật đang sống tại chung cư (từ 18 tuổi trở lên, 30 người)費用ひよう：材料費ざいりょうひを2,000円えんいただきますChi phí: nhận 2.000 yên phí nguyên liệu申し込こみ：電話でんわか、直接ちょくせつにセンターへĐăng ký: bằng điện thoại hoặc trực tiếp đến trung tâm受付うけつけ：10月がつ25日にちから始はじまりますTiếp nhận: bắt đầu từ 25/10- - - - - - - - -※ 359時じ30分ぷんにはお集あつまりください。Hãy tập trung vào lúc 9h30.※ 35二日間ふつかかんの内容ないようは同おなじですから、どちらかの日ひを選えらんで申し込こんでください。Vì nội dung của 2 ngày giống nhau, nên hãy chọn 1 trong 2 và đăng ký.※ 火ひを使つかう場所ばしょなので、お子こさんをお連つれにならないでください。Vì là nơi dùng lửa, nên đừng dẫn trẻ em theo.※ 35ちょっと汚よごれやすい場所ばしょなので、軽かるい服装ふくそうをお勧(すす)めします。Vì là nơi hơi dễ bẩn, nên sẽ khuyến khích mặc quần áo đơn giản.\n34どんな人ひとが参加さんかすることができますか。Người như thế nào sẽ có thể tham gia?",
        "stem_translations": [],
@@ -4750,8 +4804,8 @@
       },
       {
        "q_no": 35,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題6",
+       "mondai_title": "下(した)を 見(み)て、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
        "subgroup": "dokkai",
        "stem": "外国料理がいこくりょうりを楽たのしむ会かいHội thưởng thức món ăn ngoại quốcアパートのみなさんMọi người ở chung cư ơiおいしい料理交流会りょうりこうりゅうかいのお知しらせです。Thông báo về hội giao lưu thức ăn ngon.35東洋料理とうようりょうりから西洋料理せいようりょうりまでの各国かっこくの料理作りょうりづくりを楽たのしみながら、世界せかいの食文化しょくぶんかを体験たいけんしてみませんか。Cùng thử vừa thưởng thức nấu các món ăn của các nước từ phương Đông đến phương Tây vừa trải nghiệm văn hóa ăn uống của thế giới không?六むっつの国くにの調理師ちょうりしがわざわざ自分じぶんの国くにから会場かいじょうへいらっしゃいます。Có các đầu bếp của 6 nước cất công đến hội trường từ đất nước của họ.みなさん、どうぞ、ご参加さんかください。Mọi người, xin mời hãy tham gia.- - - - - - - - -35日時にちじ：11月がつ6日むいか（土ど）～ 11月がつ7日なのか（日にち）10時じ ～ 15時じNgày giờ: từ 6/11 (thứ 7) đến 7/11 (chủ nhật), 10h đến 15h場所ばしょ：市民しみんセンターĐịa điểm: trung tâm thị dân内容ないよう：中国ちゅうごく、タイ、韓国かんこく、フランス、イタリア、ブラジルNội dung: Trung Quốc, Thái, Hàn Quốc, Pháp, Ý, Brazil34対象たいしょう：アパートに住すんでいる日本人にほんじん（18歳以上さいいじょう、30人にん）Đối tượng: người Nhật đang sống tại chung cư (từ 18 tuổi trở lên, 30 người)費用ひよう：材料費ざいりょうひを2,000円えんいただきますChi phí: nhận 2.000 yên phí nguyên liệu申し込こみ：電話でんわか、直接ちょくせつにセンターへĐăng ký: bằng điện thoại hoặc trực tiếp đến trung tâm受付うけつけ：10月がつ25日にちから始はじまりますTiếp nhận: bắt đầu từ 25/10- - - - - - - - -※ 359時じ30分ぷんにはお集あつまりください。Hãy tập trung vào lúc 9h30.※ 35二日間ふつかかんの内容ないようは同おなじですから、どちらかの日ひを選えらんで申し込こんでください。Vì nội dung của 2 ngày giống nhau, nên hãy chọn 1 trong 2 và đăng ký.※ 火ひを使つかう場所ばしょなので、お子こさんをお連つれにならないでください。Vì là nơi dùng lửa, nên đừng dẫn trẻ em theo.※ 35ちょっと汚よごれやすい場所ばしょなので、軽かるい服装ふくそうをお勧(すす)めします。Vì là nơi hơi dễ bẩn, nên sẽ khuyến khích mặc quần áo đơn giản.\n35知しらせの内容ないようと合あっているものはどれですか。Câu khớp với nội dung thông báo là câu nào?",
        "stem_translations": [],
@@ -4799,8 +4853,8 @@
    "questions": [
     {
      "q_no": 1,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "1この仕事しごとは 明日あしたまでに 終おわりそう（ は ）ありません。Công việc này không có vẻ sẽ hoàn thành vào ngày mai.",
      "stem_translations": [],
@@ -4845,8 +4899,8 @@
     },
     {
      "q_no": 2,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "2いい（ とか ）悪わるい（ とか ）みんなは 自分じぶんの 意見いけんばかり 言いって います。Nào là tốt, xấu, mọi người đang nói chỉ toàn là ý kiến của bản thân mình.",
      "stem_translations": [],
@@ -4891,8 +4945,8 @@
     },
     {
      "q_no": 3,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "3早はやく 病気びょうきが 治なおる（ と ）いいですね。Phải chi nhanh khỏi bệnh thì tốt nhỉ.",
      "stem_translations": [],
@@ -4937,8 +4991,8 @@
     },
     {
      "q_no": 4,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "4学生がくせいに 毎日まいにち 聞きく 練習れんしゅうを させる（ ように ）しています。(Tui) đang cho học sinh luyện nghe mỗi ngày.",
      "stem_translations": [],
@@ -4983,8 +5037,8 @@
     },
     {
      "q_no": 5,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "5おとうさん（ の ）入いれた コーヒーは とても おいしいです。Cà phê bố đã pha thì rất ngon.",
      "stem_translations": [],
@@ -5029,8 +5083,8 @@
     },
     {
      "q_no": 6,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "6そんなに（ 急いそがなくても ）いい。まだ 1時間じかんも あるから。Không cần phải vội đến thế. Vì vẫn còn cả 1 tiếng mà.",
      "stem_translations": [],
@@ -5075,8 +5129,8 @@
     },
     {
      "q_no": 7,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "7A「お子こさんも 連つれて 行いく?」Con (của bạn) cũng dẫn theo phải không?\nB「ううん。連つれて（ 行いかないつもりだ ）。」Không, (tui) định không dẫn theo.",
      "stem_translations": [],
@@ -5121,8 +5175,8 @@
     },
     {
      "q_no": 8,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "8もう少すこしで 前まえを 走はしって いる 車くるまに（ ぶつかりそうだった ）。Xém chút nữa là va chạm vào chiếc xe chạy phía trước rồi.",
      "stem_translations": [],
@@ -5167,8 +5221,8 @@
     },
     {
      "q_no": 9,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "9今いま、地震じしんが 起おこった A市しに 住すんで いる 彼女かのじょからの 連絡れんらくを（ 待まって いる ）。Hiện tại, (tui) đang chờ liên lạc từ bạn gái đang sinh sống ở thành phố A đã xãy ra động đất.",
      "stem_translations": [],
@@ -5213,8 +5267,8 @@
     },
     {
      "q_no": 10,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "10何回なんかいも タバコを やめなさいと 注意ちゅういして あげたのに、ちっとも（ 聞きいて くれようとは しない ）。(Tui) đã nhiều lần chú ý rằng \"hãy bỏ thuốc lá\" vậy mà, chẳng chịu nghe giùm.",
      "stem_translations": [],
@@ -5259,8 +5313,8 @@
     },
     {
      "q_no": 11,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "11あなた（ みたいに ）お金かねを たくさん 持もって いる 人ひとに なりたいなあ。(Tui) muốn trở thành người có rất nhiều tiền giống như bạn.",
      "stem_translations": [],
@@ -5305,8 +5359,8 @@
     },
     {
      "q_no": 12,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "12彼かれは いつも ドアを 開あけた（ ままで ）出でて 行いくので、いやだ。Vì anh ấy luôn để cửa mở y nguyên mà đi ra ngoài, nên (tui) không ưa.",
      "stem_translations": [],
@@ -5351,8 +5405,8 @@
     },
     {
      "q_no": 13,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "13嫁よめに（ 行いった ばかり ）のころ、娘むすめは 毎月まいつき 4回かいぐらい 帰かえって いたが、最近さいきんでは…。Hồi mới đi làm dâu, con gái (tui) về nhà mỗi tháng khoảng 4 lần nhưng, dạo gần đây thì...",
      "stem_translations": [],
@@ -5397,8 +5451,8 @@
     },
     {
      "q_no": 14,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "14A「山口やまぐちさんが 明日あした 帰国きこくするということは、（ ご存ぞんじでしょうか ）。」Chuyện Yammaguchi ngày mai sẽ về nước, (bạn) biết không?\nB「はい、昨日きのう 電話でんわを もらいました。」Biết, hôm qua (tui) đã nhận được điện thoại.",
      "stem_translations": [],
@@ -5443,8 +5497,8 @@
     },
     {
      "q_no": 15,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "15A「いつも 小説を 読よんで いるんですか。」(Bạn) luôn đọc tiểu thuyết hả?\nB「ええ。毎晩まいばん 寝ねる前まえに 少すこしでも 好すきな 小説しょうせつを（ 読よむ ように して います ）。」Vâng. mỗi tối (tui) luôn đọc tiểu thuyết yêu thích một chút trước khi ngủ.",
      "stem_translations": [],
@@ -5489,8 +5543,8 @@
     },
     {
      "q_no": 16,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "16A「車くるまを 田中たなかさんに 貸かしたと 聞ききましたが。」Nghe nói \"(bạn) đã cho Tanaka mượn xe hơi\".\nB「ええ。 彼女かのじょが ★ ★車くるまを借かりたい というので 貸かして あげました。」Vâng. Vì cô ấy (nói) muốn mượn xe nên (tui) đã cho mượn.",
      "stem_translations": [],
@@ -5531,12 +5585,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "bunpou_ordering"
     },
     {
      "q_no": 17,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "17このテキストを 使つかって 勉強べんきょうすれば ★ ★日本語にほんごが できる ように なります。Nếu dùng sách này và học, sẽ trở nên có thể (biết) tiếng Nhật.",
      "stem_translations": [],
@@ -5577,12 +5631,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "bunpou_ordering"
     },
     {
      "q_no": 18,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "18このレストランには ★ ★わたしの 好すきな 料理りょうりは 一ひとつも ない と言いっても いい。Cũng có thể nói rằng ở nhà hàng này chẳng có món ăn nào mà tui thích.",
      "stem_translations": [],
@@ -5623,12 +5677,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "bunpou_ordering"
     },
     {
      "q_no": 19,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "19何なにか あったら いつでも よろしいが ★ ★私わたしに 電話でんわを ください。Nếu gặp chuyện gì thì cứ gọi điện cho tui bất cứ lúc nào cũng được.",
      "stem_translations": [],
@@ -5669,12 +5723,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "bunpou_ordering"
     },
     {
      "q_no": 20,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "★ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "20昔むかし、あの 公園こうえんには 外国人がいこくじん しか ★ ★入はいれなかった そうだ。Ngày xưa, nghe nói là ở công viên này thì chỉ có người nước ngoài mới có thể vào được.",
      "stem_translations": [],
@@ -5715,12 +5769,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "bunpou_ordering"
     },
     {
      "q_no": 21,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "我わが家やでは昨年さくねん、自転車じてんしゃ3台だいが次々つぎつぎと盗ぬすまれた。Năm ngoái nhà tui đã bị trộm lần lượt 3 chiếc xe đạp.どれも、自分じぶんの家いえの前まえでかぎをかけ忘わすれた夜よるのことだった。Vụ nào cũng, là vụ vào buổi tối đã quên khóa xe ở ngay trước nhà mình.2台だいはあとで21見みつかったが、2 chiếc đã được tìm thấy sau đó nhưng,中学生ちゅうがくせいの息子むすこの自転車じてんしゃは出でてこなかった。chiếc của đứa con trai là học sinh cấp 2 (của tui) thì đã không tìm ra.息子むすこが学校がっこうに通かようのに必要ひつようですので、Vì (xe đạp) cần thiết cho việc con trai (tui) đi học,新あたらしいのを買かった。nên đã mua chiếc mới.\n22それから半年はんとし。Sau đó nửa năm.すっかり忘わすれていたころ、Lúc (tui) đã hoàn toàn quên,交番こうばんから自転車じてんしゃが見みつかったと23連絡れんらくが入はいった。thì có liên lạc đã tìm thấy xe từ cảnh sát.取とりに行いくと、Khi đi lấy (xe),若わかい警察官けいさつかんの方かたがタイヤに空気くうきを入いれ、ほこりをふいて渡わたしてくれた。thì vị cảnh sát trẻ đã bơm bánh xe, lau bụi giùm rồi trao cho (tui).発見場所はっけんばしょから交番こうばんまで15分ふんもかけてかぎのかかった自転車じてんしゃを持もって運はこんでくれたということだった。Nghe nói (họ) đã mất tới 15 phút để mang chiếc xe đạp đã khóa từ nơi phát hiện đến đồn cảnh sát giùm (tui).警察官けいさつかんの仕事しごとだが、Tuy là công việc của cảnh sát nhưng,感謝かんしゃの24気持きもちでいっぱいになった。(tui) đã rất biết ơn.今いまでは短時間たんじかんの駐輪ちゅうりんでも、Bây giờ thì dù đậu xe trong thời gian ngắn,きちんとかぎをかける25ことにしている。(tui) cũng khóa xe cẩn thận.\n21",
      "stem_translations": [],
@@ -5761,12 +5815,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 22,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "我わが家やでは昨年さくねん、自転車じてんしゃ3台だいが次々つぎつぎと盗ぬすまれた。Năm ngoái nhà tui đã bị trộm lần lượt 3 chiếc xe đạp.どれも、自分じぶんの家いえの前まえでかぎをかけ忘わすれた夜よるのことだった。Vụ nào cũng, là vụ vào buổi tối đã quên khóa xe ở ngay trước nhà mình.2台だいはあとで21見みつかったが、2 chiếc đã được tìm thấy sau đó nhưng,中学生ちゅうがくせいの息子むすこの自転車じてんしゃは出でてこなかった。chiếc của đứa con trai là học sinh cấp 2 (của tui) thì đã không tìm ra.息子むすこが学校がっこうに通かようのに必要ひつようですので、Vì (xe đạp) cần thiết cho việc con trai (tui) đi học,新あたらしいのを買かった。nên đã mua chiếc mới.\n22それから半年はんとし。Sau đó nửa năm.すっかり忘わすれていたころ、Lúc (tui) đã hoàn toàn quên,交番こうばんから自転車じてんしゃが見みつかったと23連絡れんらくが入はいった。thì có liên lạc đã tìm thấy xe từ cảnh sát.取とりに行いくと、Khi đi lấy (xe),若わかい警察官けいさつかんの方かたがタイヤに空気くうきを入いれ、ほこりをふいて渡わたしてくれた。thì vị cảnh sát trẻ đã bơm bánh xe, lau bụi giùm rồi trao cho (tui).発見場所はっけんばしょから交番こうばんまで15分ふんもかけてかぎのかかった自転車じてんしゃを持もって運はこんでくれたということだった。Nghe nói (họ) đã mất tới 15 phút để mang chiếc xe đạp đã khóa từ nơi phát hiện đến đồn cảnh sát giùm (tui).警察官けいさつかんの仕事しごとだが、Tuy là công việc của cảnh sát nhưng,感謝かんしゃの24気持きもちでいっぱいになった。(tui) đã rất biết ơn.今いまでは短時間たんじかんの駐輪ちゅうりんでも、Bây giờ thì dù đậu xe trong thời gian ngắn,きちんとかぎをかける25ことにしている。(tui) cũng khóa xe cẩn thận.\n22",
      "stem_translations": [],
@@ -5807,12 +5861,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 23,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "我わが家やでは昨年さくねん、自転車じてんしゃ3台だいが次々つぎつぎと盗ぬすまれた。Năm ngoái nhà tui đã bị trộm lần lượt 3 chiếc xe đạp.どれも、自分じぶんの家いえの前まえでかぎをかけ忘わすれた夜よるのことだった。Vụ nào cũng, là vụ vào buổi tối đã quên khóa xe ở ngay trước nhà mình.2台だいはあとで21見みつかったが、2 chiếc đã được tìm thấy sau đó nhưng,中学生ちゅうがくせいの息子むすこの自転車じてんしゃは出でてこなかった。chiếc của đứa con trai là học sinh cấp 2 (của tui) thì đã không tìm ra.息子むすこが学校がっこうに通かようのに必要ひつようですので、Vì (xe đạp) cần thiết cho việc con trai (tui) đi học,新あたらしいのを買かった。nên đã mua chiếc mới.\n22それから半年はんとし。Sau đó nửa năm.すっかり忘わすれていたころ、Lúc (tui) đã hoàn toàn quên,交番こうばんから自転車じてんしゃが見みつかったと23連絡れんらくが入はいった。thì có liên lạc đã tìm thấy xe từ cảnh sát.取とりに行いくと、Khi đi lấy (xe),若わかい警察官けいさつかんの方かたがタイヤに空気くうきを入いれ、ほこりをふいて渡わたしてくれた。thì vị cảnh sát trẻ đã bơm bánh xe, lau bụi giùm rồi trao cho (tui).発見場所はっけんばしょから交番こうばんまで15分ふんもかけてかぎのかかった自転車じてんしゃを持もって運はこんでくれたということだった。Nghe nói (họ) đã mất tới 15 phút để mang chiếc xe đạp đã khóa từ nơi phát hiện đến đồn cảnh sát giùm (tui).警察官けいさつかんの仕事しごとだが、Tuy là công việc của cảnh sát nhưng,感謝かんしゃの24気持きもちでいっぱいになった。(tui) đã rất biết ơn.今いまでは短時間たんじかんの駐輪ちゅうりんでも、Bây giờ thì dù đậu xe trong thời gian ngắn,きちんとかぎをかける25ことにしている。(tui) cũng khóa xe cẩn thận.\n23",
      "stem_translations": [],
@@ -5853,12 +5907,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 24,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "我わが家やでは昨年さくねん、自転車じてんしゃ3台だいが次々つぎつぎと盗ぬすまれた。Năm ngoái nhà tui đã bị trộm lần lượt 3 chiếc xe đạp.どれも、自分じぶんの家いえの前まえでかぎをかけ忘わすれた夜よるのことだった。Vụ nào cũng, là vụ vào buổi tối đã quên khóa xe ở ngay trước nhà mình.2台だいはあとで21見みつかったが、2 chiếc đã được tìm thấy sau đó nhưng,中学生ちゅうがくせいの息子むすこの自転車じてんしゃは出でてこなかった。chiếc của đứa con trai là học sinh cấp 2 (của tui) thì đã không tìm ra.息子むすこが学校がっこうに通かようのに必要ひつようですので、Vì (xe đạp) cần thiết cho việc con trai (tui) đi học,新あたらしいのを買かった。nên đã mua chiếc mới.\n22それから半年はんとし。Sau đó nửa năm.すっかり忘わすれていたころ、Lúc (tui) đã hoàn toàn quên,交番こうばんから自転車じてんしゃが見みつかったと23連絡れんらくが入はいった。thì có liên lạc đã tìm thấy xe từ cảnh sát.取とりに行いくと、Khi đi lấy (xe),若わかい警察官けいさつかんの方かたがタイヤに空気くうきを入いれ、ほこりをふいて渡わたしてくれた。thì vị cảnh sát trẻ đã bơm bánh xe, lau bụi giùm rồi trao cho (tui).発見場所はっけんばしょから交番こうばんまで15分ふんもかけてかぎのかかった自転車じてんしゃを持もって運はこんでくれたということだった。Nghe nói (họ) đã mất tới 15 phút để mang chiếc xe đạp đã khóa từ nơi phát hiện đến đồn cảnh sát giùm (tui).警察官けいさつかんの仕事しごとだが、Tuy là công việc của cảnh sát nhưng,感謝かんしゃの24気持きもちでいっぱいになった。(tui) đã rất biết ơn.今いまでは短時間たんじかんの駐輪ちゅうりんでも、Bây giờ thì dù đậu xe trong thời gian ngắn,きちんとかぎをかける25ことにしている。(tui) cũng khóa xe cẩn thận.\n24",
      "stem_translations": [],
@@ -5899,12 +5953,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 25,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "21から 25に 何を 入れますか。文章(ぶんしょう)の 意味(いみ)を 考(かんが)えて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "我わが家やでは昨年さくねん、自転車じてんしゃ3台だいが次々つぎつぎと盗ぬすまれた。Năm ngoái nhà tui đã bị trộm lần lượt 3 chiếc xe đạp.どれも、自分じぶんの家いえの前まえでかぎをかけ忘わすれた夜よるのことだった。Vụ nào cũng, là vụ vào buổi tối đã quên khóa xe ở ngay trước nhà mình.2台だいはあとで21見みつかったが、2 chiếc đã được tìm thấy sau đó nhưng,中学生ちゅうがくせいの息子むすこの自転車じてんしゃは出でてこなかった。chiếc của đứa con trai là học sinh cấp 2 (của tui) thì đã không tìm ra.息子むすこが学校がっこうに通かようのに必要ひつようですので、Vì (xe đạp) cần thiết cho việc con trai (tui) đi học,新あたらしいのを買かった。nên đã mua chiếc mới.\n22それから半年はんとし。Sau đó nửa năm.すっかり忘わすれていたころ、Lúc (tui) đã hoàn toàn quên,交番こうばんから自転車じてんしゃが見みつかったと23連絡れんらくが入はいった。thì có liên lạc đã tìm thấy xe từ cảnh sát.取とりに行いくと、Khi đi lấy (xe),若わかい警察官けいさつかんの方かたがタイヤに空気くうきを入いれ、ほこりをふいて渡わたしてくれた。thì vị cảnh sát trẻ đã bơm bánh xe, lau bụi giùm rồi trao cho (tui).発見場所はっけんばしょから交番こうばんまで15分ふんもかけてかぎのかかった自転車じてんしゃを持もって運はこんでくれたということだった。Nghe nói (họ) đã mất tới 15 phút để mang chiếc xe đạp đã khóa từ nơi phát hiện đến đồn cảnh sát giùm (tui).警察官けいさつかんの仕事しごとだが、Tuy là công việc của cảnh sát nhưng,感謝かんしゃの24気持きもちでいっぱいになった。(tui) đã rất biết ơn.今いまでは短時間たんじかんの駐輪ちゅうりんでも、Bây giờ thì dù đậu xe trong thời gian ngắn,きちんとかぎをかける25ことにしている。(tui) cũng khóa xe cẩn thận.\n25",
      "stem_translations": [],
@@ -5945,12 +5999,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 26,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "つぎの（ 1 ）から（ 4 ）の文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
      "subgroup": "dokkai",
      "stem": "（ 1 ）\n中学校ちゅうがっこう3年生ねんせいのぼくはもうすぐ卒業そつぎょうです。Tui là học sinh (cấp 2) năm 3 sắp tốt nghiệp.1、2年生ねんせいの時ときに学校がっこうに行いかずに休やすんでばかりいました。Hồi năm 1 và 2 (tui) đã không đến trường mà toàn là nghỉ.でも、たくさんの友ともだちが心配しんぱいして家いえに来きてくれました。Nhưng, nhiều bạn bè đã lo lắng và đến nhà (tui).その助たすけもあり、Với sự giúp đỡ đó,3年ねんになってからはあまり休やすまずに毎日学校まいにちがっこうに通かようようになりました。mà sau khi sang năm 3 thì (tui) đã có thể tới trường mỗi ngày mà không nghỉ.\n1、2年生ねんせいの勉強べんきょうが分わからなかった時ときに、Khi không hiểu bài (học) của năm 1 và 2,「いっしょに勉強べんきょうしよう」と言いってくれた友ともだちもいました。thì cũng có bạn đã nói với (tui) rằng \"cùng học chung nhé!\".おかげで、これからの仕事しごとのことも決きまりました。Nhờ trời, mà chuyện về công việc từ bây giờ cũng đã được quyết định.もう卒業そつぎょうまで残のこりが少すくないですが、(thời gian học) còn lại cho đến khi tốt nghiệp cũng không nhiều nhưng,最後さいごまで中学校ちゅうがっこうの生活せいかつを楽たのしみたいと思おもいますtui muốn tận hưởng cuộc sống (học sinh) cấp 2 cho đến cuối cùng.\n(林佳樹はやしよしき「友ともだちの助たすけで卒業そつぎょう」より、一部改いちぶかい)Theo Hayasshiyoshiki \"Tốt nghiệp nhờ sự trợ giúp của bạn bè\", đã chỉnh sửa 1 phần\n26この人はこれからどうしますか。Người này từ nay sẽ thế nào?",
      "stem_translations": [],
@@ -5991,12 +6045,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 27,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "つぎの（ 1 ）から（ 4 ）の文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
      "subgroup": "dokkai",
      "stem": "（ 2 ）\n日本にほんに来きて驚おどろいたことは、どこでもタバコを吸すう人ひとがいることだ。Đến Nhật, điều (tui) ngạc nhiên là việc \"ở đâu cũng có người hút thuốc\".それにタバコを吸すう女性じょせいも多おおい。Hơn nữa, phụ nữ hút thuốc cũng đông.タバコの煙けむりはとても臭くさいし、Khói thuốc lá rất hôi,病気びょうきの原因げんいんにもなる。và cũng là nguyên nhân gây bệnh.なぜ吸すいたがるのか。Tại sao (người ta) lại muốn hút vậy?日本にほんの会社かいしゃは忙いそがしいし、Công ty ở Nhật thì (công việc) bận rộn,競争きょうそうも激はげしい。rồi nào là cạnh tranh cũng dữ dội.みんなが疲つかれを感かんじているから、Vì mọi người cảm thấy mệt mỏi,その疲つかれを取とりたがるのだろう。nên chắc là muốn thoát khỏi sự mệt mỏi đó.ほかにも、若者わかものがタバコを吸すうことをりっぱで、大人おとならしいと思おもっていることもあるし、Ngoài ra, cũng có trường hợp người trẻ nghĩ việc hút thuốc là hay ho, trưởng thành,タバコ店みせや自動販売機じどうはんばいきなどの数かずが多おおく、買かいやすいこともある。rồi nào là số lượng cửa hàng thuốc lá hay máy bán thuốc lá tự động cũng nhiều, nên dễ mua.もし、買かいにくくすれば吸すう人ひとが少すこしは減へるのではないか。Nếu làm cho khó mua thì chắc là người hút sẽ giảm một chút.\n(日本語検定試験研究会にほんごけんていしけんけんきゅうかい「雑文集ざつぶんしゅう」による)Theo Nhóm nghiên cứu kỳ thi năng lực tiếng Nhật\n27筆者ひっしゃはタバコを吸すうことについて、どう思おもっていますか。Tác giả đang nghĩ sao về việc hút thuốc.",
      "stem_translations": [],
@@ -6037,12 +6091,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 28,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "つぎの（ 1 ）から（ 4 ）の文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
      "subgroup": "dokkai",
      "stem": "（ 3 ）\n先日せんじつ5歳さいの娘むすめと雨あめの中なか、車くるまで出でかけた時ときのことです。(Đây) là chuyện của lúc đi ra ngoài trong mưa bằng xe hơi với đứa con gái 5 tuổi (của tui) mấy hôm trước.雨あめに濡ぬれた桜さくらを見みて、私わたしが「桜さくらが散ちっちゃうね。かわいそうだね」というと、Khi (tui) nói \"hoa anh đào sẽ rụng mất thôi. Tội nghiệp nhỉ.\" vì thấy hoa anh đào bị ướt mưa,娘むすめは「でも、昨日きのうはいいお天気てんきだったから、きっとお花はなも喉のどが渇かわいてたんだよ。雨あめが降ふって、おいしいおいしいと言いってるよ」と言いった。thì con gái (tui) đã nói rằng \"Nhưng, vì hôm qua thời tiết tốt, nên chắc chắn hoa cũng đã khát nước đấy. Trời mưa, và rồi (hoa) đang nói là \"ngon quá ngon quá\" đấy\".\nたしかに、前日ぜんじつの日曜日にちようびは天気てんきもよく、とてもいい花見はなみの日ひなのに、Đúng là, chủ nhật mấy hôm trước đó là ngày trời đẹp, rất tốt để ngắm hoa vậy mà,当日とうじつは雨あめが降ふっていると、hôm nay khi trời đang mưa,「散ちってしまう」と寂さびしく思おもうが、(tui) đã suy nghĩ tiêu cực rằng \"sẽ rụng mất thôi\", nhưng,娘むすめのように考かんがえたら、雨あめの中なかでいっぱい咲さいた桜さくらも楽たのしく見みられるものだなと思おもった。(tui) nghĩ \"nếu suy nghĩ giống như con gái (tui), sẽ thấy được rằng rất nhiều hoa anh đào đã nỡ cũng vui vẻ trong mưa\".大人おとなになると、Khi trở thành người lớn,物事ものごとをこれもよくない、それもよくないと思おもうことが多おおくなるが、sẽ hay suy nghĩ mọi chuyện rằng cái này cũng không tốt, cái kia cũng không tốt nhưng,娘むすめには今いまのまま、どんなことも美うつくしく考かんがえられる人間にんげんに育そだってほしい。(tui) muốn con gái (tui) khôn lớn thành người có thể suy nghĩ đẹp đẽ về mọi thứ giống như hiện tại.\n(大内弥鈴おおうちやすずの文ぶんより、一部改いちぶかい)Theo văn của Oouchiyasuzu, đã chỉnh sửa 1 phần\n28子こどもは大人おとなとどこが違ちがっていますか。Trẻ con khác với người lớn ở chỗ nào?",
      "stem_translations": [],
@@ -6083,12 +6137,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 29,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "つぎの（ 1 ）から（ 4 ）の文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
      "subgroup": "dokkai",
      "stem": "（ 4 ）\nわが店みせのカレーは最初さいしょ、Cà ri của quán chúng tui thì lúc đầu,そのからさが今いままでにないというので、100人中にんちゅう80人にんが好すきだと言いいました。vì (người ta) nói rằng cho đến nay thì độ cay đó chưa từng có, nên trong 100 người thì 80 người đã nói là thích.ですけど、からいのは体からだによくないと言いわれ始はじめてから、Nhưng, từ khi được đồn rằng (đồ ăn) cay sẽ không tốt cho sức khỏe,半分はんぶんになってしまいました。thì (số người nói thích) đã trở nên (giảm) còn 1 nửa.そこで、味あじをソフトに変かえました。Do đó, (chúng tui) đã thay đổi nhẹ mùi vị.すると、60人にんにまで上あがりました。Khi đó, đã tăng lên đến thành 60 người.それでは普通ふつうのカレーと変かわらないというので、Sau đó vì (người ta) nói rằng (mùi vị) không khác với cà ri bình thường,今いまは最初さいしょの4分ぷんの1まで落おちています。nên hiện tại đã rớt xuống đến 1/4 của lúc đầu.\nどのようにお客きゃくさんの口くちに合あうカレーを作つくるのかこれから考かんがえなければならないことです。Từ bây giờ, (chúng tui) phải suy nghĩ sẽ làm món cà ri như thế nào đó để vừa miệng khách hàng.\n\n29今いま、お客きゃくさんはこの店みせのカレーをどう思おもっていますか。Hiện tại, khách đang nghĩ sao về cà ri của quán này?",
      "stem_translations": [],
@@ -6135,12 +6189,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 30,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
      "subgroup": "dokkai",
      "stem": "1964年ねんの東京とうきょうオリンピックのころから、Từ hồi Olympic Tokyo năm 1964,日本にほんの経済けいざいは速はやいスピードで発展はってんし始はじめた。kinh tế Nhật Bản đã bắt đầu phát triển với tốc độ nhanh.それと一緒いっしょに東京とうきょうはごみがどんどん多おおくなってきました。Cùng với điều đó, Tokyo, rác đã dần trở nên nhiều.30みんながものを大切たいせつに使つかうより、捨すてるほうがいいと思おもって何なんでも捨すてるようになったからです。Do mọi người đã trở nên vứt bỏ mọi thứ vì nghĩ rằng vứt bỏ sẽ tốt hơn là sử dụng đồ vật 1 cách trân trọng.\n東京とうきょうの町まちのごみ置おき場ばにはいろいろなものが捨すてられています。Ở nơi để rác của (các) thị trấn ở Tokyo thì có rất nhiều thứ được vứt.まだ使つかえるテレビやステレオ、冷蔵庫れいぞうこや椅子いすなどが捨すててあります。(Người ta) vứt những thứ vẫn còn sử dụng được như là tivi, dàn âm thanh, tủ lạnh, ghế,...そのほか、家庭かていではプラスチック製品せいひんをたくさん使つかっています。Ngoài ra, ở nhà thì sử dụng rất nhiều đồ nhựa.スーパーでは肉にくも果物くだものもプラスチックに入いれて売うっています。Ở siêu thị thì cả thịt lẫn trái cây đều cho vào (túi,...) nhựa và bán.ですから、それを毎日買まいにちかうとプラスチックのごみが増ふえてしまいます。Vì vậy, nếu mua cái đó mỗi ngày, rác nhựa sẽ tăng lên mất thôi.スーパーでの買かい物ものは便利べんりでいいのですが、Mua sắm ở siêu thị thì tiện lợi và tốt nhưng,これが困こまった問題もんだいです。đó là vấn đề rắc rối.若わかい人ひとはコーラやジュースをよく飲のみますが、Người trẻ thường uống cocacola hay nước ép trái cây nhưng,飲のんだ後あとの缶かんもごみになります。lon sau khi uống cũng sẽ trở thành rác.また、会社かいしゃではコピーやファクシミリを使つかうので、Ngoài ra, vì ở công ty thì sử dụng (máy) photo hay fax,紙かみがたくさん捨すてられます。nên giấy bị vứt đi rất nhiều.\nそれで、東京とうきょうにはごみを捨すてる場所ばしょがなくなって困こまっています。Do đó, ở Tokyo mà không có nơi đổ rác thì sẽ rắc rối.今いままでは、何なにも考かんがえないですぐ捨すてていました。Cho đến nay, (tui) đã vứt (rác) ngay mà chẳng nghĩ ngợi gì cả.31しかし、新聞紙しんぶんしからはトイレットペーパーやノートを作つくることができます。Nhưng, từ giấy báo thì có thể làm ra giấy vệ sinh hay vở.このようにこれからは使つかったものをもう一度使いちどつかうことを考かんがえなければならないでしょう。Như vậy, từ bây giờ chắc là phải suy nghĩ cách sử dụng lại đồ đã sử dụng giống như thế.32日本にほんは外国がいこくから石油せきゆ・木材もくざいなどたくさんの資源しげんを輸入ゆにゅうして、いろいろなものを作つくっています。Nhật Bản đang nhập khẩu rất nhiều tài nguyên như dầu mỏ hay nguyên liệu gỗ từ nước ngoài, rồi làm ra nhiều thứ.一度使いちどつかったものをまた使つかえば、Nếu dùng lại đồ đã sử dụng 1 lần,その資源しげんを大切たいせつに使つかうことができるのです。thì có thể sử dụng nguồn tài nguyên đó 1 cách tiết kiệm.\n30東京とうきょうでは人々ひとびとはどうしてそんなにたくさんゴミを捨すてるのか。Ở Tokyo thì tại sao người ta vứt rác nhiều như vậy?",
      "stem_translations": [],
@@ -6181,12 +6235,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 31,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
      "subgroup": "dokkai",
      "stem": "1964年ねんの東京とうきょうオリンピックのころから、Từ hồi Olympic Tokyo năm 1964,日本にほんの経済けいざいは速はやいスピードで発展はってんし始はじめた。kinh tế Nhật Bản đã bắt đầu phát triển với tốc độ nhanh.それと一緒いっしょに東京とうきょうはごみがどんどん多おおくなってきました。Cùng với điều đó, Tokyo, rác đã dần trở nên nhiều.30みんながものを大切たいせつに使つかうより、捨すてるほうがいいと思おもって何なんでも捨すてるようになったからです。Do mọi người đã trở nên vứt bỏ mọi thứ vì nghĩ rằng vứt bỏ sẽ tốt hơn là sử dụng đồ vật 1 cách trân trọng.\n東京とうきょうの町まちのごみ置おき場ばにはいろいろなものが捨すてられています。Ở nơi để rác của (các) thị trấn ở Tokyo thì có rất nhiều thứ được vứt.まだ使つかえるテレビやステレオ、冷蔵庫れいぞうこや椅子いすなどが捨すててあります。(Người ta) vứt những thứ vẫn còn sử dụng được như là tivi, dàn âm thanh, tủ lạnh, ghế,...そのほか、家庭かていではプラスチック製品せいひんをたくさん使つかっています。Ngoài ra, ở nhà thì sử dụng rất nhiều đồ nhựa.スーパーでは肉にくも果物くだものもプラスチックに入いれて売うっています。Ở siêu thị thì cả thịt lẫn trái cây đều cho vào (túi,...) nhựa và bán.ですから、それを毎日買まいにちかうとプラスチックのごみが増ふえてしまいます。Vì vậy, nếu mua cái đó mỗi ngày, rác nhựa sẽ tăng lên mất thôi.スーパーでの買かい物ものは便利べんりでいいのですが、Mua sắm ở siêu thị thì tiện lợi và tốt nhưng,これが困こまった問題もんだいです。đó là vấn đề rắc rối.若わかい人ひとはコーラやジュースをよく飲のみますが、Người trẻ thường uống cocacola hay nước ép trái cây nhưng,飲のんだ後あとの缶かんもごみになります。lon sau khi uống cũng sẽ trở thành rác.また、会社かいしゃではコピーやファクシミリを使つかうので、Ngoài ra, vì ở công ty thì sử dụng (máy) photo hay fax,紙かみがたくさん捨すてられます。nên giấy bị vứt đi rất nhiều.\nそれで、東京とうきょうにはごみを捨すてる場所ばしょがなくなって困こまっています。Do đó, ở Tokyo mà không có nơi đổ rác thì sẽ rắc rối.今いままでは、何なにも考かんがえないですぐ捨すてていました。Cho đến nay, (tui) đã vứt (rác) ngay mà chẳng nghĩ ngợi gì cả.31しかし、新聞紙しんぶんしからはトイレットペーパーやノートを作つくることができます。Nhưng, từ giấy báo thì có thể làm ra giấy vệ sinh hay vở.このようにこれからは使つかったものをもう一度使いちどつかうことを考かんがえなければならないでしょう。Như vậy, từ bây giờ chắc là phải suy nghĩ cách sử dụng lại đồ đã sử dụng giống như thế.32日本にほんは外国がいこくから石油せきゆ・木材もくざいなどたくさんの資源しげんを輸入ゆにゅうして、いろいろなものを作つくっています。Nhật Bản đang nhập khẩu rất nhiều tài nguyên như dầu mỏ hay nguyên liệu gỗ từ nước ngoài, rồi làm ra nhiều thứ.一度使いちどつかったものをまた使つかえば、Nếu dùng lại đồ đã sử dụng 1 lần,その資源しげんを大切たいせつに使つかうことができるのです。thì có thể sử dụng nguồn tài nguyên đó 1 cách tiết kiệm.\n31「このように」とあるが、どのようにすることか。Có từ \"このように\", (đó) là việc làm như thế nào?",
      "stem_translations": [],
@@ -6227,12 +6281,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 32,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
      "subgroup": "dokkai",
      "stem": "1964年ねんの東京とうきょうオリンピックのころから、Từ hồi Olympic Tokyo năm 1964,日本にほんの経済けいざいは速はやいスピードで発展はってんし始はじめた。kinh tế Nhật Bản đã bắt đầu phát triển với tốc độ nhanh.それと一緒いっしょに東京とうきょうはごみがどんどん多おおくなってきました。Cùng với điều đó, Tokyo, rác đã dần trở nên nhiều.30みんながものを大切たいせつに使つかうより、捨すてるほうがいいと思おもって何なんでも捨すてるようになったからです。Do mọi người đã trở nên vứt bỏ mọi thứ vì nghĩ rằng vứt bỏ sẽ tốt hơn là sử dụng đồ vật 1 cách trân trọng.\n東京とうきょうの町まちのごみ置おき場ばにはいろいろなものが捨すてられています。Ở nơi để rác của (các) thị trấn ở Tokyo thì có rất nhiều thứ được vứt.まだ使つかえるテレビやステレオ、冷蔵庫れいぞうこや椅子いすなどが捨すててあります。(Người ta) vứt những thứ vẫn còn sử dụng được như là tivi, dàn âm thanh, tủ lạnh, ghế,...そのほか、家庭かていではプラスチック製品せいひんをたくさん使つかっています。Ngoài ra, ở nhà thì sử dụng rất nhiều đồ nhựa.スーパーでは肉にくも果物くだものもプラスチックに入いれて売うっています。Ở siêu thị thì cả thịt lẫn trái cây đều cho vào (túi,...) nhựa và bán.ですから、それを毎日買まいにちかうとプラスチックのごみが増ふえてしまいます。Vì vậy, nếu mua cái đó mỗi ngày, rác nhựa sẽ tăng lên mất thôi.スーパーでの買かい物ものは便利べんりでいいのですが、Mua sắm ở siêu thị thì tiện lợi và tốt nhưng,これが困こまった問題もんだいです。đó là vấn đề rắc rối.若わかい人ひとはコーラやジュースをよく飲のみますが、Người trẻ thường uống cocacola hay nước ép trái cây nhưng,飲のんだ後あとの缶かんもごみになります。lon sau khi uống cũng sẽ trở thành rác.また、会社かいしゃではコピーやファクシミリを使つかうので、Ngoài ra, vì ở công ty thì sử dụng (máy) photo hay fax,紙かみがたくさん捨すてられます。nên giấy bị vứt đi rất nhiều.\nそれで、東京とうきょうにはごみを捨すてる場所ばしょがなくなって困こまっています。Do đó, ở Tokyo mà không có nơi đổ rác thì sẽ rắc rối.今いままでは、何なにも考かんがえないですぐ捨すてていました。Cho đến nay, (tui) đã vứt (rác) ngay mà chẳng nghĩ ngợi gì cả.31しかし、新聞紙しんぶんしからはトイレットペーパーやノートを作つくることができます。Nhưng, từ giấy báo thì có thể làm ra giấy vệ sinh hay vở.このようにこれからは使つかったものをもう一度使いちどつかうことを考かんがえなければならないでしょう。Như vậy, từ bây giờ chắc là phải suy nghĩ cách sử dụng lại đồ đã sử dụng giống như thế.32日本にほんは外国がいこくから石油せきゆ・木材もくざいなどたくさんの資源しげんを輸入ゆにゅうして、いろいろなものを作つくっています。Nhật Bản đang nhập khẩu rất nhiều tài nguyên như dầu mỏ hay nguyên liệu gỗ từ nước ngoài, rồi làm ra nhiều thứ.一度使いちどつかったものをまた使つかえば、Nếu dùng lại đồ đã sử dụng 1 lần,その資源しげんを大切たいせつに使つかうことができるのです。thì có thể sử dụng nguồn tài nguyên đó 1 cách tiết kiệm.\n32筆者ひっしゃの考かんがえに合あうものはどれか。Câu khớp với suy nghĩ của tác giả là câu nào?",
      "stem_translations": [],
@@ -6273,12 +6327,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 33,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの文章(ぶんしょう)を読(よ)んで、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
      "subgroup": "dokkai",
      "stem": "1964年ねんの東京とうきょうオリンピックのころから、Từ hồi Olympic Tokyo năm 1964,日本にほんの経済けいざいは速はやいスピードで発展はってんし始はじめた。kinh tế Nhật Bản đã bắt đầu phát triển với tốc độ nhanh.それと一緒いっしょに東京とうきょうはごみがどんどん多おおくなってきました。Cùng với điều đó, Tokyo, rác đã dần trở nên nhiều.30みんながものを大切たいせつに使つかうより、捨すてるほうがいいと思おもって何なんでも捨すてるようになったからです。Do mọi người đã trở nên vứt bỏ mọi thứ vì nghĩ rằng vứt bỏ sẽ tốt hơn là sử dụng đồ vật 1 cách trân trọng.\n東京とうきょうの町まちのごみ置おき場ばにはいろいろなものが捨すてられています。Ở nơi để rác của (các) thị trấn ở Tokyo thì có rất nhiều thứ được vứt.まだ使つかえるテレビやステレオ、冷蔵庫れいぞうこや椅子いすなどが捨すててあります。(Người ta) vứt những thứ vẫn còn sử dụng được như là tivi, dàn âm thanh, tủ lạnh, ghế,...そのほか、家庭かていではプラスチック製品せいひんをたくさん使つかっています。Ngoài ra, ở nhà thì sử dụng rất nhiều đồ nhựa.スーパーでは肉にくも果物くだものもプラスチックに入いれて売うっています。Ở siêu thị thì cả thịt lẫn trái cây đều cho vào (túi,...) nhựa và bán.ですから、それを毎日買まいにちかうとプラスチックのごみが増ふえてしまいます。Vì vậy, nếu mua cái đó mỗi ngày, rác nhựa sẽ tăng lên mất thôi.スーパーでの買かい物ものは便利べんりでいいのですが、Mua sắm ở siêu thị thì tiện lợi và tốt nhưng,これが困こまった問題もんだいです。đó là vấn đề rắc rối.若わかい人ひとはコーラやジュースをよく飲のみますが、Người trẻ thường uống cocacola hay nước ép trái cây nhưng,飲のんだ後あとの缶かんもごみになります。lon sau khi uống cũng sẽ trở thành rác.また、会社かいしゃではコピーやファクシミリを使つかうので、Ngoài ra, vì ở công ty thì sử dụng (máy) photo hay fax,紙かみがたくさん捨すてられます。nên giấy bị vứt đi rất nhiều.\nそれで、東京とうきょうにはごみを捨すてる場所ばしょがなくなって困こまっています。Do đó, ở Tokyo mà không có nơi đổ rác thì sẽ rắc rối.今いままでは、何なにも考かんがえないですぐ捨すてていました。Cho đến nay, (tui) đã vứt (rác) ngay mà chẳng nghĩ ngợi gì cả.31しかし、新聞紙しんぶんしからはトイレットペーパーやノートを作つくることができます。Nhưng, từ giấy báo thì có thể làm ra giấy vệ sinh hay vở.このようにこれからは使つかったものをもう一度使いちどつかうことを考かんがえなければならないでしょう。Như vậy, từ bây giờ chắc là phải suy nghĩ cách sử dụng lại đồ đã sử dụng giống như thế.32日本にほんは外国がいこくから石油せきゆ・木材もくざいなどたくさんの資源しげんを輸入ゆにゅうして、いろいろなものを作つくっています。Nhật Bản đang nhập khẩu rất nhiều tài nguyên như dầu mỏ hay nguyên liệu gỗ từ nước ngoài, rồi làm ra nhiều thứ.一度使いちどつかったものをまた使つかえば、Nếu dùng lại đồ đã sử dụng 1 lần,その資源しげんを大切たいせつに使つかうことができるのです。thì có thể sử dụng nguồn tài nguyên đó 1 cách tiết kiệm.\n33ゴミはどのように生うまれたのか。Rác được sinh ra như thế nào?",
      "stem_translations": [],
@@ -6319,12 +6373,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "dokkai_passage"
     },
     {
      "q_no": 34,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題6",
+     "mondai_title": "下(した)を 見(み)て、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
      "subgroup": "dokkai",
      "stem": "外国料理がいこくりょうりを楽たのしむ会かいHội thưởng thức món ăn ngoại quốcアパートのみなさんMọi người ở chung cư ơiおいしい料理交流会りょうりこうりゅうかいのお知しらせです。Thông báo về hội giao lưu thức ăn ngon.35東洋料理とうようりょうりから西洋料理せいようりょうりまでの各国かっこくの料理作りょうりづくりを楽たのしみながら、世界せかいの食文化しょくぶんかを体験たいけんしてみませんか。Cùng thử vừa thưởng thức nấu các món ăn của các nước từ phương Đông đến phương Tây vừa trải nghiệm văn hóa ăn uống của thế giới không?六むっつの国くにの調理師ちょうりしがわざわざ自分じぶんの国くにから会場かいじょうへいらっしゃいます。Có các đầu bếp của 6 nước cất công đến hội trường từ đất nước của họ.みなさん、どうぞ、ご参加さんかください。Mọi người, xin mời hãy tham gia.- - - - - - - - -35日時にちじ：11月がつ6日むいか（土ど）～ 11月がつ7日なのか（日にち）10時じ ～ 15時じNgày giờ: từ 6/11 (thứ 7) đến 7/11 (chủ nhật), 10h đến 15h場所ばしょ：市民しみんセンターĐịa điểm: trung tâm thị dân内容ないよう：中国ちゅうごく、タイ、韓国かんこく、フランス、イタリア、ブラジルNội dung: Trung Quốc, Thái, Hàn Quốc, Pháp, Ý, Brazil34対象たいしょう：アパートに住すんでいる日本人にほんじん（18歳以上さいいじょう、30人にん）Đối tượng: người Nhật đang sống tại chung cư (từ 18 tuổi trở lên, 30 người)費用ひよう：材料費ざいりょうひを2,000円えんいただきますChi phí: nhận 2.000 yên phí nguyên liệu申し込こみ：電話でんわか、直接ちょくせつにセンターへĐăng ký: bằng điện thoại hoặc trực tiếp đến trung tâm受付うけつけ：10月がつ25日にちから始はじまりますTiếp nhận: bắt đầu từ 25/10- - - - - - - - -※ 359時じ30分ぷんにはお集あつまりください。Hãy tập trung vào lúc 9h30.※ 35二日間ふつかかんの内容ないようは同おなじですから、どちらかの日ひを選えらんで申し込こんでください。Vì nội dung của 2 ngày giống nhau, nên hãy chọn 1 trong 2 và đăng ký.※ 火ひを使つかう場所ばしょなので、お子こさんをお連つれにならないでください。Vì là nơi dùng lửa, nên đừng dẫn trẻ em theo.※ 35ちょっと汚よごれやすい場所ばしょなので、軽かるい服装ふくそうをお勧(すす)めします。Vì là nơi hơi dễ bẩn, nên sẽ khuyến khích mặc quần áo đơn giản.\n34どんな人ひとが参加さんかすることができますか。Người như thế nào sẽ có thể tham gia?",
      "stem_translations": [],
@@ -6369,8 +6423,8 @@
     },
     {
      "q_no": 35,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題6",
+     "mondai_title": "下(した)を 見(み)て、質問(しつもん)に答(こた)えてください。答(こた)えは、1・2・3・4から、いちばんいいものを一(ひと)つえらんでください。",
      "subgroup": "dokkai",
      "stem": "外国料理がいこくりょうりを楽たのしむ会かいHội thưởng thức món ăn ngoại quốcアパートのみなさんMọi người ở chung cư ơiおいしい料理交流会りょうりこうりゅうかいのお知しらせです。Thông báo về hội giao lưu thức ăn ngon.35東洋料理とうようりょうりから西洋料理せいようりょうりまでの各国かっこくの料理作りょうりづくりを楽たのしみながら、世界せかいの食文化しょくぶんかを体験たいけんしてみませんか。Cùng thử vừa thưởng thức nấu các món ăn của các nước từ phương Đông đến phương Tây vừa trải nghiệm văn hóa ăn uống của thế giới không?六むっつの国くにの調理師ちょうりしがわざわざ自分じぶんの国くにから会場かいじょうへいらっしゃいます。Có các đầu bếp của 6 nước cất công đến hội trường từ đất nước của họ.みなさん、どうぞ、ご参加さんかください。Mọi người, xin mời hãy tham gia.- - - - - - - - -35日時にちじ：11月がつ6日むいか（土ど）～ 11月がつ7日なのか（日にち）10時じ ～ 15時じNgày giờ: từ 6/11 (thứ 7) đến 7/11 (chủ nhật), 10h đến 15h場所ばしょ：市民しみんセンターĐịa điểm: trung tâm thị dân内容ないよう：中国ちゅうごく、タイ、韓国かんこく、フランス、イタリア、ブラジルNội dung: Trung Quốc, Thái, Hàn Quốc, Pháp, Ý, Brazil34対象たいしょう：アパートに住すんでいる日本人にほんじん（18歳以上さいいじょう、30人にん）Đối tượng: người Nhật đang sống tại chung cư (từ 18 tuổi trở lên, 30 người)費用ひよう：材料費ざいりょうひを2,000円えんいただきますChi phí: nhận 2.000 yên phí nguyên liệu申し込こみ：電話でんわか、直接ちょくせつにセンターへĐăng ký: bằng điện thoại hoặc trực tiếp đến trung tâm受付うけつけ：10月がつ25日にちから始はじまりますTiếp nhận: bắt đầu từ 25/10- - - - - - - - -※ 359時じ30分ぷんにはお集あつまりください。Hãy tập trung vào lúc 9h30.※ 35二日間ふつかかんの内容ないようは同おなじですから、どちらかの日ひを選えらんで申し込こんでください。Vì nội dung của 2 ngày giống nhau, nên hãy chọn 1 trong 2 và đăng ký.※ 火ひを使つかう場所ばしょなので、お子こさんをお連つれにならないでください。Vì là nơi dùng lửa, nên đừng dẫn trẻ em theo.※ 35ちょっと汚よごれやすい場所ばしょなので、軽かるい服装ふくそうをお勧(すす)めします。Vì là nơi hơi dễ bẩn, nên sẽ khuyến khích mặc quần áo đơn giản.\n35知しらせの内容ないようと合あっているものはどれですか。Câu khớp với nội dung thông báo là câu nào?",
      "stem_translations": [],
@@ -6415,7 +6469,9 @@
     }
    ],
    "categories": {
-    "bunpou": 35
+    "bunpou": 17,
+    "bunpou_ordering": 5,
+    "dokkai_passage": 13
    }
   },
   {
@@ -6425,12 +6481,12 @@
    "count": 28,
    "mondai_groups": [
     {
-     "mondai": null,
+     "mondai": "問題1",
      "title": "",
      "questions": [
       {
        "q_no": 1,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "れい\n ぎゅうにゅう 1本(ぽん)だけChỉ 1 hộp sữa ぎゅうにゅう 1本(ぽん)と チーズ1 hộp sữa và phô mai ぎゅうにゅう 2本(ほん)だけChỉ 2 hộp sữa ぎゅうにゅう 2本(ほん)と チーズ2 hộp sữa và phô mai\n1ばん\n\n男(おとこ)の人(ひと)が話(はな)しています。Người nam đang nói.この人(ひと)は60歳(さい)になってから、何(なに)をしますか。Người này sẽ làm gì sau 60 tuổi?男(おとこ)：\nわたしも、そろそろ60歳(さい)になって、Tui cũng sắp 60 tuổi rồi,仕事(しごと)をやめてうちに帰(かえ)ることになります。sẽ nghỉ làm việc (về hưu) và trở về nhà.友(とも)だちの中(なか)には、Trong những người bạn của tui,この年(とし)になっても、dù ở tuổi này,スポーツをやったり、山(やま)に登(のぼ)ったりしている人(ひと)もいますが、cũng có người nào là chơi thể thao, rồi leo núi...nhưng,わたしの体(からだ)ではむりです。cơ thể tui thì không thể.でも、なにかをしなければと思(おも)っています。Nhưng mà, (tui) đang nghĩ là phải làm gì đó.大学(だいがく)のとき、Hồi đại học,山(やま)や海(うみ)などの景色(けしき)を写(うつ)すのが好(す)きだったんですが、(tui) đã thích chụp ảnh phong cảnh như biển, núi...nhưng,仕事(しごと)を始(はじ)めてから、từ sau khi bắt đầu làm việc,時間(じかん)がなくて、vì không có thời gian,やらなくなりました。nên (tui) đã không làm nó.そう、わたしはこれをやります。Đúng vậy, tui sẽ làm nó.日本(にほん)のあちこちを歩(ある)くから、Vì (tui) sẽ đi bộ đến chỗ này chỗ kia của Nhật Bản,いい運動(うんどう)にもなりますよ。nên (đó) cũng là vận động tối (cho sức khỏe).この人は60歳(さい)になってから、何(なに)をしますか。Người này sẽ làm gì sau 60 tuổi?",
@@ -6484,7 +6540,7 @@
       },
       {
        "q_no": 2,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "2ばん\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。Người nam với người nữ đang nói chuyện.男(おとこ)の人(ひと)が一人(ひとり)だけで見(み)る番組(ばんぐみ)は何(なん)ですか。Chương trình mà người nam sẽ xem 1 mình là cái gì?女(おんな)：\n今夜(こんや)はゆっくりテレビを見(み)ましょう。Tối nay sẽ thong thả xem ti vi nhé!7時(じ)からのニュース見(み)るでしょう？Sẽ xem tin tức từ 7h đúng hông?男(おとこ)：\nうん、8時(じ)からは、サッカーのワールドカップがある。Ừn, từ 8h thì, có world cup bóng đá.これは見(み)ないとね。Cái này thì (anh) phải xem á.女(おんな)：\nわたしも見(み)るわ。そのかわり、10時(じ)からの映画一緒(えいがいっしょ)に見(み)てね。Em cũng xem đấy. Thay vào đó, hãy cùng xem bộ phim của từ 10h nhé!男(おとこ)：\n10時(じ)からはバスケットボールあるんだ。見(み)たいな。Từ 10h thì có bóng rổ. Muốn xem quá.女(おんな)：\nバスケットは6時(じ)からもあるわよ。Bóng rổ thì từ 6h cũng có đấy.そのあいだ、私(わたし)、夕飯(ゆうはん)を作(つく)るからゆっくり見(み)たら。Trong lúc đó, vì em sẽ nấu cơm tối, nên (anh) cứ thong thả xem (thấy sao?).男(おとこ)：\nそうか、あるね。Vậy à. Có nhỉ.疲(つか)れているから10時(じ)になったら眠(ねむ)るよ。Vì (anh) đang mệt, nên đến 10h sẽ đi ngủ á!男(おとこ)の人(ひと)が一人(ひとり)だけで見(み)る番組(ばんぐみ)は何(なん)ですか。Chương trình mà người nam sẽ xem 1 mình là cái gì?",
@@ -6536,7 +6592,7 @@
       },
       {
        "q_no": 3,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "3ばん\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。Người nam với người nữ đang nói chuyện.女(おんな)の人(ひと)はどれを紙(かみ)に書(か)きますか。Người nữ sẽ viết cái nào lên tờ giấy?男(おとこ)：\n本(ほん)を借(か)りる前(まえ)に、この紙(かみ)に名前(なまえ)を書(か)いてください。Trước khi mượn sách thì hãy viết tên vào tờ giấy này.それからここに本(ほん)の名前(なまえ)、それから、そこに電話番号(でんわばんごう)を書(か)いてください。Sau đó hãy (viết) tên sách vào đây, rồi sau đó, viết số điện thoại vào đó!女(おんな)：\n分(わ)かりました。Đã rõ.学校(がっこう)の名前(なまえ)と誕生日(たんじょうび)も書(か)きますか。Tên trường và ngày tháng năm sinh cũng viết luôn phải không?男(おとこ)：\nいや、書(か)かないでいいですよ。Không, khỏi viết cũng được.女(おんな)の人(ひと)は紙(かみ)にどれを書(か)きますか。Người nữ sẽ viết cái nào lên tờ giấy?",
@@ -6588,7 +6644,7 @@
       },
       {
        "q_no": 4,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "4ばん\n医者(いしゃ)が話(はな)しています。Bác sỹ đang nói.薬(くすり)はどう飲(の)みますか。Thuốc sẽ uống như thế nào?女(おんな)：\n何時間(なんじかん)ごとなど、時間(じかん)の決(き)められた薬(くすり)は、(Loại) thuốc được quyết định thời gian (uống), chẳng hạn như cứ mỗi mấy tiếng (uống 1 lần) thì,食事(しょくじ)に関係(かんけい)なく飲(の)んでください。hãy uống mà đừng quan tâm tới bữa ăn.水(みず)か温(あたた)かいお湯(ゆ)で飲(の)んでください。Hãy uống bằng nước (lạnh) hoặc nước ấm.薬(くすり)はどう飲(の)みますか。Thuốc sẽ uống như thế nào?",
@@ -6640,7 +6696,7 @@
       },
       {
        "q_no": 5,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "5ばん\n交番(こうばん)の男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。Người nam của đồn cảnh sát và người nữ đang nói chuyện.かばんの中(なか)に何(なに)がありますか。Có cái gì ở trong cặp?男(おとこ)：\nすみません。電車(でんしゃ)の中(なか)にかばんを忘(わす)れました。Xin lỗi. (Tui) đã để quên cái cặp trong tàu điện.女(おんな)：\n中(なか)に何(なに)が入(はい)っていますか。Có chứa cái gì ở bên trong (cặp) vậy?男(おとこ)：\nえーと、テキストと携帯(けいたい)と～。Ê-tô, tài liệu với điện thoại với...女(おんな)：\n財布(さいふ)も入(はい)っていますか。Cũng có cái ví nữa đúng không?男(おとこ)：\nあっ、そう、財布(さいふ)も。A, đúng, ví cũng (có).それから部屋(へや)のかぎ～。Và chìa khóa nhà...え～、それくらいです。Ê-, khoảng bao nhiêu đó thôi.女(おんな)：\nズボンのポケットに財布(さいふ)は？(Kiểm tra xem) có cái ví trong túi quần không?男(おとこ)：\nあっ、ごめんなさい。A, xin lỗi.女(おんな)：\nあっ、あったんですね。よかった。A, có rồi phải không, may quá.かばんの中(なか)に何(なに)がありますか。Có cái gì ở trong cặp?",
@@ -6692,7 +6748,7 @@
       },
       {
        "q_no": 6,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "6ばん\n女(おんな)の人(ひと)と男(おとこ)の人(ひと)が話(はな)しています。Người nữ với người nam đang nói chuyện.男(おとこ)の人(ひと)が中国(ちゅうごく)に来(き)たのは今回(こんかい)を入(い)れて何回(なんかい)ですか。Số lần mà người nam đã đến Trung Quốc tính luôn lần này là mấy lần?女(おんな)：\n中国(ちゅうごく)は何回目(なんかいめ)ですか。Trung quốc thì (bạn đã đến) lần thứ mấy rồi?男(おとこ)：\nああ、去年数(きょねんかぞ)えたんですが、5回(かい)でした。A, năm ngoái (tui) đã tính, đã 5 lần.女(おんな)：\nで、今回(こんかい)で6度目(どめ)ですか。Vậy, (tính luôn) lần này là lần thứ 6 phải không?男(おとこ)：\nそうです。Đúng vậy.あ、でも、数(かぞ)えた後(あと)で、4日間(かかん)だけでしたが、来(き)ていました。 A, nhưng, chỉ có 4 ngày sau khi đã tính, (tui) đã đến (1 lần nữa).男(おとこ)の人(ひと)が中国(ちゅうごく)に来(き)たのは今回(こんかい)を入(い)れて何回(なんかい)ですか。Số lần mà người nam đã đến Trung Quốc tính luôn lần này là mấy lần?",
@@ -6744,7 +6800,7 @@
       },
       {
        "q_no": 7,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "7ばん\n男(おとこ)の人(ひと)が話(はな)しています。Người nam đang nói.だれがケーキを食(た)べましたか。Ai đã ăn bánh?男(おとこ)：\n妹(いもうと)にケーキをもらったんです。(Tui) đã nhận bánh kem từ em gái.ちょうど妹(いもうと)はお腹(なか)を壊(こわ)していたんで～。Đúng lúc em gái (tui) bị đau bụng...食(た)べたくなかったけど、(Tui) đã không muốn ăn nhưng,僕(ぼく)が食(た)べさせられたんですよ。tui đã bị (em gái) bắt ăn đấy.食(た)べないとすぐ悪(わる)くなりますからね、ケーキは。Vì nếu không ăn, sẽ trở nên bị hỏng, cái bánh (hỏng).妹(いもうと)は食(た)べたがっていましたけどね。Em gái (tui) đã muốn ăn nhưng (không ăn được)...だれがケーキを食(た)べましたか。Ai đã ăn bánh?",
@@ -6796,7 +6852,7 @@
       },
       {
        "q_no": 8,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "8ばん\nお母(かあ)さんと男(おとこ)の子(こ)が話(はな)しています。Mẹ và con trai đang nói chuyện.今(いま)、箱(はこ)の中(なか)にお金(かね)がいくらありますか。Bây giờ, ở trong hộp có bao nhiêu tiền?女(おんな)：\n健一(けんいち)、この箱(はこ)の中(なか)へ10万円入(まんえんい)れておいたんだけど、知(し)らない？Kenichi, (mẹ) đã để sẵn 100.000 yên trong cái hộp này, (con) biết không?男(おとこ)：\nあ、それなら、さっきお父(とう)さんが4万円(まんえん)くれたよ。A, nếu là cái đó, thì lúc nảy bố đã đã lấy 40.000 yên rồi.パソコンのお金半分出(かねはんぶんだ)してやるって。(Bố) nói là sẽ trả phân nữa tiền của máy tính.それに、妹(いもうと)も1万円(まんえん)もらったよ。Và, em gái đã lấy 10.000 yên đấy.女(おんな)：\nまあ、お父(とう)さん、何(なに)も言(い)わないで。Maa, bố, chẳng nói gì cả.男(おとこ)：\nお母(かあ)さんが朝寝坊(あさねぼう)しているからだよ。Vì mẹ đang ngủ nướng mà.女(おんな)：\nでも、まだ2万円足(まんえんた)りないわ。Nhưng, vẫn còn thiếu 20.000 yên.男(おとこ)：\nお父(とう)さんが持(も)っていったんだよ。きっと。Bố đã mang theo rồi. Chắc chắn.今(いま)、箱(はこ)の中(なか)にはお金(かね)がいくらありますか。Bây giờ, ở trong hộp có bao nhiêu tiền?",
@@ -6845,10 +6901,16 @@
        ],
        "script": "女(おんな)：\n健一(けんいち)、この箱(はこ)の中(なか)へ10万円入(まんえんい)れておいたんだけど、知(し)らない？Kenichi, (mẹ) đã để sẵn 100.000 yên trong cái hộp này, (con) biết không?男(おとこ)：\nあ、それなら、さっきお父(とう)さんが4万円(まんえん)くれたよ。A, nếu là cái đó, thì lúc nảy bố đã đã lấy 40.000 yên rồi.パソコンのお金半分出(かねはんぶんだ)してやるって。(Bố) nói là sẽ trả phân nữa tiền của máy tính.それに、妹(いもうと)も1万円(まんえん)もらったよ。Và, em gái đã lấy 10.000 yên đấy.女(おんな)：\nまあ、お父(とう)さん、何(なに)も言(い)わないで。Maa, bố, chẳng nói gì cả.男(おとこ)：\nお母(かあ)さんが朝寝坊(あさねぼう)しているからだよ。Vì mẹ đang ngủ nướng mà.女(おんな)：\nでも、まだ2万円足(まんえんた)りないわ。Nhưng, vẫn còn thiếu 20.000 yên.男(おとこ)：\nお父(とう)さんが持(も)っていったんだよ。きっと。Bố đã mang theo rồi. Chắc chắn.",
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題2",
+     "title": "",
+     "questions": [
       {
        "q_no": 9,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "れい\n へやが せまいからVì phòng hẹp ばしょが ふべんだからVì vị trí bất tiện たてものが 古いからVì tòa nhà cũ きんじょに ともだちが いないからVì không có bạn bè ở gần\n1ばん\n女(おんな)の人(ひと)と男(おとこ)の人(ひと)が話(はな)しています。Người nữ với người nam đang nói chuyện.きょう、女(おんな)の人(ひと)はどうしてお金(かね)がないのですか。Hôm nay, tại sao người nữ không có tiền?女(おんな)：\nあっ。A...男(おとこ)：\nどうしたの？Sao vậy?女(おんな)：\nお財布(さいふ)、忘(わす)れたの。Để quên cái ví rồi.男(おとこ)：\n大変(たいへん)。今日(きょう)は土曜日(どようび)だろう。Toang rồi. Hôm nay là thứ 7 phải không?貸(か)してあげたいけど、Muốn cho (cậu) mượn nhưng,ぼくも銀行(ぎんこう)でお金(かね)を出(だ)すのを忘(わす)れて。tớ cũng quên rút tiền từ ngân hàng rồi...女(おんな)：\nえっ、今日(きょう)は土曜日(どようび)？でも、カードが使(つか)えるでしょう。Ể, hôm nay là thứ 7 hả? Nhưng, chắc dùng thẻ được.男(おとこ)：\nそう？銀行(ぎんこう)は土曜日(どようび)と日曜日(にちようび)は休(やす)みだと思(おも)っていた。Phải hông? (Tớ) đã nghĩ là ngân hàng thì thứ 7 và chủ nhật sẽ nghỉ.女(おんな)：\nでも、カードも財布(さいふ)の中(なか)だった～。Nhưng, thẻ cũng ở trong ví...男(おとこ)：\nそれは困(こま)ったなあ。Thế thì toang rồi.女(おんな)：\nそうだ。先週田中(せんしゅうたなか)さんに5,000円貸(えんか)してあげたから、Đúng rồi. Vì tuần trước (tớ) đã cho Tanaka mượn 5.000 yên,それを返(かえ)してもらおう。nên sẽ nhờ (Tanaka) trả lại.男(おとこ)：\nでも、田中(たなか)さん、さっきぼくに3,000円借(えんか)りたんだよ～。Nhưng, Tanaka, lúc nảy đã mượn tớ 3.000 yên đấy.きょう、女(おんな)の人(ひと)はどうしてお金(かね)がないのですか。Hôm nay, tại sao người nữ không có tiền?",
@@ -6900,7 +6962,7 @@
       },
       {
        "q_no": 10,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "2ばん\n女(おんな)の人(ひと)が聞(き)いています。Người nữ đang hỏi.男(おとこ)の人(ひと)は北京(ぺきん)がどうだと言(い)っていますか。Người nam nghĩ sao về Bắc Kinh?女(おんな)：\n北京(ぺきん)はどうでしたか。Bắc Kinh thì thế nào?男(おとこ)：\n人(ひと)が多(おお)いのに驚(おどろ)きましたよ。(tui) đã ngạc nhiên vì người rất đông.女(おんな)：\n車(くるま)はどうでした？東京(とうきょう)は大変(たいへん)ですけど。Xe thì sao? Tokyo thì kinh lắm...男(おとこ)：\n北京(ぺきん)も同(おな)じですよ。Bắc Kinh cũng zậy.だから、空気(くうき)が汚(よご)れてましたね。Vì vậy, không khí đã bị ô nhiễm.女(おんな)：\nでも、夜(よる)はきれいだったでしょう？Nhưng, buổi tối thì trong lành đúng không?男(おとこ)：\nそれより、女性(じょせい)がきれいでしたよ。Quan trọng hơn là, gái đẹp lắm.男(おとこ)の人(ひと)は北京(ぺきん)がどうだと言(い)っていますか。Người nam nghĩ sao về Bắc Kinh?",
@@ -6952,7 +7014,7 @@
       },
       {
        "q_no": 11,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "3ばん\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。Người nam với người nữ đang nói chuyện.男(おとこ)の人(ひと)は会社(かいしゃ)の昼休(ひるやす)みがどうだと言(い)っていますか。Người nam đang nói rằng \"giờ nghỉ trưa của công ty thì thế nào\"?女(おんな)：\n昼休(ひるやす)み、どのくらいあるんですか。Nghỉ trưa, thì nghỉ được khoảng bao lâu?うちは1時間(じかん)ちょっとですけど。(Công ty) tui thì hơn 1 tiếng 1 chút.男(おとこ)：\nうちですか、あってないんですよ。Công ty (tui) hả? Có 1 chút thôi.男(おとこ)の人(ひと)は会社(かいしゃ)の昼休(ひるやす)みがどうだと言(い)っていますか。Người nam đang nói rằng \"giờ nghỉ trưa của công ty thì thế nào\"?",
@@ -7004,7 +7066,7 @@
       },
       {
        "q_no": 12,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "4ばん\n\n女(おんな)の人(ひと)が話(はな)しています。Người nữ đang nói.女(おんな)の人(ひと)は今(いま)どれが好(す)きですか。Người nữ thì bây giờ thích cái nào?今(いま)です。Là bây giờ.女(おんな)：\nわたしは、子供(こども)のとき野菜(やさい)が嫌(きら)いでした。(Tui) thì, hồi nhỏ đã ghét rau.魚(さかな)も嫌(きら)いでした。Cá cũng ghét.母(はは)が、食(た)べなさいというから、Vì mẹ (tui) nói là hãy ăn đi,食(た)べましたが、好(す)きではありませんでした。nên (tui) đã ăn nhưng, không thích lắm.肉(にく)とご飯(はん)が大好(だいす)きでした。(Tui) đã rất thích thịt và cơm.大(おお)きくなったとき、Khi lớn lên,お医者(いしゃ)さんが、嫌(きら)いなものを食(た)べないと太(ふと)りますよ、と言(い)いました。Bác sỹ đã nói rằng nếu không ăn món mình ghét thì sẽ mập lên đấy.私(わたし)は、太(ふと)るのは困(こま)りますから、嫌(きら)いなものを食(た)べました。Vì mập lên thì sẽ toang, nên tui đã ăn món mình ghét.だんだん好(す)きになりました。Dần dần đã trở nên thích.今(いま)では、大好(だいす)きです。Bây giờ thì, (tui) rất thích.女(おんな)の人(ひと)は今(いま)どれが好(す)きですか。Người nữ thì bây giờ thích cái nào?今(いま)です。Là bây giờ.",
@@ -7058,7 +7120,7 @@
       },
       {
        "q_no": 13,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "5ばん\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。Người nam với người nữ đang nói chuyện.男(おとこ)の人(ひと)は帰(かえ)りの電車(でんしゃ)の中(なか)でどうしていますか。Người nam thường làm thế nào trong tàu điện về (nhà)?女(おんな)：\n朝(あさ)、電車(でんしゃ)の中(なか)の時間(じかん)って、けっこう長(なが)いですよね。Buổi sáng, thời gian trong tàu điện, khá là dài.私(わたし)は、本(ほん)を読(よ)んだり、音楽(おんがく)を聞(き)いたりしていますけど。Tui thì nào là đọc sách, nào là nghe nhạc...男(おとこ)：\nいいですね。Tốt quá nhỉ!こちらの電車(でんしゃ)は朝(あさ)は混(こ)んでいるから、Vì tàu điện bên này buổi sáng thì đông (người),ただ立(た)っているだけですよ。nên chỉ đứng thôi.でも、帰(かえ)りは、座(すわ)れますから、Nhưng, chuyến về thì, vì có thể ngồi,本(ほん)を開(ひら)いたりしますが、nên nào là mở sách ra nhưng,すぐ眠(ねむ)ってしまいます。(tui cảm thấy) buồn ngủ ngay.音楽(おんがく)を聞(き)きながら眠(ねむ)っていることもありますよ。cũng có khi (tui) vừa ngủ vừa nghe nhạc.男(おとこ)の人(ひと)は帰(かえ)りの電車(でんしゃ)の中(なか)でどうしていますか。Người nam thường làm thế nào trong tàu điện về (nhà)?",
@@ -7110,7 +7172,7 @@
       },
       {
        "q_no": 14,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "6ばん\n\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)がカレンダーを見(み)ながら話(はな)しています。Người nam và người nữ đang vừa xem lịch vừa nói chuyện.二人(ふたり)はいつ映画(えいが)に行(い)ますか。Khi nào 2 người sẽ đi coi phim?男(おとこ)：\n久(ひさ)しぶりに、会社(かいしゃ)のあとで映画(えいが)にでも行(い)こうか。Đã lâu rồi, cùng đi coi phim hay gì đó sau khi xong việc ở công ty không?来週(らいしゅう)だったらどう？Tuần sau thì sao (được không)?女(おんな)：\nいいわね。Được đấy.私(わたし)は月(げっ)、金(きん)と、英会話(えいかいわ)があるの。Tớ thì nếu thứ 2 và thứ 6, thì có lớp đàm thoại tiếng anh.男(おとこ)：\nへえ、週(しゅう)2回(かい)もやっているの？Hê, 1 tuần học 2 lần luôn hả?ぼくも火曜(かよう)に行(い)っているし、Tớ cũng đi (học) vào thứ 3,それから、5のつく日(ひ)は会議(かいぎ)があるんだ。Và, ngày có gắn số 5 thì họp.女(おんな)：\n木曜日(もくようび)ね。Là thứ 5 phải không?男(おとこ)：\nそうなんだ。Đúng vậy.女(おんな)：\nじゃ、この日(ひ)しかないわね。Vậy, chỉ còn ngày này thôi!二人(ふたり)はいつ映画(えいが)に行(い)きますか。Khi nào 2 người sẽ đi coi phim?",
@@ -7164,7 +7226,7 @@
       },
       {
        "q_no": 15,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "7ばん\n男(おとこ)の子(こ)と女(おんな)の子(こ)が話(はな)しています。Bé trai với bé gái đang nói chuyện.男(おとこ)の子(こ)のお母(かあ)さんは何歳(なんさい)ですか。Mẹ của bé trai mấy tuổi?男(おとこ)：\nうちの両親(りょうしん)は年(とし)がとても離(はな)れているんだ。Cha mẹ tui thì tuổi tác rất cách xa nhau.女(おんな)：\nそう？いくつ違(ちが)うの？Thiệt hả? Khác bao nhiêu tuổi?男(おとこ)：\nひとまわり違(ちが)うんだ。Khác 1 con giáp.女(おんな)：\nひとまわりって、10年(ねん)でしょう？Một con giáp, 10 năm hả?男(おとこ)：\n違(ちが)うよ。12年(ねん)だよ。Không phải, là 12 năm đấy.女(おんな)：\nで、お父(とう)さんはいくつになるの？Rồi, cha (bạn) bao nhiêu tuổi?男(おとこ)：\n今年(ことし)、40になったばかりだよ。Năm nay, vừa tròn 40.女(おんな)：\nじゃ、お母(かあ)さんは～。Vậy, mẹ (bạn) thì...男(おとこ)：\n待(ま)って、うちは母(はは)のほうが年上(としうえ)なんだ。Chờ 1 chút, mẹ tui lớn tuổi hơn.父(ちち)より若(わか)く見(み)えるけどね。Mà trông có vẻ trẻ hơn bố (tui).男(おとこ)の子(こ)のお母(かあ)さんは何歳(なんさい)ですか。Mẹ của bé trai mấy tuổi?",
@@ -7213,10 +7275,16 @@
        ],
        "script": "男(おとこ)：\nうちの両親(りょうしん)は年(とし)がとても離(はな)れているんだ。Cha mẹ tui thì tuổi tác rất cách xa nhau.女(おんな)：\nそう？いくつ違(ちが)うの？Thiệt hả? Khác bao nhiêu tuổi?男(おとこ)：\nひとまわり違(ちが)うんだ。Khác 1 con giáp.女(おんな)：\nひとまわりって、10年(ねん)でしょう？Một con giáp, 10 năm hả?男(おとこ)：\n違(ちが)うよ。12年(ねん)だよ。Không phải, là 12 năm đấy.女(おんな)：\nで、お父(とう)さんはいくつになるの？Rồi, cha (bạn) bao nhiêu tuổi?男(おとこ)：\n今年(ことし)、40になったばかりだよ。Năm nay, vừa tròn 40.女(おんな)：\nじゃ、お母(かあ)さんは～。Vậy, mẹ (bạn) thì...男(おとこ)：\n待(ま)って、うちは母(はは)のほうが年上(としうえ)なんだ。Chờ 1 chút, mẹ tui lớn tuổi hơn.父(ちち)より若(わか)く見(み)えるけどね。Mà trông có vẻ trẻ hơn bố (tui).",
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題3",
+     "title": "",
+     "questions": [
       {
        "q_no": 16,
-       "mondai": null,
+       "mondai": "問題3",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "れい\n\n 1 2 3\n1ばん\n\n荷物(にもつ)を下(した)の人(ひと)に持(も)ってもらいたいです。Muốn nhờ người dưới mang hành lý giùm.何(なん)と言(い)いますか。Sẽ nói gì?男(おとこ)：\nこれ、一(ひと)つお願(ねが)い。Cái này, làm ơn (mang giùm) 1 cái.この荷物(にもつ)よ、おまえ。Hành lý này, mày (mang).これ、持(も)ちたくない？Cái này, không muốn mang hả?",
@@ -7264,7 +7332,7 @@
       },
       {
        "q_no": 17,
-       "mondai": null,
+       "mondai": "問題3",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "2ばん\n\n上の人(ひと)の荷物(にもつ)を持(も)ってあげたいです。Muốn mang hành lý giùm cho người trên.何(なん)と言(い)いますか。Sẽ nói gì?女(おんな)：\nあなたの荷物(にもつ)は重(おも)いでしょうか。Hành lý của (anh) chắc là nặng hả?この荷物(にもつ)、持(も)ってくださいませんか。Hành lý này, hãy mang giúp (tui) có được không?お荷物(にもつ)、わたしが持(も)ちましょう。Hành lý, tui mang giúp cho nhé!",
@@ -7311,7 +7379,7 @@
       },
       {
        "q_no": 18,
-       "mondai": null,
+       "mondai": "問題3",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "3ばん\n\n寒(さむ)い冬(ふゆ)にお年寄(としよ)りにあいさつをします。Sẽ chào người lớn tuổi vào mùa đông lạnh.何(なん)と言(い)いますか。Sẽ nói gì?男(おとこ)：\nこんな寒(さむ)い日(ひ)に、毎日体(まいにちからだ)を動(うご)かしましょう。Hãy vận động cơ thể mỗi ngày trong ngày lạnh như thế này nhé!寒(さむ)さが厳(きび)しくなりましたので、お体(からだ)に気(き)をつけてください。Vì đã trở nên lạnh dữ dội, nên hãy chú ý đến cơ thể!寒(さむ)い冬(ふゆ)ですから、体(からだ)にいい食(た)べ物(もの)はありませんね。Vì là mùa đông lạnh, nên không có đồ ăn tốt cho cơ thể nhỉ!",
@@ -7358,7 +7426,7 @@
       },
       {
        "q_no": 19,
-       "mondai": null,
+       "mondai": "問題3",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "4ばん\n\nお客(きゃく)さんにごちそうを勧(すす)めます。Sẽ mời khách dùng bữa.何(なん)と言(い)いますか。Sẽ nói gì?女(おんな)：\nおいしそうな料理(りょうり)ばかりですから、どうぞ。Vì toàn là đồ ăn ngon thôi, xin mời.何(なに)もありませんが、どうぞ召(め)し上(あ)がってください。Chẳng có gì cả nhưng, xin mời, xin hãy dùng (ăn).たくさん作(つく)っておいたので、残(のこ)さないでください。Vì (tui) đã nấu sẵn rất nhiều, nên đừng chừa lại.",
@@ -7405,7 +7473,7 @@
       },
       {
        "q_no": 20,
-       "mondai": null,
+       "mondai": "問題3",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "5ばん\n\n寒(さむ)い感(かん)じがします。Cảm thấy lạnh.クーラーを使(つか)っている人(ひと)に何(なん)と言(い)いますか。Sẽ nói gì với người đang sử dụng máy lạnh?女(おんな)：\nちょっと寒(さむ)いんですが、クーラーを弱(よわ)くしてもらえないでしょうか。(Tui) hơi lạnh, có thể chỉnh máy lạnh yếu lại được không?寒(さむ)くないのですか。あなたはクーラーを弱(よわ)くしたのでしょうか。Không lạnh hả? Bạn chỉnh máy lạnh yếu lại phải không?わたしはどうして寒(さむ)い感(かん)じがしたのか。クーラーを強(つよ)くしましたね。Tại sao tui thấy lạnh vậy nè? Đã chỉnh máy lạnh mạnh lên rồi mà nhỉ!",
@@ -7449,10 +7517,16 @@
        ],
        "script": "女(おんな)：\nちょっと寒(さむ)いんですが、クーラーを弱(よわ)くしてもらえないでしょうか。(Tui) hơi lạnh, có thể chỉnh máy lạnh yếu lại được không?寒(さむ)くないのですか。あなたはクーラーを弱(よわ)くしたのでしょうか。Không lạnh hả? Bạn chỉnh máy lạnh yếu lại phải không?わたしはどうして寒(さむ)い感(かん)じがしたのか。クーラーを強(つよ)くしましたね。Tại sao tui thấy lạnh vậy nè? Đã chỉnh máy lạnh mạnh lên rồi mà nhỉ!",
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題4",
+     "title": "",
+     "questions": [
       {
        "q_no": 21,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "れい\n 1 2 3\n1ばん\n男(おとこ)：\nああ、近(ちか)ごろ試験勉強(しけんべんきょう)で忙(いそが)しくて、テニスを練習(れんしゅう)する時間(じかん)がなくて～。Dạo gần đây vì bận học bài thi, nên không có thời gian tập tennis.女(おんな)：\nきっと高(たか)い点数取(てんすうと)れるといいね。Nếu chắc chắn lấy được điểm cao thì tốt quá nhỉ!そうね、厳(きび)しい練習(れんしゅう)だったわね。Đúng nhỉ, luyện tập nghiêm khắc nhỉ!終(お)わってからがんばって練習(れんしゅう)すればいいよ。Sau khi (thi) xong, nếu cố gắng luỵện tập là được thôi!",
@@ -7497,7 +7571,7 @@
       },
       {
        "q_no": 22,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "2ばん\n女(おんな)：\n林(はやし)さんが入院(にゅういん)したんだって。Nghe nói là Hayashi đã nhập viện.男(おとこ)：\nどうしたんだい？あんな元気(げんき)な人(ひと)が。Sao vậy? Người khỏe như thế mà...どうしようか？元気(げんき)は元気(げんき)だけど。Làm sao đây? Khỏe thì khỏe nhưng...どうやったらいいの？元気(げんき)になりたいから。Nên làm sao thì được? Vì (tui) muốn trở nên khỏe mạnh.",
@@ -7542,7 +7616,7 @@
       },
       {
        "q_no": 23,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "3ばん\n男(おとこ)：\nやあ、今(いま)からどっか行(い)くの？Yaa, từ bây giờ (bạn) đi đâu vậy?女(おんな)：\nうちに帰(かえ)ってたとこなの。(Tui) mới về tới nhà.うちに帰(かえ)るとこなの。(Tui) sẽ trở về nhà.うちに帰(かえ)ったとこなの。(Tui) vừa mới về tới nhà.",
@@ -7587,7 +7661,7 @@
       },
       {
        "q_no": 24,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "4ばん\n女(おんな)：\n例(れい)のこと、ぜひお願(ねが)いします。Chuyện lần trước, nhất định giúp (tui) nhé!男(おとこ)：\n知(し)ってるよ、例(れい)のこと。(Tui) biết mà, là chuyện lần trước.分(わ)かった。考(かんが)えとくよ。(Tui) biết rồi. (Tui) sẽ suy nghĩ trước!了解(りょうかい)。じゃ、そうして。Đã rõ. Vậy, làm như thế...",
@@ -7632,7 +7706,7 @@
       },
       {
        "q_no": 25,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "5ばん\n男(おとこ)：\nもしもし、今(いま)から、ぼくのうちへ来(く)るかい？Alo, từ bây giờ, đến nhà tớ không?女(おんな)：\nいや、今日(きょう)はやめとくよ。また今度(こんど)。Không, hôm nay thì không đi. Lần sau nhé!はい、遠慮(えんりょ)なくお部屋(へや)に上(あ)がります。Vâng, (tui) sẽ không ngại mà lên phòng (bạn).うん、あたしの家(いえ)、悪(わる)いでしょう。Ừn, nhà của tui, tệ đúng không?",
@@ -7677,7 +7751,7 @@
       },
       {
        "q_no": 26,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "6ばん\n男(おとこ)：\nほら、この指輪(ゆびわ)、きれい。値段(ねだん)もまあまあだし…。Nhìn nè, chiếc nhẫn này, đẹp quá. Giá cũng trung bình...女(おんな)：\nえっ、買(か)ってくれるの？Ể, mua cho (em) hả?えっ、買(か)ってあげないの？Sai về mặt ngữ pháp.えっ、買(か)ってもらわないの？Ể, không mua cho (em) hả?",
@@ -7722,7 +7796,7 @@
       },
       {
        "q_no": 27,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "7ばん\n女(おんな)：\nということは、彼女(かのじょ)のこと、好(す)きっていうことね。Có nghĩa là (cậu) thích cô ấy nhỉ!男(おとこ)：\nああ。でも、言(い)いづらくて～。A. Nhưng mà, khó nói...女(おんな)：\nで。Rồi sao!男(おとこ)：\nぼくの気持(きも)ち、彼女(かのじょ)に伝(つた)えてもらいたいんだけど。(Cậu) nhắn giùm tình cảm của (tớ) cho cô ấy được không?女(おんな)：\nやっぱり自分(じぶん)で伝(つた)えたほうがいいよ。Tự (cậu) nhắn vẫn là tốt hơn đấy!やっぱり伝(つた)えるのははずかしいよ。Quả nhiên là việc nhắn lại thì ngại thật.やっぱり伝(つた)えていただきたいよ。(Tớ) vẫn muốn (cậu) nhắn giúp tớ.",
@@ -7767,7 +7841,7 @@
       },
       {
        "q_no": 28,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "8ばん\n男(おとこ)：\nなあ、彼(かれ)のこと、どう思(おも)う？Naa, về anh ấy, (cậu) nghĩ sao?女(おんな)：\nいい人(ひと)だと思(おも)うわよ。(Tớ) nghĩ anh ấy là người tốt đấy!男(おとこ)：\n好(す)きなのかい？Thích hả?女(おんな)：\n好(す)きかどうかって問題(もんだい)よ。Vấn đề là có thích hay không?そうね、好(す)きならいいじゃない。Để coi, mong rằng (bạn) sẽ thích.いいえ、そういうわけじゃ～。Không, không phải vậy đâu...",
@@ -7816,7 +7890,7 @@
    "questions": [
     {
      "q_no": 1,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "れい\n ぎゅうにゅう 1本(ぽん)だけChỉ 1 hộp sữa ぎゅうにゅう 1本(ぽん)と チーズ1 hộp sữa và phô mai ぎゅうにゅう 2本(ほん)だけChỉ 2 hộp sữa ぎゅうにゅう 2本(ほん)と チーズ2 hộp sữa và phô mai\n1ばん\n\n男(おとこ)の人(ひと)が話(はな)しています。Người nam đang nói.この人(ひと)は60歳(さい)になってから、何(なに)をしますか。Người này sẽ làm gì sau 60 tuổi?男(おとこ)：\nわたしも、そろそろ60歳(さい)になって、Tui cũng sắp 60 tuổi rồi,仕事(しごと)をやめてうちに帰(かえ)ることになります。sẽ nghỉ làm việc (về hưu) và trở về nhà.友(とも)だちの中(なか)には、Trong những người bạn của tui,この年(とし)になっても、dù ở tuổi này,スポーツをやったり、山(やま)に登(のぼ)ったりしている人(ひと)もいますが、cũng có người nào là chơi thể thao, rồi leo núi...nhưng,わたしの体(からだ)ではむりです。cơ thể tui thì không thể.でも、なにかをしなければと思(おも)っています。Nhưng mà, (tui) đang nghĩ là phải làm gì đó.大学(だいがく)のとき、Hồi đại học,山(やま)や海(うみ)などの景色(けしき)を写(うつ)すのが好(す)きだったんですが、(tui) đã thích chụp ảnh phong cảnh như biển, núi...nhưng,仕事(しごと)を始(はじ)めてから、từ sau khi bắt đầu làm việc,時間(じかん)がなくて、vì không có thời gian,やらなくなりました。nên (tui) đã không làm nó.そう、わたしはこれをやります。Đúng vậy, tui sẽ làm nó.日本(にほん)のあちこちを歩(ある)くから、Vì (tui) sẽ đi bộ đến chỗ này chỗ kia của Nhật Bản,いい運動(うんどう)にもなりますよ。nên (đó) cũng là vận động tối (cho sức khỏe).この人は60歳(さい)になってから、何(なに)をしますか。Người này sẽ làm gì sau 60 tuổi?",
@@ -7877,7 +7951,7 @@
     },
     {
      "q_no": 2,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "2ばん\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。Người nam với người nữ đang nói chuyện.男(おとこ)の人(ひと)が一人(ひとり)だけで見(み)る番組(ばんぐみ)は何(なん)ですか。Chương trình mà người nam sẽ xem 1 mình là cái gì?女(おんな)：\n今夜(こんや)はゆっくりテレビを見(み)ましょう。Tối nay sẽ thong thả xem ti vi nhé!7時(じ)からのニュース見(み)るでしょう？Sẽ xem tin tức từ 7h đúng hông?男(おとこ)：\nうん、8時(じ)からは、サッカーのワールドカップがある。Ừn, từ 8h thì, có world cup bóng đá.これは見(み)ないとね。Cái này thì (anh) phải xem á.女(おんな)：\nわたしも見(み)るわ。そのかわり、10時(じ)からの映画一緒(えいがいっしょ)に見(み)てね。Em cũng xem đấy. Thay vào đó, hãy cùng xem bộ phim của từ 10h nhé!男(おとこ)：\n10時(じ)からはバスケットボールあるんだ。見(み)たいな。Từ 10h thì có bóng rổ. Muốn xem quá.女(おんな)：\nバスケットは6時(じ)からもあるわよ。Bóng rổ thì từ 6h cũng có đấy.そのあいだ、私(わたし)、夕飯(ゆうはん)を作(つく)るからゆっくり見(み)たら。Trong lúc đó, vì em sẽ nấu cơm tối, nên (anh) cứ thong thả xem (thấy sao?).男(おとこ)：\nそうか、あるね。Vậy à. Có nhỉ.疲(つか)れているから10時(じ)になったら眠(ねむ)るよ。Vì (anh) đang mệt, nên đến 10h sẽ đi ngủ á!男(おとこ)の人(ひと)が一人(ひとり)だけで見(み)る番組(ばんぐみ)は何(なん)ですか。Chương trình mà người nam sẽ xem 1 mình là cái gì?",
@@ -7932,7 +8006,7 @@
     },
     {
      "q_no": 3,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "3ばん\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。Người nam với người nữ đang nói chuyện.女(おんな)の人(ひと)はどれを紙(かみ)に書(か)きますか。Người nữ sẽ viết cái nào lên tờ giấy?男(おとこ)：\n本(ほん)を借(か)りる前(まえ)に、この紙(かみ)に名前(なまえ)を書(か)いてください。Trước khi mượn sách thì hãy viết tên vào tờ giấy này.それからここに本(ほん)の名前(なまえ)、それから、そこに電話番号(でんわばんごう)を書(か)いてください。Sau đó hãy (viết) tên sách vào đây, rồi sau đó, viết số điện thoại vào đó!女(おんな)：\n分(わ)かりました。Đã rõ.学校(がっこう)の名前(なまえ)と誕生日(たんじょうび)も書(か)きますか。Tên trường và ngày tháng năm sinh cũng viết luôn phải không?男(おとこ)：\nいや、書(か)かないでいいですよ。Không, khỏi viết cũng được.女(おんな)の人(ひと)は紙(かみ)にどれを書(か)きますか。Người nữ sẽ viết cái nào lên tờ giấy?",
@@ -7987,7 +8061,7 @@
     },
     {
      "q_no": 4,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "4ばん\n医者(いしゃ)が話(はな)しています。Bác sỹ đang nói.薬(くすり)はどう飲(の)みますか。Thuốc sẽ uống như thế nào?女(おんな)：\n何時間(なんじかん)ごとなど、時間(じかん)の決(き)められた薬(くすり)は、(Loại) thuốc được quyết định thời gian (uống), chẳng hạn như cứ mỗi mấy tiếng (uống 1 lần) thì,食事(しょくじ)に関係(かんけい)なく飲(の)んでください。hãy uống mà đừng quan tâm tới bữa ăn.水(みず)か温(あたた)かいお湯(ゆ)で飲(の)んでください。Hãy uống bằng nước (lạnh) hoặc nước ấm.薬(くすり)はどう飲(の)みますか。Thuốc sẽ uống như thế nào?",
@@ -8042,7 +8116,7 @@
     },
     {
      "q_no": 5,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "5ばん\n交番(こうばん)の男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。Người nam của đồn cảnh sát và người nữ đang nói chuyện.かばんの中(なか)に何(なに)がありますか。Có cái gì ở trong cặp?男(おとこ)：\nすみません。電車(でんしゃ)の中(なか)にかばんを忘(わす)れました。Xin lỗi. (Tui) đã để quên cái cặp trong tàu điện.女(おんな)：\n中(なか)に何(なに)が入(はい)っていますか。Có chứa cái gì ở bên trong (cặp) vậy?男(おとこ)：\nえーと、テキストと携帯(けいたい)と～。Ê-tô, tài liệu với điện thoại với...女(おんな)：\n財布(さいふ)も入(はい)っていますか。Cũng có cái ví nữa đúng không?男(おとこ)：\nあっ、そう、財布(さいふ)も。A, đúng, ví cũng (có).それから部屋(へや)のかぎ～。Và chìa khóa nhà...え～、それくらいです。Ê-, khoảng bao nhiêu đó thôi.女(おんな)：\nズボンのポケットに財布(さいふ)は？(Kiểm tra xem) có cái ví trong túi quần không?男(おとこ)：\nあっ、ごめんなさい。A, xin lỗi.女(おんな)：\nあっ、あったんですね。よかった。A, có rồi phải không, may quá.かばんの中(なか)に何(なに)がありますか。Có cái gì ở trong cặp?",
@@ -8097,7 +8171,7 @@
     },
     {
      "q_no": 6,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "6ばん\n女(おんな)の人(ひと)と男(おとこ)の人(ひと)が話(はな)しています。Người nữ với người nam đang nói chuyện.男(おとこ)の人(ひと)が中国(ちゅうごく)に来(き)たのは今回(こんかい)を入(い)れて何回(なんかい)ですか。Số lần mà người nam đã đến Trung Quốc tính luôn lần này là mấy lần?女(おんな)：\n中国(ちゅうごく)は何回目(なんかいめ)ですか。Trung quốc thì (bạn đã đến) lần thứ mấy rồi?男(おとこ)：\nああ、去年数(きょねんかぞ)えたんですが、5回(かい)でした。A, năm ngoái (tui) đã tính, đã 5 lần.女(おんな)：\nで、今回(こんかい)で6度目(どめ)ですか。Vậy, (tính luôn) lần này là lần thứ 6 phải không?男(おとこ)：\nそうです。Đúng vậy.あ、でも、数(かぞ)えた後(あと)で、4日間(かかん)だけでしたが、来(き)ていました。 A, nhưng, chỉ có 4 ngày sau khi đã tính, (tui) đã đến (1 lần nữa).男(おとこ)の人(ひと)が中国(ちゅうごく)に来(き)たのは今回(こんかい)を入(い)れて何回(なんかい)ですか。Số lần mà người nam đã đến Trung Quốc tính luôn lần này là mấy lần?",
@@ -8152,7 +8226,7 @@
     },
     {
      "q_no": 7,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "7ばん\n男(おとこ)の人(ひと)が話(はな)しています。Người nam đang nói.だれがケーキを食(た)べましたか。Ai đã ăn bánh?男(おとこ)：\n妹(いもうと)にケーキをもらったんです。(Tui) đã nhận bánh kem từ em gái.ちょうど妹(いもうと)はお腹(なか)を壊(こわ)していたんで～。Đúng lúc em gái (tui) bị đau bụng...食(た)べたくなかったけど、(Tui) đã không muốn ăn nhưng,僕(ぼく)が食(た)べさせられたんですよ。tui đã bị (em gái) bắt ăn đấy.食(た)べないとすぐ悪(わる)くなりますからね、ケーキは。Vì nếu không ăn, sẽ trở nên bị hỏng, cái bánh (hỏng).妹(いもうと)は食(た)べたがっていましたけどね。Em gái (tui) đã muốn ăn nhưng (không ăn được)...だれがケーキを食(た)べましたか。Ai đã ăn bánh?",
@@ -8207,7 +8281,7 @@
     },
     {
      "q_no": 8,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "8ばん\nお母(かあ)さんと男(おとこ)の子(こ)が話(はな)しています。Mẹ và con trai đang nói chuyện.今(いま)、箱(はこ)の中(なか)にお金(かね)がいくらありますか。Bây giờ, ở trong hộp có bao nhiêu tiền?女(おんな)：\n健一(けんいち)、この箱(はこ)の中(なか)へ10万円入(まんえんい)れておいたんだけど、知(し)らない？Kenichi, (mẹ) đã để sẵn 100.000 yên trong cái hộp này, (con) biết không?男(おとこ)：\nあ、それなら、さっきお父(とう)さんが4万円(まんえん)くれたよ。A, nếu là cái đó, thì lúc nảy bố đã đã lấy 40.000 yên rồi.パソコンのお金半分出(かねはんぶんだ)してやるって。(Bố) nói là sẽ trả phân nữa tiền của máy tính.それに、妹(いもうと)も1万円(まんえん)もらったよ。Và, em gái đã lấy 10.000 yên đấy.女(おんな)：\nまあ、お父(とう)さん、何(なに)も言(い)わないで。Maa, bố, chẳng nói gì cả.男(おとこ)：\nお母(かあ)さんが朝寝坊(あさねぼう)しているからだよ。Vì mẹ đang ngủ nướng mà.女(おんな)：\nでも、まだ2万円足(まんえんた)りないわ。Nhưng, vẫn còn thiếu 20.000 yên.男(おとこ)：\nお父(とう)さんが持(も)っていったんだよ。きっと。Bố đã mang theo rồi. Chắc chắn.今(いま)、箱(はこ)の中(なか)にはお金(かね)がいくらありますか。Bây giờ, ở trong hộp có bao nhiêu tiền?",
@@ -8262,7 +8336,7 @@
     },
     {
      "q_no": 9,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "れい\n へやが せまいからVì phòng hẹp ばしょが ふべんだからVì vị trí bất tiện たてものが 古いからVì tòa nhà cũ きんじょに ともだちが いないからVì không có bạn bè ở gần\n1ばん\n女(おんな)の人(ひと)と男(おとこ)の人(ひと)が話(はな)しています。Người nữ với người nam đang nói chuyện.きょう、女(おんな)の人(ひと)はどうしてお金(かね)がないのですか。Hôm nay, tại sao người nữ không có tiền?女(おんな)：\nあっ。A...男(おとこ)：\nどうしたの？Sao vậy?女(おんな)：\nお財布(さいふ)、忘(わす)れたの。Để quên cái ví rồi.男(おとこ)：\n大変(たいへん)。今日(きょう)は土曜日(どようび)だろう。Toang rồi. Hôm nay là thứ 7 phải không?貸(か)してあげたいけど、Muốn cho (cậu) mượn nhưng,ぼくも銀行(ぎんこう)でお金(かね)を出(だ)すのを忘(わす)れて。tớ cũng quên rút tiền từ ngân hàng rồi...女(おんな)：\nえっ、今日(きょう)は土曜日(どようび)？でも、カードが使(つか)えるでしょう。Ể, hôm nay là thứ 7 hả? Nhưng, chắc dùng thẻ được.男(おとこ)：\nそう？銀行(ぎんこう)は土曜日(どようび)と日曜日(にちようび)は休(やす)みだと思(おも)っていた。Phải hông? (Tớ) đã nghĩ là ngân hàng thì thứ 7 và chủ nhật sẽ nghỉ.女(おんな)：\nでも、カードも財布(さいふ)の中(なか)だった～。Nhưng, thẻ cũng ở trong ví...男(おとこ)：\nそれは困(こま)ったなあ。Thế thì toang rồi.女(おんな)：\nそうだ。先週田中(せんしゅうたなか)さんに5,000円貸(えんか)してあげたから、Đúng rồi. Vì tuần trước (tớ) đã cho Tanaka mượn 5.000 yên,それを返(かえ)してもらおう。nên sẽ nhờ (Tanaka) trả lại.男(おとこ)：\nでも、田中(たなか)さん、さっきぼくに3,000円借(えんか)りたんだよ～。Nhưng, Tanaka, lúc nảy đã mượn tớ 3.000 yên đấy.きょう、女(おんな)の人(ひと)はどうしてお金(かね)がないのですか。Hôm nay, tại sao người nữ không có tiền?",
@@ -8317,7 +8391,7 @@
     },
     {
      "q_no": 10,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "2ばん\n女(おんな)の人(ひと)が聞(き)いています。Người nữ đang hỏi.男(おとこ)の人(ひと)は北京(ぺきん)がどうだと言(い)っていますか。Người nam nghĩ sao về Bắc Kinh?女(おんな)：\n北京(ぺきん)はどうでしたか。Bắc Kinh thì thế nào?男(おとこ)：\n人(ひと)が多(おお)いのに驚(おどろ)きましたよ。(tui) đã ngạc nhiên vì người rất đông.女(おんな)：\n車(くるま)はどうでした？東京(とうきょう)は大変(たいへん)ですけど。Xe thì sao? Tokyo thì kinh lắm...男(おとこ)：\n北京(ぺきん)も同(おな)じですよ。Bắc Kinh cũng zậy.だから、空気(くうき)が汚(よご)れてましたね。Vì vậy, không khí đã bị ô nhiễm.女(おんな)：\nでも、夜(よる)はきれいだったでしょう？Nhưng, buổi tối thì trong lành đúng không?男(おとこ)：\nそれより、女性(じょせい)がきれいでしたよ。Quan trọng hơn là, gái đẹp lắm.男(おとこ)の人(ひと)は北京(ぺきん)がどうだと言(い)っていますか。Người nam nghĩ sao về Bắc Kinh?",
@@ -8372,7 +8446,7 @@
     },
     {
      "q_no": 11,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "3ばん\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。Người nam với người nữ đang nói chuyện.男(おとこ)の人(ひと)は会社(かいしゃ)の昼休(ひるやす)みがどうだと言(い)っていますか。Người nam đang nói rằng \"giờ nghỉ trưa của công ty thì thế nào\"?女(おんな)：\n昼休(ひるやす)み、どのくらいあるんですか。Nghỉ trưa, thì nghỉ được khoảng bao lâu?うちは1時間(じかん)ちょっとですけど。(Công ty) tui thì hơn 1 tiếng 1 chút.男(おとこ)：\nうちですか、あってないんですよ。Công ty (tui) hả? Có 1 chút thôi.男(おとこ)の人(ひと)は会社(かいしゃ)の昼休(ひるやす)みがどうだと言(い)っていますか。Người nam đang nói rằng \"giờ nghỉ trưa của công ty thì thế nào\"?",
@@ -8427,7 +8501,7 @@
     },
     {
      "q_no": 12,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "4ばん\n\n女(おんな)の人(ひと)が話(はな)しています。Người nữ đang nói.女(おんな)の人(ひと)は今(いま)どれが好(す)きですか。Người nữ thì bây giờ thích cái nào?今(いま)です。Là bây giờ.女(おんな)：\nわたしは、子供(こども)のとき野菜(やさい)が嫌(きら)いでした。(Tui) thì, hồi nhỏ đã ghét rau.魚(さかな)も嫌(きら)いでした。Cá cũng ghét.母(はは)が、食(た)べなさいというから、Vì mẹ (tui) nói là hãy ăn đi,食(た)べましたが、好(す)きではありませんでした。nên (tui) đã ăn nhưng, không thích lắm.肉(にく)とご飯(はん)が大好(だいす)きでした。(Tui) đã rất thích thịt và cơm.大(おお)きくなったとき、Khi lớn lên,お医者(いしゃ)さんが、嫌(きら)いなものを食(た)べないと太(ふと)りますよ、と言(い)いました。Bác sỹ đã nói rằng nếu không ăn món mình ghét thì sẽ mập lên đấy.私(わたし)は、太(ふと)るのは困(こま)りますから、嫌(きら)いなものを食(た)べました。Vì mập lên thì sẽ toang, nên tui đã ăn món mình ghét.だんだん好(す)きになりました。Dần dần đã trở nên thích.今(いま)では、大好(だいす)きです。Bây giờ thì, (tui) rất thích.女(おんな)の人(ひと)は今(いま)どれが好(す)きですか。Người nữ thì bây giờ thích cái nào?今(いま)です。Là bây giờ.",
@@ -8488,7 +8562,7 @@
     },
     {
      "q_no": 13,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "5ばん\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)が話(はな)しています。Người nam với người nữ đang nói chuyện.男(おとこ)の人(ひと)は帰(かえ)りの電車(でんしゃ)の中(なか)でどうしていますか。Người nam thường làm thế nào trong tàu điện về (nhà)?女(おんな)：\n朝(あさ)、電車(でんしゃ)の中(なか)の時間(じかん)って、けっこう長(なが)いですよね。Buổi sáng, thời gian trong tàu điện, khá là dài.私(わたし)は、本(ほん)を読(よ)んだり、音楽(おんがく)を聞(き)いたりしていますけど。Tui thì nào là đọc sách, nào là nghe nhạc...男(おとこ)：\nいいですね。Tốt quá nhỉ!こちらの電車(でんしゃ)は朝(あさ)は混(こ)んでいるから、Vì tàu điện bên này buổi sáng thì đông (người),ただ立(た)っているだけですよ。nên chỉ đứng thôi.でも、帰(かえ)りは、座(すわ)れますから、Nhưng, chuyến về thì, vì có thể ngồi,本(ほん)を開(ひら)いたりしますが、nên nào là mở sách ra nhưng,すぐ眠(ねむ)ってしまいます。(tui cảm thấy) buồn ngủ ngay.音楽(おんがく)を聞(き)きながら眠(ねむ)っていることもありますよ。cũng có khi (tui) vừa ngủ vừa nghe nhạc.男(おとこ)の人(ひと)は帰(かえ)りの電車(でんしゃ)の中(なか)でどうしていますか。Người nam thường làm thế nào trong tàu điện về (nhà)?",
@@ -8543,7 +8617,7 @@
     },
     {
      "q_no": 14,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "6ばん\n\n男(おとこ)の人(ひと)と女(おんな)の人(ひと)がカレンダーを見(み)ながら話(はな)しています。Người nam và người nữ đang vừa xem lịch vừa nói chuyện.二人(ふたり)はいつ映画(えいが)に行(い)ますか。Khi nào 2 người sẽ đi coi phim?男(おとこ)：\n久(ひさ)しぶりに、会社(かいしゃ)のあとで映画(えいが)にでも行(い)こうか。Đã lâu rồi, cùng đi coi phim hay gì đó sau khi xong việc ở công ty không?来週(らいしゅう)だったらどう？Tuần sau thì sao (được không)?女(おんな)：\nいいわね。Được đấy.私(わたし)は月(げっ)、金(きん)と、英会話(えいかいわ)があるの。Tớ thì nếu thứ 2 và thứ 6, thì có lớp đàm thoại tiếng anh.男(おとこ)：\nへえ、週(しゅう)2回(かい)もやっているの？Hê, 1 tuần học 2 lần luôn hả?ぼくも火曜(かよう)に行(い)っているし、Tớ cũng đi (học) vào thứ 3,それから、5のつく日(ひ)は会議(かいぎ)があるんだ。Và, ngày có gắn số 5 thì họp.女(おんな)：\n木曜日(もくようび)ね。Là thứ 5 phải không?男(おとこ)：\nそうなんだ。Đúng vậy.女(おんな)：\nじゃ、この日(ひ)しかないわね。Vậy, chỉ còn ngày này thôi!二人(ふたり)はいつ映画(えいが)に行(い)きますか。Khi nào 2 người sẽ đi coi phim?",
@@ -8604,7 +8678,7 @@
     },
     {
      "q_no": 15,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "7ばん\n男(おとこ)の子(こ)と女(おんな)の子(こ)が話(はな)しています。Bé trai với bé gái đang nói chuyện.男(おとこ)の子(こ)のお母(かあ)さんは何歳(なんさい)ですか。Mẹ của bé trai mấy tuổi?男(おとこ)：\nうちの両親(りょうしん)は年(とし)がとても離(はな)れているんだ。Cha mẹ tui thì tuổi tác rất cách xa nhau.女(おんな)：\nそう？いくつ違(ちが)うの？Thiệt hả? Khác bao nhiêu tuổi?男(おとこ)：\nひとまわり違(ちが)うんだ。Khác 1 con giáp.女(おんな)：\nひとまわりって、10年(ねん)でしょう？Một con giáp, 10 năm hả?男(おとこ)：\n違(ちが)うよ。12年(ねん)だよ。Không phải, là 12 năm đấy.女(おんな)：\nで、お父(とう)さんはいくつになるの？Rồi, cha (bạn) bao nhiêu tuổi?男(おとこ)：\n今年(ことし)、40になったばかりだよ。Năm nay, vừa tròn 40.女(おんな)：\nじゃ、お母(かあ)さんは～。Vậy, mẹ (bạn) thì...男(おとこ)：\n待(ま)って、うちは母(はは)のほうが年上(としうえ)なんだ。Chờ 1 chút, mẹ tui lớn tuổi hơn.父(ちち)より若(わか)く見(み)えるけどね。Mà trông có vẻ trẻ hơn bố (tui).男(おとこ)の子(こ)のお母(かあ)さんは何歳(なんさい)ですか。Mẹ của bé trai mấy tuổi?",
@@ -8659,7 +8733,7 @@
     },
     {
      "q_no": 16,
-     "mondai": null,
+     "mondai": "問題3",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "れい\n\n 1 2 3\n1ばん\n\n荷物(にもつ)を下(した)の人(ひと)に持(も)ってもらいたいです。Muốn nhờ người dưới mang hành lý giùm.何(なん)と言(い)いますか。Sẽ nói gì?男(おとこ)：\nこれ、一(ひと)つお願(ねが)い。Cái này, làm ơn (mang giùm) 1 cái.この荷物(にもつ)よ、おまえ。Hành lý này, mày (mang).これ、持(も)ちたくない？Cái này, không muốn mang hả?",
@@ -8718,7 +8792,7 @@
     },
     {
      "q_no": 17,
-     "mondai": null,
+     "mondai": "問題3",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "2ばん\n\n上の人(ひと)の荷物(にもつ)を持(も)ってあげたいです。Muốn mang hành lý giùm cho người trên.何(なん)と言(い)いますか。Sẽ nói gì?女(おんな)：\nあなたの荷物(にもつ)は重(おも)いでしょうか。Hành lý của (anh) chắc là nặng hả?この荷物(にもつ)、持(も)ってくださいませんか。Hành lý này, hãy mang giúp (tui) có được không?お荷物(にもつ)、わたしが持(も)ちましょう。Hành lý, tui mang giúp cho nhé!",
@@ -8772,7 +8846,7 @@
     },
     {
      "q_no": 18,
-     "mondai": null,
+     "mondai": "問題3",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "3ばん\n\n寒(さむ)い冬(ふゆ)にお年寄(としよ)りにあいさつをします。Sẽ chào người lớn tuổi vào mùa đông lạnh.何(なん)と言(い)いますか。Sẽ nói gì?男(おとこ)：\nこんな寒(さむ)い日(ひ)に、毎日体(まいにちからだ)を動(うご)かしましょう。Hãy vận động cơ thể mỗi ngày trong ngày lạnh như thế này nhé!寒(さむ)さが厳(きび)しくなりましたので、お体(からだ)に気(き)をつけてください。Vì đã trở nên lạnh dữ dội, nên hãy chú ý đến cơ thể!寒(さむ)い冬(ふゆ)ですから、体(からだ)にいい食(た)べ物(もの)はありませんね。Vì là mùa đông lạnh, nên không có đồ ăn tốt cho cơ thể nhỉ!",
@@ -8826,7 +8900,7 @@
     },
     {
      "q_no": 19,
-     "mondai": null,
+     "mondai": "問題3",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "4ばん\n\nお客(きゃく)さんにごちそうを勧(すす)めます。Sẽ mời khách dùng bữa.何(なん)と言(い)いますか。Sẽ nói gì?女(おんな)：\nおいしそうな料理(りょうり)ばかりですから、どうぞ。Vì toàn là đồ ăn ngon thôi, xin mời.何(なに)もありませんが、どうぞ召(め)し上(あ)がってください。Chẳng có gì cả nhưng, xin mời, xin hãy dùng (ăn).たくさん作(つく)っておいたので、残(のこ)さないでください。Vì (tui) đã nấu sẵn rất nhiều, nên đừng chừa lại.",
@@ -8880,7 +8954,7 @@
     },
     {
      "q_no": 20,
-     "mondai": null,
+     "mondai": "問題3",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "5ばん\n\n寒(さむ)い感(かん)じがします。Cảm thấy lạnh.クーラーを使(つか)っている人(ひと)に何(なん)と言(い)いますか。Sẽ nói gì với người đang sử dụng máy lạnh?女(おんな)：\nちょっと寒(さむ)いんですが、クーラーを弱(よわ)くしてもらえないでしょうか。(Tui) hơi lạnh, có thể chỉnh máy lạnh yếu lại được không?寒(さむ)くないのですか。あなたはクーラーを弱(よわ)くしたのでしょうか。Không lạnh hả? Bạn chỉnh máy lạnh yếu lại phải không?わたしはどうして寒(さむ)い感(かん)じがしたのか。クーラーを強(つよ)くしましたね。Tại sao tui thấy lạnh vậy nè? Đã chỉnh máy lạnh mạnh lên rồi mà nhỉ!",
@@ -8934,7 +9008,7 @@
     },
     {
      "q_no": 21,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "れい\n 1 2 3\n1ばん\n男(おとこ)：\nああ、近(ちか)ごろ試験勉強(しけんべんきょう)で忙(いそが)しくて、テニスを練習(れんしゅう)する時間(じかん)がなくて～。Dạo gần đây vì bận học bài thi, nên không có thời gian tập tennis.女(おんな)：\nきっと高(たか)い点数取(てんすうと)れるといいね。Nếu chắc chắn lấy được điểm cao thì tốt quá nhỉ!そうね、厳(きび)しい練習(れんしゅう)だったわね。Đúng nhỉ, luyện tập nghiêm khắc nhỉ!終(お)わってからがんばって練習(れんしゅう)すればいいよ。Sau khi (thi) xong, nếu cố gắng luỵện tập là được thôi!",
@@ -8982,7 +9056,7 @@
     },
     {
      "q_no": 22,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "2ばん\n女(おんな)：\n林(はやし)さんが入院(にゅういん)したんだって。Nghe nói là Hayashi đã nhập viện.男(おとこ)：\nどうしたんだい？あんな元気(げんき)な人(ひと)が。Sao vậy? Người khỏe như thế mà...どうしようか？元気(げんき)は元気(げんき)だけど。Làm sao đây? Khỏe thì khỏe nhưng...どうやったらいいの？元気(げんき)になりたいから。Nên làm sao thì được? Vì (tui) muốn trở nên khỏe mạnh.",
@@ -9030,7 +9104,7 @@
     },
     {
      "q_no": 23,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "3ばん\n男(おとこ)：\nやあ、今(いま)からどっか行(い)くの？Yaa, từ bây giờ (bạn) đi đâu vậy?女(おんな)：\nうちに帰(かえ)ってたとこなの。(Tui) mới về tới nhà.うちに帰(かえ)るとこなの。(Tui) sẽ trở về nhà.うちに帰(かえ)ったとこなの。(Tui) vừa mới về tới nhà.",
@@ -9078,7 +9152,7 @@
     },
     {
      "q_no": 24,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "4ばん\n女(おんな)：\n例(れい)のこと、ぜひお願(ねが)いします。Chuyện lần trước, nhất định giúp (tui) nhé!男(おとこ)：\n知(し)ってるよ、例(れい)のこと。(Tui) biết mà, là chuyện lần trước.分(わ)かった。考(かんが)えとくよ。(Tui) biết rồi. (Tui) sẽ suy nghĩ trước!了解(りょうかい)。じゃ、そうして。Đã rõ. Vậy, làm như thế...",
@@ -9126,7 +9200,7 @@
     },
     {
      "q_no": 25,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "5ばん\n男(おとこ)：\nもしもし、今(いま)から、ぼくのうちへ来(く)るかい？Alo, từ bây giờ, đến nhà tớ không?女(おんな)：\nいや、今日(きょう)はやめとくよ。また今度(こんど)。Không, hôm nay thì không đi. Lần sau nhé!はい、遠慮(えんりょ)なくお部屋(へや)に上(あ)がります。Vâng, (tui) sẽ không ngại mà lên phòng (bạn).うん、あたしの家(いえ)、悪(わる)いでしょう。Ừn, nhà của tui, tệ đúng không?",
@@ -9174,7 +9248,7 @@
     },
     {
      "q_no": 26,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "6ばん\n男(おとこ)：\nほら、この指輪(ゆびわ)、きれい。値段(ねだん)もまあまあだし…。Nhìn nè, chiếc nhẫn này, đẹp quá. Giá cũng trung bình...女(おんな)：\nえっ、買(か)ってくれるの？Ể, mua cho (em) hả?えっ、買(か)ってあげないの？Sai về mặt ngữ pháp.えっ、買(か)ってもらわないの？Ể, không mua cho (em) hả?",
@@ -9222,7 +9296,7 @@
     },
     {
      "q_no": 27,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "7ばん\n女(おんな)：\nということは、彼女(かのじょ)のこと、好(す)きっていうことね。Có nghĩa là (cậu) thích cô ấy nhỉ!男(おとこ)：\nああ。でも、言(い)いづらくて～。A. Nhưng mà, khó nói...女(おんな)：\nで。Rồi sao!男(おとこ)：\nぼくの気持(きも)ち、彼女(かのじょ)に伝(つた)えてもらいたいんだけど。(Cậu) nhắn giùm tình cảm của (tớ) cho cô ấy được không?女(おんな)：\nやっぱり自分(じぶん)で伝(つた)えたほうがいいよ。Tự (cậu) nhắn vẫn là tốt hơn đấy!やっぱり伝(つた)えるのははずかしいよ。Quả nhiên là việc nhắn lại thì ngại thật.やっぱり伝(つた)えていただきたいよ。(Tớ) vẫn muốn (cậu) nhắn giúp tớ.",
@@ -9270,7 +9344,7 @@
     },
     {
      "q_no": 28,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "8ばん\n男(おとこ)：\nなあ、彼(かれ)のこと、どう思(おも)う？Naa, về anh ấy, (cậu) nghĩ sao?女(おんな)：\nいい人(ひと)だと思(おも)うわよ。(Tớ) nghĩ anh ấy là người tốt đấy!男(おとこ)：\n好(す)きなのかい？Thích hả?女(おんな)：\n好(す)きかどうかって問題(もんだい)よ。Vấn đề là có thích hay không?そうね、好(す)きならいいじゃない。Để coi, mong rằng (bạn) sẽ thích.いいえ、そういうわけじゃ～。Không, không phải vậy đâu...",
@@ -9335,7 +9409,9 @@
  "answer_coverage": 1.0,
  "category_counts": {
   "goi": 35,
-  "bunpou": 35,
+  "bunpou": 17,
+  "bunpou_ordering": 5,
+  "dokkai_passage": 13,
   "choukai": 28
  },
  "media_missing": 0

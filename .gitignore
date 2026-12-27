@@ -2,12 +2,11 @@
 raw/
 recon/
 
-# Media binary assets (regenerable via tools/fetch_media.py)
-media/
-*.m4a
+# Media is committed to the repo so a clone is immediately usable.
+# Images (~117 MB) are normal Git objects.
+# Audio (~2.3 GB) is stored via Git LFS - see .gitattributes.
 *.mp3
-*.jpg
-*.png
+!media/**/*.mp3
 
 # Python
 __pycache__/

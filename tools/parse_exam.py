@@ -104,14 +104,15 @@ def blocks(html):
 
 
 def mondai_header(block):
+    """N1-N3 label sections 問題N; N4-N5 use the hiragana form もんだいN."""
     tits = re.findall(r'<p class="jlpt_ques_tit">(.*?)</p>', block, re.S)
-    if not tits:
-        return None, ''
-    head = clean(tits[0])
-    m = re.match(r'(問題\s*\d+)', head)
-    if not m:
-        return None, head
-    return m.group(1).replace(' ', ''), head[m.end():].strip()
+    nums = re.findall(r'<p class="jlpt_quest_num">(.*?)</p>', block, re.S)
+    cands = [clean(t) for t in tits] + [clean(n) for n in nums]
+    for head in cands:
+        m = re.match(r'(?:問題|もんだい)\s*(\d+)', head)
+        if m:
+            return '問題%s' % m.group(1), head[m.end():].strip()
+    return None, ''
 
 
 def options_of(block):

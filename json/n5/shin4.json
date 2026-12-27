@@ -9,13 +9,13 @@
    "count": 35,
    "mondai_groups": [
     {
-     "mondai": null,
-     "title": "",
+     "mondai": "問題1",
+     "title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "questions": [
       {
        "q_no": 1,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "19がつ 二十日(はつか)に ともだちに あいます。(Tui) sẽ gặp đứa bạn vào ngày 20 tháng 9.",
        "stem_translations": [],
@@ -59,8 +59,8 @@
       },
       {
        "q_no": 2,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "2くるまの うしろに 何(なに)が ありますか。Đằng sau ôtô có cái gì vậy?",
        "stem_translations": [],
@@ -104,8 +104,8 @@
       },
       {
        "q_no": 3,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "3ここは たばこを 吸(す)っては いけません。Ở đây thì không được hút thuốc.",
        "stem_translations": [],
@@ -149,8 +149,8 @@
       },
       {
        "q_no": 4,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "4あのひとは 冷(つめ)たい めで わたしを みています。Người kia đang nhìn tui bằng cặp mắt lạnh lùng.",
        "stem_translations": [],
@@ -194,8 +194,8 @@
       },
       {
        "q_no": 5,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "5やまの うえに 白(しろ)くて おおきい たてものが あります。Ở trên núi có tòa nhà màu trắng to đùng.",
        "stem_translations": [],
@@ -239,8 +239,8 @@
       },
       {
        "q_no": 6,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "6静(しず)かに とを しめてください。Hãy đóng cửa nhẹ nhàng.",
        "stem_translations": [],
@@ -284,8 +284,8 @@
       },
       {
        "q_no": 7,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "7たなかさんは 来月(らいげつ) ちゅうごくへ いきます。Tháng sau Tanaka sẽ đi Trung Quốc.",
        "stem_translations": [],
@@ -329,8 +329,8 @@
       },
       {
        "q_no": 8,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "8とうきょうまで 新幹線(しんかんせん)で いきます。(Tui) đi đến Tokyo bằng tàu Shinkansen.",
        "stem_translations": [],
@@ -374,8 +374,8 @@
       },
       {
        "q_no": 9,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "9りさんは なつやすみに ともだちと 車(くるま)で はこねへ いきました。Li đã đi Hakone bằng ôtô với đứa bạn vào kỳ nghỉ hè.",
        "stem_translations": [],
@@ -419,8 +419,8 @@
       },
       {
        "q_no": 10,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "10きのう わたしは ともだちと ぎんざで 映画(えいが)をみました。Hôm qua tui đã coi phim với đứa bạn ở Ginza.",
        "stem_translations": [],
@@ -464,8 +464,8 @@
       },
       {
        "q_no": 11,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "11航空便(こうくうびん)で ほんを おくりましたか。Đã gửi sách bằng đường hàng không hả?",
        "stem_translations": [],
@@ -509,8 +509,8 @@
       },
       {
        "q_no": 12,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "12なごやまで 禁煙席(きんえんせき)を おねがいします。Cho (tui) (vé) chỗ ngồi cấm hút thuốc đến Nagoya.",
        "stem_translations": [],
@@ -551,11 +551,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題2",
+     "title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+     "questions": [
       {
        "q_no": 13,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "13にわに きれいな はなが さいています。Ở vườn có bông hoa đẹp đang nở.",
        "stem_translations": [],
@@ -599,8 +605,8 @@
       },
       {
        "q_no": 14,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "14なかむらさんは あなたに あいたいと いっていますよ。Nakamura nói là muốn gặp bạn.",
        "stem_translations": [],
@@ -644,8 +650,8 @@
       },
       {
        "q_no": 15,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "15あの おみせの りょうりは おいしくて、やすいです。Đồ ăn của quán đó vừa ngon, lại rẻ.",
        "stem_translations": [],
@@ -689,8 +695,8 @@
       },
       {
        "q_no": 16,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "16あたらしい ぱそこんを かいました。(Tui) đã mua máy tính mới.",
        "stem_translations": [],
@@ -734,8 +740,8 @@
       },
       {
        "q_no": 17,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "17ひがしの そらが あかるく なりました。Bầu trời phía đông đã trở nên sáng sủa.",
        "stem_translations": [],
@@ -779,8 +785,8 @@
       },
       {
        "q_no": 18,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "18わたしの くには とおいです。Đất nước của tui thì xa.",
        "stem_translations": [],
@@ -824,8 +830,8 @@
       },
       {
        "q_no": 19,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "19ぼうるぺんで さくぶんを かいてください。Hãy viết bài văn bằng bút bi.",
        "stem_translations": [],
@@ -869,8 +875,8 @@
       },
       {
        "q_no": 20,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "20まいにち じどうしゃで つうきんします。Mỗi ngày (tui) đi làm bằng xe hơi.",
        "stem_translations": [],
@@ -911,11 +917,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題3",
+     "title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+     "questions": [
       {
        "q_no": 21,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "21かぜを（ ひいて ）、がっこうを やすみました。Vì bị cảm, nên (tui) đã nghỉ học.",
        "stem_translations": [],
@@ -959,8 +971,8 @@
       },
       {
        "q_no": 22,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "22そらが（ くらく ）なって きたから、もうすぐ ゆきが あるでしょう。Vì bầu trời đã trở nên tối, nên chắc là sắp có tuyết.",
        "stem_translations": [],
@@ -1004,8 +1016,8 @@
       },
       {
        "q_no": 23,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "23もんだいは（ やさしい ）ですから、みんな はやく できました。Vì bài tập dễ, nên mọi người đã hoàn thành sớm.",
        "stem_translations": [],
@@ -1049,8 +1061,8 @@
       },
       {
        "q_no": 24,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "24さむく なったから、（ ストーブ ）を つけて ください。Vì đã trở nên lạnh, nên hãy bật lò sưởi.",
        "stem_translations": [],
@@ -1094,8 +1106,8 @@
       },
       {
        "q_no": 25,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "25まことさんは（ たぶん ）こないでしょう。Có lẽ là Makoto sẽ không đến.",
        "stem_translations": [],
@@ -1139,8 +1151,8 @@
       },
       {
        "q_no": 26,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "26あたらしい いえは とても（ べんりで ）しずかです。Nhà mới thì rất tiện lợi và yên tĩnh.",
        "stem_translations": [],
@@ -1184,8 +1196,8 @@
       },
       {
        "q_no": 27,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "27まいにち（ やる ）ことが なくて、つまらないです。Vì mỗi ngày không có gì làm, nên chán.",
        "stem_translations": [],
@@ -1229,8 +1241,8 @@
       },
       {
        "q_no": 28,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "28さくらの はなが さいたとき、いっしょに（ はなみ ）に 行いきませんか。Lúc hoa anh đào nở, cùng đi ngắm hoa không?",
        "stem_translations": [],
@@ -1274,8 +1286,8 @@
       },
       {
        "q_no": 29,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "29あしが いたいですから、（ タクシー ）で かえります。Vì chân đau, nên đã về bằng taxi.",
        "stem_translations": [],
@@ -1319,8 +1331,8 @@
       },
       {
        "q_no": 30,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "30肉にくは すきですが、さかなは（ きらい ）です。Thịt thì thích nhưng, cá thì ghét.",
        "stem_translations": [],
@@ -1361,11 +1373,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題4",
+     "title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+     "questions": [
       {
        "q_no": 31,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "31その まどは あいて います。Cái cửa sổ đó đang mở.",
        "stem_translations": [],
@@ -1409,8 +1427,8 @@
       },
       {
        "q_no": 32,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "32誕生日たんじょうびに プレゼントを いろいろ もらいました。(Tui) đã nhận được nhiều quà vào ngày sinh nhật.",
        "stem_translations": [],
@@ -1454,8 +1472,8 @@
       },
       {
        "q_no": 33,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "33あさってから ふゆやすみに はいります。Từ ngày mốt sẽ vào kỳ nghỉ đông.",
        "stem_translations": [],
@@ -1499,8 +1517,8 @@
       },
       {
        "q_no": 34,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "34わたしは あの おとこのこの あにです。Tui là anh trai của đứa bé trai kia.",
        "stem_translations": [],
@@ -1544,8 +1562,8 @@
       },
       {
        "q_no": 35,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
        "subgroup": "moji_goi",
        "stem": "35ドアの かぎが なくて、こまっています。Vì mất chìa khóa cửa, nên (tui) đang khốn đốn.",
        "stem_translations": [],
@@ -1593,8 +1611,8 @@
    "questions": [
     {
      "q_no": 1,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "19がつ 二十日(はつか)に ともだちに あいます。(Tui) sẽ gặp đứa bạn vào ngày 20 tháng 9.",
      "stem_translations": [],
@@ -1639,8 +1657,8 @@
     },
     {
      "q_no": 2,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "2くるまの うしろに 何(なに)が ありますか。Đằng sau ôtô có cái gì vậy?",
      "stem_translations": [],
@@ -1685,8 +1703,8 @@
     },
     {
      "q_no": 3,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "3ここは たばこを 吸(す)っては いけません。Ở đây thì không được hút thuốc.",
      "stem_translations": [],
@@ -1731,8 +1749,8 @@
     },
     {
      "q_no": 4,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "4あのひとは 冷(つめ)たい めで わたしを みています。Người kia đang nhìn tui bằng cặp mắt lạnh lùng.",
      "stem_translations": [],
@@ -1777,8 +1795,8 @@
     },
     {
      "q_no": 5,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "5やまの うえに 白(しろ)くて おおきい たてものが あります。Ở trên núi có tòa nhà màu trắng to đùng.",
      "stem_translations": [],
@@ -1823,8 +1841,8 @@
     },
     {
      "q_no": 6,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "6静(しず)かに とを しめてください。Hãy đóng cửa nhẹ nhàng.",
      "stem_translations": [],
@@ -1869,8 +1887,8 @@
     },
     {
      "q_no": 7,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "7たなかさんは 来月(らいげつ) ちゅうごくへ いきます。Tháng sau Tanaka sẽ đi Trung Quốc.",
      "stem_translations": [],
@@ -1915,8 +1933,8 @@
     },
     {
      "q_no": 8,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "8とうきょうまで 新幹線(しんかんせん)で いきます。(Tui) đi đến Tokyo bằng tàu Shinkansen.",
      "stem_translations": [],
@@ -1961,8 +1979,8 @@
     },
     {
      "q_no": 9,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "9りさんは なつやすみに ともだちと 車(くるま)で はこねへ いきました。Li đã đi Hakone bằng ôtô với đứa bạn vào kỳ nghỉ hè.",
      "stem_translations": [],
@@ -2007,8 +2025,8 @@
     },
     {
      "q_no": 10,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "10きのう わたしは ともだちと ぎんざで 映画(えいが)をみました。Hôm qua tui đã coi phim với đứa bạn ở Ginza.",
      "stem_translations": [],
@@ -2053,8 +2071,8 @@
     },
     {
      "q_no": 11,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "11航空便(こうくうびん)で ほんを おくりましたか。Đã gửi sách bằng đường hàng không hả?",
      "stem_translations": [],
@@ -2099,8 +2117,8 @@
     },
     {
      "q_no": 12,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "12なごやまで 禁煙席(きんえんせき)を おねがいします。Cho (tui) (vé) chỗ ngồi cấm hút thuốc đến Nagoya.",
      "stem_translations": [],
@@ -2145,8 +2163,8 @@
     },
     {
      "q_no": 13,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "13にわに きれいな はなが さいています。Ở vườn có bông hoa đẹp đang nở.",
      "stem_translations": [],
@@ -2191,8 +2209,8 @@
     },
     {
      "q_no": 14,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "14なかむらさんは あなたに あいたいと いっていますよ。Nakamura nói là muốn gặp bạn.",
      "stem_translations": [],
@@ -2237,8 +2255,8 @@
     },
     {
      "q_no": 15,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "15あの おみせの りょうりは おいしくて、やすいです。Đồ ăn của quán đó vừa ngon, lại rẻ.",
      "stem_translations": [],
@@ -2283,8 +2301,8 @@
     },
     {
      "q_no": 16,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "16あたらしい ぱそこんを かいました。(Tui) đã mua máy tính mới.",
      "stem_translations": [],
@@ -2329,8 +2347,8 @@
     },
     {
      "q_no": 17,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "17ひがしの そらが あかるく なりました。Bầu trời phía đông đã trở nên sáng sủa.",
      "stem_translations": [],
@@ -2375,8 +2393,8 @@
     },
     {
      "q_no": 18,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "18わたしの くには とおいです。Đất nước của tui thì xa.",
      "stem_translations": [],
@@ -2421,8 +2439,8 @@
     },
     {
      "q_no": 19,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "19ぼうるぺんで さくぶんを かいてください。Hãy viết bài văn bằng bút bi.",
      "stem_translations": [],
@@ -2467,8 +2485,8 @@
     },
     {
      "q_no": 20,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "20まいにち じどうしゃで つうきんします。Mỗi ngày (tui) đi làm bằng xe hơi.",
      "stem_translations": [],
@@ -2513,8 +2531,8 @@
     },
     {
      "q_no": 21,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "21かぜを（ ひいて ）、がっこうを やすみました。Vì bị cảm, nên (tui) đã nghỉ học.",
      "stem_translations": [],
@@ -2559,8 +2577,8 @@
     },
     {
      "q_no": 22,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "22そらが（ くらく ）なって きたから、もうすぐ ゆきが あるでしょう。Vì bầu trời đã trở nên tối, nên chắc là sắp có tuyết.",
      "stem_translations": [],
@@ -2605,8 +2623,8 @@
     },
     {
      "q_no": 23,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "23もんだいは（ やさしい ）ですから、みんな はやく できました。Vì bài tập dễ, nên mọi người đã hoàn thành sớm.",
      "stem_translations": [],
@@ -2651,8 +2669,8 @@
     },
     {
      "q_no": 24,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "24さむく なったから、（ ストーブ ）を つけて ください。Vì đã trở nên lạnh, nên hãy bật lò sưởi.",
      "stem_translations": [],
@@ -2697,8 +2715,8 @@
     },
     {
      "q_no": 25,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "25まことさんは（ たぶん ）こないでしょう。Có lẽ là Makoto sẽ không đến.",
      "stem_translations": [],
@@ -2743,8 +2761,8 @@
     },
     {
      "q_no": 26,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "26あたらしい いえは とても（ べんりで ）しずかです。Nhà mới thì rất tiện lợi và yên tĩnh.",
      "stem_translations": [],
@@ -2789,8 +2807,8 @@
     },
     {
      "q_no": 27,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "27まいにち（ やる ）ことが なくて、つまらないです。Vì mỗi ngày không có gì làm, nên chán.",
      "stem_translations": [],
@@ -2835,8 +2853,8 @@
     },
     {
      "q_no": 28,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "28さくらの はなが さいたとき、いっしょに（ はなみ ）に 行いきませんか。Lúc hoa anh đào nở, cùng đi ngắm hoa không?",
      "stem_translations": [],
@@ -2881,8 +2899,8 @@
     },
     {
      "q_no": 29,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "29あしが いたいですから、（ タクシー ）で かえります。Vì chân đau, nên đã về bằng taxi.",
      "stem_translations": [],
@@ -2927,8 +2945,8 @@
     },
     {
      "q_no": 30,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "（ ）に なにを はいりますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "30肉にくは すきですが、さかなは（ きらい ）です。Thịt thì thích nhưng, cá thì ghét.",
      "stem_translations": [],
@@ -2973,8 +2991,8 @@
     },
     {
      "q_no": 31,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "31その まどは あいて います。Cái cửa sổ đó đang mở.",
      "stem_translations": [],
@@ -3019,8 +3037,8 @@
     },
     {
      "q_no": 32,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "32誕生日たんじょうびに プレゼントを いろいろ もらいました。(Tui) đã nhận được nhiều quà vào ngày sinh nhật.",
      "stem_translations": [],
@@ -3065,8 +3083,8 @@
     },
     {
      "q_no": 33,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "33あさってから ふゆやすみに はいります。Từ ngày mốt sẽ vào kỳ nghỉ đông.",
      "stem_translations": [],
@@ -3111,8 +3129,8 @@
     },
     {
      "q_no": 34,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "34わたしは あの おとこのこの あにです。Tui là anh trai của đứa bé trai kia.",
      "stem_translations": [],
@@ -3157,8 +3175,8 @@
     },
     {
      "q_no": 35,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
      "subgroup": "moji_goi",
      "stem": "35ドアの かぎが なくて、こまっています。Vì mất chìa khóa cửa, nên (tui) đang khốn đốn.",
      "stem_translations": [],
@@ -3213,13 +3231,13 @@
    "count": 32,
    "mondai_groups": [
     {
-     "mondai": null,
-     "title": "",
+     "mondai": "問題1",
+     "title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "questions": [
       {
        "q_no": 1,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "1あめ（ で ）にわの そうじが できませんでした。Do trời mưa, nên đã không thể vệ sinh vườn.",
        "stem_translations": [],
@@ -3263,8 +3281,8 @@
       },
       {
        "q_no": 2,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "2A：「なつと ふゆと どちらが すきですか。」Mùa hè với mùa đông (bạn) thích mùa nào?\nB：「どちら（ も ）すきです。」Mùa nào (tui) cũng thích.",
        "stem_translations": [],
@@ -3308,8 +3326,8 @@
       },
       {
        "q_no": 3,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "3小野おのさんの りょうりは（ なかなか ）おいしいです。Món ăn của Ono (nấu) thì rất ngon.",
        "stem_translations": [],
@@ -3353,8 +3371,8 @@
       },
       {
        "q_no": 4,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "4ゆうべ、わたしは 四時間よじかん（ しか ）ねませんでした。Tối qua, tui đã ngủ chỉ 4 tiếng.",
        "stem_translations": [],
@@ -3398,8 +3416,8 @@
       },
       {
        "q_no": 5,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "5あの人ひとは とても いい人ひとだ（ と ）思おもいます。(Tui) nghĩ người kia là người rất tốt.",
        "stem_translations": [],
@@ -3443,8 +3461,8 @@
       },
       {
        "q_no": 6,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "6さっき（ 起おきた ）ばかりです。Đã mới thức dậy lúc nảy.",
        "stem_translations": [],
@@ -3488,8 +3506,8 @@
       },
       {
        "q_no": 7,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "7この本ほんは ぜんぶ（ 読よんで ）しまいました。Cuốn sách này thì (tui) đã đọc xong hết rồi.",
        "stem_translations": [],
@@ -3533,8 +3551,8 @@
       },
       {
        "q_no": 8,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "8お客きゃく：「すみませんが、あのセーターを（ 見みせて ）ください。」Xin lỗi, hãy cho (tui) xem cái áo len kia.\n店員てんいん：「はい、どうぞ。」Vâng, xin mời.",
        "stem_translations": [],
@@ -3578,8 +3596,8 @@
       },
       {
        "q_no": 9,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "9もう 10時じよ。（ 起おき ）なさい。Đã 10h rồi đó. Dậy đi.",
        "stem_translations": [],
@@ -3623,8 +3641,8 @@
       },
       {
        "q_no": 10,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "10さいふは かばんの 中なかに はいって（ います ）。Cái ví thì đang để ở trong cặp.",
        "stem_translations": [],
@@ -3668,8 +3686,8 @@
       },
       {
        "q_no": 11,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "11北海道ほっかいどうに（ 行く ）なら、春はるが いいですよ。Nếu đi Hokkaido, mùa xuân thì ok đó.",
        "stem_translations": [],
@@ -3713,8 +3731,8 @@
       },
       {
        "q_no": 12,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "12そんな ことは、しない（ ほう ）がいいです。Việc như thế thì, tốt hơn là không nên làm.",
        "stem_translations": [],
@@ -3758,8 +3776,8 @@
       },
       {
        "q_no": 13,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "13山田やまださんは（ 病気 ）かもしれません。Chắc là Yamada bị bệnh rồi.",
        "stem_translations": [],
@@ -3803,8 +3821,8 @@
       },
       {
        "q_no": 14,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "14頭あたまが 痛いたいので、早はやく（ 帰らせて ）いただけませんか。Vì bị đau đầu, nên hãy cho (tui) về sớm được không?",
        "stem_translations": [],
@@ -3848,8 +3866,8 @@
       },
       {
        "q_no": 15,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "15あ、ボタンが（ はずれ ）そうですよ。A, cái nút (áo) có vẻ sắp tuột kìa.",
        "stem_translations": [],
@@ -3893,8 +3911,8 @@
       },
       {
        "q_no": 16,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題1",
+       "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "16子供こどもたちも（ 行いきたがって ）いたので、いっしょに 行いくことに しました。Vì bọn trẻ cũng muốn đi, nên đã chọn là sẽ đi cùng.",
        "stem_translations": [],
@@ -3935,11 +3953,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題2",
+     "title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
+     "questions": [
       {
        "q_no": 17,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "17このバスは 駅前えきまえ ★ ★を 通とおり ます。Xe bus này sẽ đi ngang qua trước nhà ga.",
        "stem_translations": [],
@@ -3983,8 +4007,8 @@
       },
       {
        "q_no": 18,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "18昨日きのうは いい 天気てんき だった ★ ★のに 今日きょうは 雨あめです。Hôm qua thời tiết tốt vậy mà hôm nay lại mưa.",
        "stem_translations": [],
@@ -4028,8 +4052,8 @@
       },
       {
        "q_no": 19,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "19 北京ぺきん へ ★ ★行いった ことが ありますか。(Bạn) đã từng đi Bắc Kinh chưa?",
        "stem_translations": [],
@@ -4073,8 +4097,8 @@
       },
       {
        "q_no": 20,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "20木村拓哉きむらたくや ★ ★という タレント を 知しって いますか。(Bạn) có biết ngôi sao tài năng Kimura Takuya không?",
        "stem_translations": [],
@@ -4118,8 +4142,8 @@
       },
       {
        "q_no": 21,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題2",
+       "mondai_title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "21宿題しゅくだいは 金曜日きんようび ★ ★までに 出だして ください。Bài tập thì hãy nộp trước thứ 6.",
        "stem_translations": [],
@@ -4160,11 +4184,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題3",
+     "title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
+     "questions": [
       {
        "q_no": 22,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "A：教室きょうしつには だれも いませんね。Ở phòng học thì chẳng có ai nhỉ.\nB：そうですね。Đúng vậy he.\nA：しかし、でんきが ぜんぶ 22ついています。Nhưng, đèn thì tất cả đang sáng.それに、まども 23ぜんぶ あけて あります。Hơn nữa, cửa sổ cũng tất cả đang mở.\nB：ええ。Vâng.\nA：だれが いちばん 最後さいごまで 24いますか。Ai đã ở đến sau cùng vậy?\nB：さあ、わかりません。Saa, không biết.\nA：じゃ、わたしが でんきを けしましょう。Vậy, tui sẽ tắt đèn.\nB：ちょっと まって。Đợi 1 chút.\nA：なんですか。Gì vậy?\nB：25みえなくなりますから。Vì sẽ trở nên không nhìn thấy được.\nA：あ、くらく なりますね。À, sẽ trở nên tối nhỉ.じゃ、26まず まどを しめましょう。Vậy thì, đầu tiên sẽ đóng cửa sổ.\nB：でんきは わたしが けしましょう。Đèn thì tui sẽ tắt.\n22",
        "stem_translations": [],
@@ -4208,8 +4238,8 @@
       },
       {
        "q_no": 23,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "A：教室きょうしつには だれも いませんね。Ở phòng học thì chẳng có ai nhỉ.\nB：そうですね。Đúng vậy he.\nA：しかし、でんきが ぜんぶ 22ついています。Nhưng, đèn thì tất cả đang sáng.それに、まども 23ぜんぶ あけて あります。Hơn nữa, cửa sổ cũng tất cả đang mở.\nB：ええ。Vâng.\nA：だれが いちばん 最後さいごまで 24いますか。Ai đã ở đến sau cùng vậy?\nB：さあ、わかりません。Saa, không biết.\nA：じゃ、わたしが でんきを けしましょう。Vậy, tui sẽ tắt đèn.\nB：ちょっと まって。Đợi 1 chút.\nA：なんですか。Gì vậy?\nB：25みえなくなりますから。Vì sẽ trở nên không nhìn thấy được.\nA：あ、くらく なりますね。À, sẽ trở nên tối nhỉ.じゃ、26まず まどを しめましょう。Vậy thì, đầu tiên sẽ đóng cửa sổ.\nB：でんきは わたしが けしましょう。Đèn thì tui sẽ tắt.\n23",
        "stem_translations": [],
@@ -4253,8 +4283,8 @@
       },
       {
        "q_no": 24,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "A：教室きょうしつには だれも いませんね。Ở phòng học thì chẳng có ai nhỉ.\nB：そうですね。Đúng vậy he.\nA：しかし、でんきが ぜんぶ 22ついています。Nhưng, đèn thì tất cả đang sáng.それに、まども 23ぜんぶ あけて あります。Hơn nữa, cửa sổ cũng tất cả đang mở.\nB：ええ。Vâng.\nA：だれが いちばん 最後さいごまで 24いますか。Ai đã ở đến sau cùng vậy?\nB：さあ、わかりません。Saa, không biết.\nA：じゃ、わたしが でんきを けしましょう。Vậy, tui sẽ tắt đèn.\nB：ちょっと まって。Đợi 1 chút.\nA：なんですか。Gì vậy?\nB：25みえなくなりますから。Vì sẽ trở nên không nhìn thấy được.\nA：あ、くらく なりますね。À, sẽ trở nên tối nhỉ.じゃ、26まず まどを しめましょう。Vậy thì, đầu tiên sẽ đóng cửa sổ.\nB：でんきは わたしが けしましょう。Đèn thì tui sẽ tắt.\n24",
        "stem_translations": [],
@@ -4298,8 +4328,8 @@
       },
       {
        "q_no": 25,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "A：教室きょうしつには だれも いませんね。Ở phòng học thì chẳng có ai nhỉ.\nB：そうですね。Đúng vậy he.\nA：しかし、でんきが ぜんぶ 22ついています。Nhưng, đèn thì tất cả đang sáng.それに、まども 23ぜんぶ あけて あります。Hơn nữa, cửa sổ cũng tất cả đang mở.\nB：ええ。Vâng.\nA：だれが いちばん 最後さいごまで 24いますか。Ai đã ở đến sau cùng vậy?\nB：さあ、わかりません。Saa, không biết.\nA：じゃ、わたしが でんきを けしましょう。Vậy, tui sẽ tắt đèn.\nB：ちょっと まって。Đợi 1 chút.\nA：なんですか。Gì vậy?\nB：25みえなくなりますから。Vì sẽ trở nên không nhìn thấy được.\nA：あ、くらく なりますね。À, sẽ trở nên tối nhỉ.じゃ、26まず まどを しめましょう。Vậy thì, đầu tiên sẽ đóng cửa sổ.\nB：でんきは わたしが けしましょう。Đèn thì tui sẽ tắt.\n25",
        "stem_translations": [],
@@ -4343,8 +4373,8 @@
       },
       {
        "q_no": 26,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題3",
+       "mondai_title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "bunpou",
        "stem": "A：教室きょうしつには だれも いませんね。Ở phòng học thì chẳng có ai nhỉ.\nB：そうですね。Đúng vậy he.\nA：しかし、でんきが ぜんぶ 22ついています。Nhưng, đèn thì tất cả đang sáng.それに、まども 23ぜんぶ あけて あります。Hơn nữa, cửa sổ cũng tất cả đang mở.\nB：ええ。Vâng.\nA：だれが いちばん 最後さいごまで 24いますか。Ai đã ở đến sau cùng vậy?\nB：さあ、わかりません。Saa, không biết.\nA：じゃ、わたしが でんきを けしましょう。Vậy, tui sẽ tắt đèn.\nB：ちょっと まって。Đợi 1 chút.\nA：なんですか。Gì vậy?\nB：25みえなくなりますから。Vì sẽ trở nên không nhìn thấy được.\nA：あ、くらく なりますね。À, sẽ trở nên tối nhỉ.じゃ、26まず まどを しめましょう。Vậy thì, đầu tiên sẽ đóng cửa sổ.\nB：でんきは わたしが けしましょう。Đèn thì tui sẽ tắt.\n26",
        "stem_translations": [],
@@ -4385,11 +4415,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題4",
+     "title": "つぎの （ 1 ）から （ 3 ）の ぶんしょうを読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
+     "questions": [
       {
        "q_no": 27,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "つぎの （ 1 ）から （ 3 ）の ぶんしょうを読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "dokkai",
        "stem": "（ 1 ）がくせいの みなさんへGửi đến tất cả học sinh\nこのきょうしつは きょう テストを やりますので、Vì phòng học này hôm nay (có) thi cử,ごぜん9時じから ごご5時じまでは テストに でるがくせいと せんせいの ほかに だれも はいらないで ください。nên từ 9h sáng tới 5h chiều thì những ai không phải là giáo viên và học sinh dự thi thì đừng vào.しかし、このとなりの きょうしつは だいじょうぶです。Nhưng, phòng học kế bên này thì ok (vào được).その きょうしつは いつでも つかってください。Phòng học đó thì hãy dùng lúc nào cũng được.11時じから 12時じまでは やすみの じかんですが、Từ 11h tới 12h là giờ nghỉ nhưng,テストにでる がくせいも そうでないひとも みんな はいらないで ください。Mọi người là học sinh dự thi hay không phải người dự thi cũng đừng vào.\n27がくせいの みなさんは きょう このきょうしつを どう つかいますか。Hôm nay tất cả học sinh sẽ dùng phòng học này như thế nào?",
        "stem_translations": [],
@@ -4433,8 +4469,8 @@
       },
       {
        "q_no": 28,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "つぎの （ 1 ）から （ 3 ）の ぶんしょうを読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "dokkai",
        "stem": "（ 2 ）\nこの間あいだ、わたしは アパートを 探さがしに 行いきました。Dạo gần đây, tui đã đi tìm căn hộ.はじめに いった みせの 主人しゅじんは あまり 親切しんせつな ひとではありませんでした。Chủ của cơ sở đầu tiên mà (tui) đã đi là người không tử tế lắm.それに、いいアパートも ありませんでした。Hơn nữa, căn hộ tốt cũng đã không có.つぎに いった ところは ちいさい みせでしたが、Chỗ (tui) đã đi tiếp theo là cơ sở nhỏ nhưng,そこの 主人しゅじんは たいへん 親切しんせつな ひとでした。chủ ở đó là người rất tử tế.いいアパートも たくさん ありました。Căn hộ tốt cũng rất nhiều.その なかで えきに ちかくて べんりな アパートに しました。(Tui) đã chọn căn hộ gần ga và tiện lợi trong số đó.いま すんでいる アパートより すこし たかいですが、Hơi mắc hơn căn hộ đang ở hiện tại nhưng,あたらしくて きれいな アパートです。là căn hộ mới và đẹp.\n28「そこ」は どこですか。\"Ở đó\" là ở đâu?",
        "stem_translations": [],
@@ -4478,8 +4514,8 @@
       },
       {
        "q_no": 29,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題4",
+       "mondai_title": "つぎの （ 1 ）から （ 3 ）の ぶんしょうを読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "dokkai",
        "stem": "（ 3 ）\nわたしは おちゃが 大好だいすきです。Tui rất thích trà.のまない日ひが ないです。Không có ngày nào mà không uống.たばこも すっていますが、(Tui) cũng hút thuốc lá nhưng,おさけは まいにち ではなく、rượu thì không phải mỗi ngày,ときどき のみます。mà thỉnh thoảng mới uống.ビールを のんだり、ワインを のんだり します。Nào là uống bia, nào là rượu vang.ワインは にくりょうりを たべる ときに のんだら、Rượu vang thì nếu uống vào lúc ăn món ăn thịt,しょくじが おいしくなります。bữa ăn sẽ trở nên ngon.たばこは しょくじの あとで すいます。Thuốc (lá) thì sẽ hút sau bữa ăn.しょくじの あとの たばこは とても おいしいです。Thuốc (hút) sau bữa ăn thì rất ngon.でも、たばこは からだに わるいと みんなが いって いますが、Nhưng mà, mọi người nói thuốc lá không tốt cho sức khỏe nhưng,わたしは そう おもって いません。tui không nghĩ vậy.\n29わたしは たばこを どう おもって いますか。Tui đang nghĩ sao về thuốc lá?",
        "stem_translations": [],
@@ -4520,11 +4556,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題5",
+     "title": "つぎの ぶんしょうを 読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から、いちばん いい ものを 一(ひと)つ えらんで ください。",
+     "questions": [
       {
        "q_no": 30,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの ぶんしょうを 読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から、いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "dokkai",
        "stem": "15年ねんくらい前まえの はじめて テープレコーダで じぶんの 声こえを 聞きいて、Nghe giọng nói của mình trên máy thu âm lần đầu cách đây khoảng 15 năm trước,とても おどろきました。(tui) đã rất giật mình.へんな声こえで、Giọng kỳ lạ,はなしたかたも よくなかったです。và cách nói chuyện cũng (đã) không hay.とても はずかしく なりました。(tui) đã trở nên rất mắc cỡ.へんな声こえで いろいろな人ひとと はなしていたのです。Vì đã nói chuyện với nhiều người bằng giọng kỳ lạ.\nはなすことは、てがみを 書かくのとは ちがって、すぐに 忘わすれられて しまうだろうと 思おもっていました。(Tui) đã nghĩ rằng việc nói thì khác với viết thư, chắc sẽ được quên ngay thôi.でも、自分じぶんの声こえを 聞きいて、Nhưng, nghe giọng của mình,声こえも 心こころの中なかに いつまでも 残のこることが わかりました。(tui) đã hiểu rằng giọng nói sẽ mãi đọng lại trong lòng.\nわたしの ような 聞ききにくい声こえでは、Giọng nói khó nghe giống như tui thì,ていねいに はなさなければ、nếu không nói đàng hoàng,よく わかりません。sẽ không hiểu rõ được.もし、らんぼうで わかりにくい はなしかたを すると、Hễ mà nói theo kiểu chợ búa, khó hiểu,きいている ひとは、いやな 気きになるでしょう。thì chắc là người nghe sẽ không ưa.\nじぶんの声こえを 聞きいてからは、Từ sau khi nghe giọng của mình,だれかと はなすときも、電話でんわを かけるときも、cả khi nói chuyện hay điện thoại với ai đó,できるだけ きれいに はなすことに しました。(tui) đều chọn nói cách \"đẹp đẽ\" nhất trong khả năng có thể.声こえがいい人ひとは、Người có giọng hay thì,わたしのような しんぱいを しなくても いいので、vì không cần phải lo lắng như tui,とても うらやましいです。nên (tui) rất ngưỡng mộ.\n30いま この人ひとは、どんな はなしかたを していますか。Hiện tại người nói, đang (nói) theo cách nói nào?",
        "stem_translations": [],
@@ -4568,8 +4610,8 @@
       },
       {
        "q_no": 31,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題5",
+       "mondai_title": "つぎの ぶんしょうを 読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から、いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "dokkai",
        "stem": "15年ねんくらい前まえの はじめて テープレコーダで じぶんの 声こえを 聞きいて、Nghe giọng nói của mình trên máy thu âm lần đầu cách đây khoảng 15 năm trước,とても おどろきました。(tui) đã rất giật mình.へんな声こえで、Giọng kỳ lạ,はなしたかたも よくなかったです。và cách nói chuyện cũng (đã) không hay.とても はずかしく なりました。(tui) đã trở nên rất mắc cỡ.へんな声こえで いろいろな人ひとと はなしていたのです。Vì đã nói chuyện với nhiều người bằng giọng kỳ lạ.\nはなすことは、てがみを 書かくのとは ちがって、すぐに 忘わすれられて しまうだろうと 思おもっていました。(Tui) đã nghĩ rằng việc nói thì khác với viết thư, chắc sẽ được quên ngay thôi.でも、自分じぶんの声こえを 聞きいて、Nhưng, nghe giọng của mình,声こえも 心こころの中なかに いつまでも 残のこることが わかりました。(tui) đã hiểu rằng giọng nói sẽ mãi đọng lại trong lòng.\nわたしの ような 聞ききにくい声こえでは、Giọng nói khó nghe giống như tui thì,ていねいに はなさなければ、nếu không nói đàng hoàng,よく わかりません。sẽ không hiểu rõ được.もし、らんぼうで わかりにくい はなしかたを すると、Hễ mà nói theo kiểu chợ búa, khó hiểu,きいている ひとは、いやな 気きになるでしょう。thì chắc là người nghe sẽ không ưa.\nじぶんの声こえを 聞きいてからは、Từ sau khi nghe giọng của mình,だれかと はなすときも、電話でんわを かけるときも、cả khi nói chuyện hay điện thoại với ai đó,できるだけ きれいに はなすことに しました。(tui) đều chọn nói cách \"đẹp đẽ\" nhất trong khả năng có thể.声こえがいい人ひとは、Người có giọng hay thì,わたしのような しんぱいを しなくても いいので、vì không cần phải lo lắng như tui,とても うらやましいです。nên (tui) rất ngưỡng mộ.\n31文章ぶんしょうの 内容ないようと 合あっているのは どれですか。Câu khớp với nội dung đoạn văn là câu nào?",
        "stem_translations": [],
@@ -4610,11 +4652,17 @@
        "audio": [],
        "script": null,
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題6",
+     "title": "下(した)を 見(み)て、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
+     "questions": [
       {
        "q_no": 32,
-       "mondai": null,
-       "mondai_title": "",
+       "mondai": "問題6",
+       "mondai_title": "下(した)を 見(み)て、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
        "subgroup": "dokkai",
        "stem": "桜大学さくらだいがくの2011年度予定表ねんどよていひょうBảng kế hoạch năm 2011 của đại học Sakura\n\n32予定表よていひょうと 合あっているのは どれですか。Câu khớp với bảng kế hoạch là câu nào?",
        "stem_translations": [],
@@ -4665,8 +4713,8 @@
    "questions": [
     {
      "q_no": 1,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "1あめ（ で ）にわの そうじが できませんでした。Do trời mưa, nên đã không thể vệ sinh vườn.",
      "stem_translations": [],
@@ -4711,8 +4759,8 @@
     },
     {
      "q_no": 2,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "2A：「なつと ふゆと どちらが すきですか。」Mùa hè với mùa đông (bạn) thích mùa nào?\nB：「どちら（ も ）すきです。」Mùa nào (tui) cũng thích.",
      "stem_translations": [],
@@ -4757,8 +4805,8 @@
     },
     {
      "q_no": 3,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "3小野おのさんの りょうりは（ なかなか ）おいしいです。Món ăn của Ono (nấu) thì rất ngon.",
      "stem_translations": [],
@@ -4803,8 +4851,8 @@
     },
     {
      "q_no": 4,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "4ゆうべ、わたしは 四時間よじかん（ しか ）ねませんでした。Tối qua, tui đã ngủ chỉ 4 tiếng.",
      "stem_translations": [],
@@ -4849,8 +4897,8 @@
     },
     {
      "q_no": 5,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "5あの人ひとは とても いい人ひとだ（ と ）思おもいます。(Tui) nghĩ người kia là người rất tốt.",
      "stem_translations": [],
@@ -4895,8 +4943,8 @@
     },
     {
      "q_no": 6,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "6さっき（ 起おきた ）ばかりです。Đã mới thức dậy lúc nảy.",
      "stem_translations": [],
@@ -4941,8 +4989,8 @@
     },
     {
      "q_no": 7,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "7この本ほんは ぜんぶ（ 読よんで ）しまいました。Cuốn sách này thì (tui) đã đọc xong hết rồi.",
      "stem_translations": [],
@@ -4987,8 +5035,8 @@
     },
     {
      "q_no": 8,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "8お客きゃく：「すみませんが、あのセーターを（ 見みせて ）ください。」Xin lỗi, hãy cho (tui) xem cái áo len kia.\n店員てんいん：「はい、どうぞ。」Vâng, xin mời.",
      "stem_translations": [],
@@ -5033,8 +5081,8 @@
     },
     {
      "q_no": 9,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "9もう 10時じよ。（ 起おき ）なさい。Đã 10h rồi đó. Dậy đi.",
      "stem_translations": [],
@@ -5079,8 +5127,8 @@
     },
     {
      "q_no": 10,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "10さいふは かばんの 中なかに はいって（ います ）。Cái ví thì đang để ở trong cặp.",
      "stem_translations": [],
@@ -5125,8 +5173,8 @@
     },
     {
      "q_no": 11,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "11北海道ほっかいどうに（ 行く ）なら、春はるが いいですよ。Nếu đi Hokkaido, mùa xuân thì ok đó.",
      "stem_translations": [],
@@ -5171,8 +5219,8 @@
     },
     {
      "q_no": 12,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "12そんな ことは、しない（ ほう ）がいいです。Việc như thế thì, tốt hơn là không nên làm.",
      "stem_translations": [],
@@ -5217,8 +5265,8 @@
     },
     {
      "q_no": 13,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "13山田やまださんは（ 病気 ）かもしれません。Chắc là Yamada bị bệnh rồi.",
      "stem_translations": [],
@@ -5263,8 +5311,8 @@
     },
     {
      "q_no": 14,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "14頭あたまが 痛いたいので、早はやく（ 帰らせて ）いただけませんか。Vì bị đau đầu, nên hãy cho (tui) về sớm được không?",
      "stem_translations": [],
@@ -5309,8 +5357,8 @@
     },
     {
      "q_no": 15,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "15あ、ボタンが（ はずれ ）そうですよ。A, cái nút (áo) có vẻ sắp tuột kìa.",
      "stem_translations": [],
@@ -5355,8 +5403,8 @@
     },
     {
      "q_no": 16,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題1",
+     "mondai_title": "（ ）に 何(なに)を 入(い)れますか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "16子供こどもたちも（ 行いきたがって ）いたので、いっしょに 行いくことに しました。Vì bọn trẻ cũng muốn đi, nên đã chọn là sẽ đi cùng.",
      "stem_translations": [],
@@ -5401,8 +5449,8 @@
     },
     {
      "q_no": 17,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "17このバスは 駅前えきまえ ★ ★を 通とおり ます。Xe bus này sẽ đi ngang qua trước nhà ga.",
      "stem_translations": [],
@@ -5443,12 +5491,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "bunpou_ordering"
     },
     {
      "q_no": 18,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "18昨日きのうは いい 天気てんき だった ★ ★のに 今日きょうは 雨あめです。Hôm qua thời tiết tốt vậy mà hôm nay lại mưa.",
      "stem_translations": [],
@@ -5489,12 +5537,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "bunpou_ordering"
     },
     {
      "q_no": 19,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "19 北京ぺきん へ ★ ★行いった ことが ありますか。(Bạn) đã từng đi Bắc Kinh chưa?",
      "stem_translations": [],
@@ -5535,12 +5583,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "bunpou_ordering"
     },
     {
      "q_no": 20,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "20木村拓哉きむらたくや ★ ★という タレント を 知しって いますか。(Bạn) có biết ngôi sao tài năng Kimura Takuya không?",
      "stem_translations": [],
@@ -5581,12 +5629,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "bunpou_ordering"
     },
     {
      "q_no": 21,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題2",
+     "mondai_title": "★ に 入(はい)る ものは どれですか。1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "21宿題しゅくだいは 金曜日きんようび ★ ★までに 出だして ください。Bài tập thì hãy nộp trước thứ 6.",
      "stem_translations": [],
@@ -5627,12 +5675,12 @@
      "audio": [],
      "script": null,
      "script_translations": [],
-     "category": "bunpou"
+     "category": "bunpou_ordering"
     },
     {
      "q_no": 22,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "A：教室きょうしつには だれも いませんね。Ở phòng học thì chẳng có ai nhỉ.\nB：そうですね。Đúng vậy he.\nA：しかし、でんきが ぜんぶ 22ついています。Nhưng, đèn thì tất cả đang sáng.それに、まども 23ぜんぶ あけて あります。Hơn nữa, cửa sổ cũng tất cả đang mở.\nB：ええ。Vâng.\nA：だれが いちばん 最後さいごまで 24いますか。Ai đã ở đến sau cùng vậy?\nB：さあ、わかりません。Saa, không biết.\nA：じゃ、わたしが でんきを けしましょう。Vậy, tui sẽ tắt đèn.\nB：ちょっと まって。Đợi 1 chút.\nA：なんですか。Gì vậy?\nB：25みえなくなりますから。Vì sẽ trở nên không nhìn thấy được.\nA：あ、くらく なりますね。À, sẽ trở nên tối nhỉ.じゃ、26まず まどを しめましょう。Vậy thì, đầu tiên sẽ đóng cửa sổ.\nB：でんきは わたしが けしましょう。Đèn thì tui sẽ tắt.\n22",
      "stem_translations": [],
@@ -5677,8 +5725,8 @@
     },
     {
      "q_no": 23,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "A：教室きょうしつには だれも いませんね。Ở phòng học thì chẳng có ai nhỉ.\nB：そうですね。Đúng vậy he.\nA：しかし、でんきが ぜんぶ 22ついています。Nhưng, đèn thì tất cả đang sáng.それに、まども 23ぜんぶ あけて あります。Hơn nữa, cửa sổ cũng tất cả đang mở.\nB：ええ。Vâng.\nA：だれが いちばん 最後さいごまで 24いますか。Ai đã ở đến sau cùng vậy?\nB：さあ、わかりません。Saa, không biết.\nA：じゃ、わたしが でんきを けしましょう。Vậy, tui sẽ tắt đèn.\nB：ちょっと まって。Đợi 1 chút.\nA：なんですか。Gì vậy?\nB：25みえなくなりますから。Vì sẽ trở nên không nhìn thấy được.\nA：あ、くらく なりますね。À, sẽ trở nên tối nhỉ.じゃ、26まず まどを しめましょう。Vậy thì, đầu tiên sẽ đóng cửa sổ.\nB：でんきは わたしが けしましょう。Đèn thì tui sẽ tắt.\n23",
      "stem_translations": [],
@@ -5723,8 +5771,8 @@
     },
     {
      "q_no": 24,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "A：教室きょうしつには だれも いませんね。Ở phòng học thì chẳng có ai nhỉ.\nB：そうですね。Đúng vậy he.\nA：しかし、でんきが ぜんぶ 22ついています。Nhưng, đèn thì tất cả đang sáng.それに、まども 23ぜんぶ あけて あります。Hơn nữa, cửa sổ cũng tất cả đang mở.\nB：ええ。Vâng.\nA：だれが いちばん 最後さいごまで 24いますか。Ai đã ở đến sau cùng vậy?\nB：さあ、わかりません。Saa, không biết.\nA：じゃ、わたしが でんきを けしましょう。Vậy, tui sẽ tắt đèn.\nB：ちょっと まって。Đợi 1 chút.\nA：なんですか。Gì vậy?\nB：25みえなくなりますから。Vì sẽ trở nên không nhìn thấy được.\nA：あ、くらく なりますね。À, sẽ trở nên tối nhỉ.じゃ、26まず まどを しめましょう。Vậy thì, đầu tiên sẽ đóng cửa sổ.\nB：でんきは わたしが けしましょう。Đèn thì tui sẽ tắt.\n24",
      "stem_translations": [],
@@ -5769,8 +5817,8 @@
     },
     {
      "q_no": 25,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "A：教室きょうしつには だれも いませんね。Ở phòng học thì chẳng có ai nhỉ.\nB：そうですね。Đúng vậy he.\nA：しかし、でんきが ぜんぶ 22ついています。Nhưng, đèn thì tất cả đang sáng.それに、まども 23ぜんぶ あけて あります。Hơn nữa, cửa sổ cũng tất cả đang mở.\nB：ええ。Vâng.\nA：だれが いちばん 最後さいごまで 24いますか。Ai đã ở đến sau cùng vậy?\nB：さあ、わかりません。Saa, không biết.\nA：じゃ、わたしが でんきを けしましょう。Vậy, tui sẽ tắt đèn.\nB：ちょっと まって。Đợi 1 chút.\nA：なんですか。Gì vậy?\nB：25みえなくなりますから。Vì sẽ trở nên không nhìn thấy được.\nA：あ、くらく なりますね。À, sẽ trở nên tối nhỉ.じゃ、26まず まどを しめましょう。Vậy thì, đầu tiên sẽ đóng cửa sổ.\nB：でんきは わたしが けしましょう。Đèn thì tui sẽ tắt.\n25",
      "stem_translations": [],
@@ -5815,8 +5863,8 @@
     },
     {
      "q_no": 26,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題3",
+     "mondai_title": "22から 26に 何(なに)を 入(い)れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "bunpou",
      "stem": "A：教室きょうしつには だれも いませんね。Ở phòng học thì chẳng có ai nhỉ.\nB：そうですね。Đúng vậy he.\nA：しかし、でんきが ぜんぶ 22ついています。Nhưng, đèn thì tất cả đang sáng.それに、まども 23ぜんぶ あけて あります。Hơn nữa, cửa sổ cũng tất cả đang mở.\nB：ええ。Vâng.\nA：だれが いちばん 最後さいごまで 24いますか。Ai đã ở đến sau cùng vậy?\nB：さあ、わかりません。Saa, không biết.\nA：じゃ、わたしが でんきを けしましょう。Vậy, tui sẽ tắt đèn.\nB：ちょっと まって。Đợi 1 chút.\nA：なんですか。Gì vậy?\nB：25みえなくなりますから。Vì sẽ trở nên không nhìn thấy được.\nA：あ、くらく なりますね。À, sẽ trở nên tối nhỉ.じゃ、26まず まどを しめましょう。Vậy thì, đầu tiên sẽ đóng cửa sổ.\nB：でんきは わたしが けしましょう。Đèn thì tui sẽ tắt.\n26",
      "stem_translations": [],
@@ -5861,8 +5909,8 @@
     },
     {
      "q_no": 27,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "つぎの （ 1 ）から （ 3 ）の ぶんしょうを読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "dokkai",
      "stem": "（ 1 ）がくせいの みなさんへGửi đến tất cả học sinh\nこのきょうしつは きょう テストを やりますので、Vì phòng học này hôm nay (có) thi cử,ごぜん9時じから ごご5時じまでは テストに でるがくせいと せんせいの ほかに だれも はいらないで ください。nên từ 9h sáng tới 5h chiều thì những ai không phải là giáo viên và học sinh dự thi thì đừng vào.しかし、このとなりの きょうしつは だいじょうぶです。Nhưng, phòng học kế bên này thì ok (vào được).その きょうしつは いつでも つかってください。Phòng học đó thì hãy dùng lúc nào cũng được.11時じから 12時じまでは やすみの じかんですが、Từ 11h tới 12h là giờ nghỉ nhưng,テストにでる がくせいも そうでないひとも みんな はいらないで ください。Mọi người là học sinh dự thi hay không phải người dự thi cũng đừng vào.\n27がくせいの みなさんは きょう このきょうしつを どう つかいますか。Hôm nay tất cả học sinh sẽ dùng phòng học này như thế nào?",
      "stem_translations": [],
@@ -5907,8 +5955,8 @@
     },
     {
      "q_no": 28,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "つぎの （ 1 ）から （ 3 ）の ぶんしょうを読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "dokkai",
      "stem": "（ 2 ）\nこの間あいだ、わたしは アパートを 探さがしに 行いきました。Dạo gần đây, tui đã đi tìm căn hộ.はじめに いった みせの 主人しゅじんは あまり 親切しんせつな ひとではありませんでした。Chủ của cơ sở đầu tiên mà (tui) đã đi là người không tử tế lắm.それに、いいアパートも ありませんでした。Hơn nữa, căn hộ tốt cũng đã không có.つぎに いった ところは ちいさい みせでしたが、Chỗ (tui) đã đi tiếp theo là cơ sở nhỏ nhưng,そこの 主人しゅじんは たいへん 親切しんせつな ひとでした。chủ ở đó là người rất tử tế.いいアパートも たくさん ありました。Căn hộ tốt cũng rất nhiều.その なかで えきに ちかくて べんりな アパートに しました。(Tui) đã chọn căn hộ gần ga và tiện lợi trong số đó.いま すんでいる アパートより すこし たかいですが、Hơi mắc hơn căn hộ đang ở hiện tại nhưng,あたらしくて きれいな アパートです。là căn hộ mới và đẹp.\n28「そこ」は どこですか。\"Ở đó\" là ở đâu?",
      "stem_translations": [],
@@ -5953,8 +6001,8 @@
     },
     {
      "q_no": 29,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題4",
+     "mondai_title": "つぎの （ 1 ）から （ 3 ）の ぶんしょうを読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "dokkai",
      "stem": "（ 3 ）\nわたしは おちゃが 大好だいすきです。Tui rất thích trà.のまない日ひが ないです。Không có ngày nào mà không uống.たばこも すっていますが、(Tui) cũng hút thuốc lá nhưng,おさけは まいにち ではなく、rượu thì không phải mỗi ngày,ときどき のみます。mà thỉnh thoảng mới uống.ビールを のんだり、ワインを のんだり します。Nào là uống bia, nào là rượu vang.ワインは にくりょうりを たべる ときに のんだら、Rượu vang thì nếu uống vào lúc ăn món ăn thịt,しょくじが おいしくなります。bữa ăn sẽ trở nên ngon.たばこは しょくじの あとで すいます。Thuốc (lá) thì sẽ hút sau bữa ăn.しょくじの あとの たばこは とても おいしいです。Thuốc (hút) sau bữa ăn thì rất ngon.でも、たばこは からだに わるいと みんなが いって いますが、Nhưng mà, mọi người nói thuốc lá không tốt cho sức khỏe nhưng,わたしは そう おもって いません。tui không nghĩ vậy.\n29わたしは たばこを どう おもって いますか。Tui đang nghĩ sao về thuốc lá?",
      "stem_translations": [],
@@ -5999,8 +6047,8 @@
     },
     {
      "q_no": 30,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの ぶんしょうを 読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から、いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "dokkai",
      "stem": "15年ねんくらい前まえの はじめて テープレコーダで じぶんの 声こえを 聞きいて、Nghe giọng nói của mình trên máy thu âm lần đầu cách đây khoảng 15 năm trước,とても おどろきました。(tui) đã rất giật mình.へんな声こえで、Giọng kỳ lạ,はなしたかたも よくなかったです。và cách nói chuyện cũng (đã) không hay.とても はずかしく なりました。(tui) đã trở nên rất mắc cỡ.へんな声こえで いろいろな人ひとと はなしていたのです。Vì đã nói chuyện với nhiều người bằng giọng kỳ lạ.\nはなすことは、てがみを 書かくのとは ちがって、すぐに 忘わすれられて しまうだろうと 思おもっていました。(Tui) đã nghĩ rằng việc nói thì khác với viết thư, chắc sẽ được quên ngay thôi.でも、自分じぶんの声こえを 聞きいて、Nhưng, nghe giọng của mình,声こえも 心こころの中なかに いつまでも 残のこることが わかりました。(tui) đã hiểu rằng giọng nói sẽ mãi đọng lại trong lòng.\nわたしの ような 聞ききにくい声こえでは、Giọng nói khó nghe giống như tui thì,ていねいに はなさなければ、nếu không nói đàng hoàng,よく わかりません。sẽ không hiểu rõ được.もし、らんぼうで わかりにくい はなしかたを すると、Hễ mà nói theo kiểu chợ búa, khó hiểu,きいている ひとは、いやな 気きになるでしょう。thì chắc là người nghe sẽ không ưa.\nじぶんの声こえを 聞きいてからは、Từ sau khi nghe giọng của mình,だれかと はなすときも、電話でんわを かけるときも、cả khi nói chuyện hay điện thoại với ai đó,できるだけ きれいに はなすことに しました。(tui) đều chọn nói cách \"đẹp đẽ\" nhất trong khả năng có thể.声こえがいい人ひとは、Người có giọng hay thì,わたしのような しんぱいを しなくても いいので、vì không cần phải lo lắng như tui,とても うらやましいです。nên (tui) rất ngưỡng mộ.\n30いま この人ひとは、どんな はなしかたを していますか。Hiện tại người nói, đang (nói) theo cách nói nào?",
      "stem_translations": [],
@@ -6045,8 +6093,8 @@
     },
     {
      "q_no": 31,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題5",
+     "mondai_title": "つぎの ぶんしょうを 読(よ)んで、しつもんに こたえて ください。こたえは、1・2・3・4から、いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "dokkai",
      "stem": "15年ねんくらい前まえの はじめて テープレコーダで じぶんの 声こえを 聞きいて、Nghe giọng nói của mình trên máy thu âm lần đầu cách đây khoảng 15 năm trước,とても おどろきました。(tui) đã rất giật mình.へんな声こえで、Giọng kỳ lạ,はなしたかたも よくなかったです。và cách nói chuyện cũng (đã) không hay.とても はずかしく なりました。(tui) đã trở nên rất mắc cỡ.へんな声こえで いろいろな人ひとと はなしていたのです。Vì đã nói chuyện với nhiều người bằng giọng kỳ lạ.\nはなすことは、てがみを 書かくのとは ちがって、すぐに 忘わすれられて しまうだろうと 思おもっていました。(Tui) đã nghĩ rằng việc nói thì khác với viết thư, chắc sẽ được quên ngay thôi.でも、自分じぶんの声こえを 聞きいて、Nhưng, nghe giọng của mình,声こえも 心こころの中なかに いつまでも 残のこることが わかりました。(tui) đã hiểu rằng giọng nói sẽ mãi đọng lại trong lòng.\nわたしの ような 聞ききにくい声こえでは、Giọng nói khó nghe giống như tui thì,ていねいに はなさなければ、nếu không nói đàng hoàng,よく わかりません。sẽ không hiểu rõ được.もし、らんぼうで わかりにくい はなしかたを すると、Hễ mà nói theo kiểu chợ búa, khó hiểu,きいている ひとは、いやな 気きになるでしょう。thì chắc là người nghe sẽ không ưa.\nじぶんの声こえを 聞きいてからは、Từ sau khi nghe giọng của mình,だれかと はなすときも、電話でんわを かけるときも、cả khi nói chuyện hay điện thoại với ai đó,できるだけ きれいに はなすことに しました。(tui) đều chọn nói cách \"đẹp đẽ\" nhất trong khả năng có thể.声こえがいい人ひとは、Người có giọng hay thì,わたしのような しんぱいを しなくても いいので、vì không cần phải lo lắng như tui,とても うらやましいです。nên (tui) rất ngưỡng mộ.\n31文章ぶんしょうの 内容ないようと 合あっているのは どれですか。Câu khớp với nội dung đoạn văn là câu nào?",
      "stem_translations": [],
@@ -6091,8 +6139,8 @@
     },
     {
      "q_no": 32,
-     "mondai": null,
-     "mondai_title": "",
+     "mondai": "問題6",
+     "mondai_title": "下(した)を 見(み)て、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一(ひと)つ えらんで ください。",
      "subgroup": "dokkai",
      "stem": "桜大学さくらだいがくの2011年度予定表ねんどよていひょうBảng kế hoạch năm 2011 của đại học Sakura\n\n32予定表よていひょうと 合あっているのは どれですか。Câu khớp với bảng kế hoạch là câu nào?",
      "stem_translations": [],
@@ -6149,7 +6197,8 @@
     }
    ],
    "categories": {
-    "bunpou": 32
+    "bunpou": 27,
+    "bunpou_ordering": 5
    }
   },
   {
@@ -6159,12 +6208,12 @@
    "count": 24,
    "mondai_groups": [
     {
-     "mondai": null,
+     "mondai": "問題1",
      "title": "",
      "questions": [
       {
        "q_no": 1,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "れい\n\n 1 2 3 4\n1ばん\n\nデパートで、男(おとこ)の 人(ひと)と 店(みせ)の 人(ひと)が 話(はな)して います。Người nam và nhân viên cửa hàng đang nói chuyện ở cửa hàng bách hóa.男(おとこ)の 人(ひと)は、どこへ 行(い)きますか。Người nam sẽ đi đâu?男(おとこ)：\nあのう、すみません、お手洗(てあら)いは どこですか。À nô, xin lỗi, nhà vệ sinh ở đâu vậy?女(おんな)：\nお手洗(てあら)いは あちらの 階段(かいだん)の 横(よこ)に ございます。Nhà vệ sinh ở bên cạnh cầu thang đằng kia ạ!男(おとこ)：\nかばん売(う)り場(ば)の むこうですね。Đối diện quầy túi xách nhỉ?女(おんな)：\nええ。Vâng.男(おとこ)：\nわかりました。どうも。(Tui) hiểu rồi. Cảm ơn!男(おとこ)の 人(ひと)は、どこへ 行(い)きますか。Người nam sẽ đi đâu?",
@@ -6219,7 +6268,7 @@
       },
       {
        "q_no": 2,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "2ばん\n教室(きょうしつ)で、先生(せんせい)が 話(はな)して います。Giáo viên đang nói chuyện trong lớp.学生(がくせい)は はじめに どのページを 開(あ)けますか。Học sinh trước tiên sẽ mở trang nào?女(おんな)：\n今(いま)から 日本語(にほんご)の テストを します。Từ bây giờ ta sẽ làm kiểm tra tiếng Nhật.テストは 全部(ぜんぶ)で ４ページ あります。Bài kiểm tra tổng cộng có 4 trang.１ページは 聞(き)く 問題(もんだい)です。Trang 1 là phần nghe.２ページから ４ページは 書(か)く 問題(もんだい)で、Từ trang 2 đến trang 4 là phần viết,４ページには 漢字(かんじ)の 問題(もんだい)も あります。ở trang 4 cũng có phần hán tự.はじめに 聞(き)く 問題(もんだい)を します。Trước tiên ta sẽ làm bài nghe.時間(じかん)は 10分(ぷん)です。Thời gian là 10 phút.では、問題(もんだい)を 開(あ)けて ください。Vậy thì, hãy mở bài kiểm ra!学生(がくせい)は、はじめに どのページを 開(あ)けますか。Học sinh trước tiên sẽ mở trang nào?",
@@ -6271,7 +6320,7 @@
       },
       {
        "q_no": 3,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "3ばん\n\n学校(がっこう)で 女(おんな)の 学生(がくせい)と 男(おとこ)の 学生(がくせい)が 話(はな)して います。Học sinh nữ và học sinh nam đang nói chuyện ở trường.女(おんな)の 学生(がくせい)は どの先生(せんせい)の ところへ 行(い)きますか。Học sinh nữ sẽ đi đến chỗ của giáo viên nào?女(おんな)：\n山田(やまだ)さん、この 紙(かみ)は 書(か)いた あと、Yamada, tờ giấy này sau khi viết xong,どの先生(せんせい)に 出(だ)しますか。sẽ nộp cho giáo viên nào?男(おとこ)：\n田中(たなか)さんですよ。(Giáo viên) Tanaka đó.女(おんな)：\n田中先生(たなかせんせい)？Giáo viên Tanaka hả?男(おとこ)の 先生(せんせい)ですか。女(おんな)の 先生(せんせい)ですか。Là thầy hay cô vậy?男(おとこ)：\n男(おとこ)の 先生(せんせい)です。Là thầy.めがねを かけていて、背(せ)が 高(たか)い先生(せんせい)です。Thầy đeo kính, dáng cao.女(おんな)：\nそうですか。じゃ、あとで 田中先生(たなかせんせい)の ところに 持(も)って いきます。Vậy à. Vậy, lát sau (tui) sẽ mang đến chỗ thầy Tanaka.女(おんな)の 学生(がくせい)は どの先生(せんせい)の ところへ 行(い)きますか。Học sinh nữ sẽ đi đến chỗ của giáo viên nào?",
@@ -6325,7 +6374,7 @@
       },
       {
        "q_no": 4,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "4ばん\n\n店(みせ)で、女(おんな)の 人(ひと)と 男(おとこ)の 人(ひと)が 話(はな)して います。Người nữ và người nam đang nói chuyện ở cửa hàng.男(おとこ)の 人(ひと)は、どの ハンカチを 買(か)いますか。Người nam sẽ mua khăn tay nào?女(おんな)：\n山田(やまだ)さんの 娘(むすめ)さんの 誕生日(たんじょうび)プレゼント、Quà sinh nhật cho con gái của Yamada,ハンカチに しませんか。Chọn khăn tay được không?男(おとこ)：\nああ、いいですね。À, được đó.女(おんな)：\nこの ピンクの 花(はな)のは どうですか。Cái khăn tay hoa màu hồng này thì sao?女(おんな)の 子(こ)は 好(す)きだと 思(おも)いますよ。(Tui) nghĩ bé gái sẽ thích đấy.ああ、こっちのくだものが いろいろ かいて あるのも、かわいいですね。A, cái có vẽ nhiều hình trái cây ở đây, dễ thương quá nhỉ.男(おとこ)：\nどっちも いいですね。Cái nào cũng đẹp nhỉ.あ、これは どうですか。A, cái này thế nào?山田(やまだ)さんの 家 犬(いぬ)が ２匹(ひき) いますよね。Nhà Yamada có 2 con chó đấy.女(おんな)：\nええ。ちょうど これと 同(おな)じですよ。Vâng. Vừa giống với cái này luôn đó.黒(くろ)いのと 白(しろ)いのです。Con màu đen và con màu trắng.いいですね、これに しましょう。Được đó, chọn cái này đi.男(おとこ)：\nじゃ、買(か)って きますね。Vậy, (tui) đi mua rồi về he.男(おとこ)の 人(ひと)は どのンカチを 買(か)いますか。Người nam sẽ mua khăn tay nào?",
@@ -6379,7 +6428,7 @@
       },
       {
        "q_no": 5,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "5ばん\n\n学校(がっこう)で、先生(せんせい)と 学生(がくせい)が 話(はな)して います。Giáo viên và học sinh đang nói chuyện ở trường học.学生(がくせい)は いすを どう並(なら)べますか。Học sinh sẽ sắp xếp ghế như thế nào?女(おんな)：\n明日(あした) この 教室(きょうしつ)で スピーチコンテストを しますから、Vì ngày mai sẽ tổ chức thi hùng biện ở phòng học này,いすを 並(なら)べて ください。nên (các em) hãy xếp ghế nhé!男(おとこ)：\nはい。どう並べますか。Vâng. Xếp thế nào vậy cô?女(おんな)：\n横(よこ)に ６つ、縦(たて)に ８つ、並(なら)べて ください。Hãy xếp ngang 6 cái, dọc 8 cái!男(おとこ)：\n横(よこ)に ６つ、縦(たて)に ８つですね。わかりました。Ngang 6 cái, dọc 8 cái phải không? Đã rõ ạ.学生(がくせい)は いすを どう 並(なら)べますか。Học sinh sẽ sắp xếp ghế như thế nào?",
@@ -6433,7 +6482,7 @@
       },
       {
        "q_no": 6,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "6ばん\n\n病院(びょういん)で、病院(びょういん)の 人(ひと)と 女(おんな)の 人(ひと)が 話(はな)して います。Nhân viên bệnh viện và người nữ đang nói chuyện ở bệnh viện.女(おんな)の 人(ひと)は どこに 座(すわ)りますか。Người nữ sẽ ngồi ở đâu?男(おとこ)：\n山田(やまだ)さん。Cô Yamada.女(おんな)：\nはい。Vâng.男(おとこ)：\nじゃあ、名前(なまえ)を 呼(よ)びますから、Vậy, vì sẽ gọi tên,それまで、あそこの いすで ちょっと 待(ま)って いて ください。nên hãy ngồi đằng kia đợi cho đến lúc đó (gọi) nhé!女(おんな)：\nあの 窓(まど)の そばの ソファーですか。Ghế sofa ở cạnh cửa sổ kia phải không?男(おとこ)：\nええ、そうです。Vâng, đúng vậy!女(おんな)の 人(ひと)は どこに 座(すわ)りますか。Người nữ sẽ ngồi ở đâu?",
@@ -6487,7 +6536,7 @@
       },
       {
        "q_no": 7,
-       "mondai": null,
+       "mondai": "問題1",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "7ばん\n学校(がっこう)で、男(おとこ)の 学生(がくせい)と 学校(がっこう)の 人(ひと)が 話(はな)して います。Học sinh nam và nhân viên của trường học đang nói chuyện ở trường học.男(おとこ)の 学生(がくせい)は 何時(なんじ)ごろに もう 一度(いちど) 来(き)ますか。Học sinh nam sẽ đến một lần nữa vào khoảng mấy giờ?男(おとこ)：\nすみません、山田先生(やまだせんせい)は いますか。Xin lỗi, có thầy Yamada ở đây không ạ?女(おんな)：\nいいえ、まだ 来(き)て いませんが…。Không, thầy vẫn chưa đến…男(おとこ)：\nそうですか。何時(なんじ)ごろに 来(き)ますか。Vậy à? Khoảng mấy giờ thầy đến ạ?女(おんな)：\nもうすぐ 来(き)ますよ。10時(じ)から 授業(じゅぎょう)が ありますから。Thầy sắp đến rồi đó. Vì có tiết học từ 10 giờ.男(おとこ)：\nそうですか。あのう…次(つぎ)の 11時(じ)からの 授業(じゅぎょう)も ありますか。Vậy à. À nô…(Thầy ấy) cũng có tiết học từ 11 giờ sau đó phải không ạ?女(おんな)：\nいいえ、午前中(ごぜんちゅう)は その 授業(じゅぎょう)だけ ですから、Không, vì trong buổi sáng chỉ có tiết học đó thôi,また、ここに 戻(もど)って きますよ。nên (thầy) sẽ quay lại đây nữ đó.男(おとこ)：\nわかりました。じゃ、授業(じゅぎょう)が 終(お)わる ころ、また 来(き)ます。(Em) hiểu rồi. Vậy, em sẽ lại đến vào lúc tiết học kết thúc.男(おとこ)の 学生(がくせい)は 何時(なんじ)ごろに もう一度(いちど) 来(き)ますか。Học sinh nam sẽ đến một lần nữa vào khoảng mấy giờ?",
@@ -6536,10 +6585,16 @@
        ],
        "script": "男(おとこ)：\nすみません、山田先生(やまだせんせい)は いますか。Xin lỗi, có thầy Yamada ở đây không ạ?女(おんな)：\nいいえ、まだ 来(き)て いませんが…。Không, thầy vẫn chưa đến…男(おとこ)：\nそうですか。何時(なんじ)ごろに 来(き)ますか。Vậy à? Khoảng mấy giờ thầy đến ạ?女(おんな)：\nもうすぐ 来(き)ますよ。10時(じ)から 授業(じゅぎょう)が ありますから。Thầy sắp đến rồi đó. Vì có tiết học từ 10 giờ.男(おとこ)：\nそうですか。あのう…次(つぎ)の 11時(じ)からの 授業(じゅぎょう)も ありますか。Vậy à. À nô…(Thầy ấy) cũng có tiết học từ 11 giờ sau đó phải không ạ?女(おんな)：\nいいえ、午前中(ごぜんちゅう)は その 授業(じゅぎょう)だけ ですから、Không, vì trong buổi sáng chỉ có tiết học đó thôi,また、ここに 戻(もど)って きますよ。nên (thầy) sẽ quay lại đây nữ đó.男(おとこ)：\nわかりました。じゃ、授業(じゅぎょう)が 終(お)わる ころ、また 来(き)ます。(Em) hiểu rồi. Vậy, em sẽ lại đến vào lúc tiết học kết thúc.",
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題2",
+     "title": "",
+     "questions": [
       {
        "q_no": 8,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "れい\n としょかんThư viện えきNhà ga デパートCửa hàng bách hóa レストランNhà hàng\n1ばん\n男(おとこ)の 人(ひと)と 女(おんな)の 人(ひと)が 話(はな)して います。Người nam và người nữ đang nói chuyện.女(おんな)の 人(ひと)の 誕生日(たんじょうび)は いつですか。Sinh nhật của người nữ là khi nào?男(おとこ)：\nきれいな 花(はな)ですね。Hoa đẹp nhỉ.女(おんな)：\nええ、たんじょうびに 友(とも)だちに もらいました。Vâng, (tui) đã nhận được từ bạn bè vào ngày sinh nhật.男(おとこ)：\nへえ。いつですか。Hê. Khi nào vậy?女(おんな)：\nおとといです。11日(にち)です。Hôm kia. Ngày 11.男(おとこ)：\nそうですか。えっ、じゃあ、１が４つ並(なら)びますね。Vậy à? Ể, vậy là, số 1 được xếp bốn số nhỉ (11/11).女(おんな)：\nええ、そうですよ。Vâng, đúng đó.女(おんな)の 人(ひと)の 誕生日(たんじょうび)は いつですか。Sinh nhật của người nữ là khi nào?",
@@ -6591,7 +6646,7 @@
       },
       {
        "q_no": 9,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "2ばん\n大学(だいがく)で、男(おとこ)の 学生(がくせい)と 女(おんな)の 学生(がくせい)が 話(はな)して います。Học sinh nam và học sinh nữ đang nói chuyện ở trường đại học.二人(ふたり)は、どこで 食(た)べますか。Hai người sẽ ăn ở đâu?男(おとこ)：\n山田(やまだ)さん、お昼(ひる)、いっしょに 食(た)べませんか。Yamada, trưa nay, cùng đi ăn nhé?女(おんな)：\nいいですよ。Được đó!男(おとこ)：\nじゃあ、学生食堂(がくせいしょくどう)が 新(あたら)しく なったから、Vậy, vì nhà ăn sinh viên đã trở nên mới,行(い)きませんか。đi (nhà ăn sinh viên) nhé?女(おんな)：\nそうですねえ…。Để xem…でも、今日(きょう)は 天気(てんき)が いいから、Nhưng, vì hôm nay thời tiết tốt,外(そと)で 食(た)べたいです。nên (tui) muốn ăn ở ngoài.朝(あさ)から ずっと教室(きょうしつ)の 中(なか)に いましたから。Vì sáng giờ cứ ở trong lớp học suốt.男(おとこ)：\nじゃあ、お店(みせ)で パンか お弁当(べんとう)を 買(か)って、Vậy, (tui) sẽ mua bánh mì hay cơm hộp ở tiệm,さくら公園(こうえん)まで 行(い)きましょうか。rồi đi đến công viên Sakura nhé?女(おんな)：\nええ、そう しましょう。Vâng, quyết định vậy đi!二人(ふたり)は、どこで 食(た)べますか。Hai người sẽ ăn ở đâu?",
@@ -6643,7 +6698,7 @@
       },
       {
        "q_no": 10,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "3ばん\nレストランで、女(おんな)の 人(ひと)と 店(みせ)の 人(ひと)が 話(はな)して います。Người nữ và nhân viên đang nói chuyện ở nhà hàng.女(おんな)の 人(ひと)は、何(なに)を 食(た)べますか。Người nữ sẽ ăn cái gì?女(おんな)：\nすみません、これは とり肉(にく)ですか。Xin lỗi, đây là thịt gà phải không?男(おとこ)：\nいいえ、こちらは ぶた肉(にく) でございます。Dạ không, đây là thịt heo ạ!女(おんな)：\nそうですか。これは？Vậy à. Còn cái này?男(おとこ)：\nこちらは 魚(さかな)です。Đây là cá ạ!女(おんな)：\nそうですか。あのう、とり肉(にく)の 料理(りょうり)が ありませんか。Vậy à. À nô, có món thịt gà không?男(おとこ)：\nはい。こちらです。Có. Ở đây ạ!女(おんな)：\nじゃ、これを お願(ねが)いします。Vậy, làm ơn lấy cho (tui) cái này!女(おんな)の 人(ひと)は 何(なん)を 食(た)べますか。Người nữ sẽ ăn cái gì?",
@@ -6695,7 +6750,7 @@
       },
       {
        "q_no": 11,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "4ばん\n大学(だいがく)で、男(おとこ)の 学生(がくせい)と 女(おんな)の 学生(がくせい)が 話(はな)して います。Học sinh nam và học sinh nữ đang nói chuyện ở trường đại học.明日(あした)の バーティーに、先生(せんせい)は 何人(なんにん) 来(き)ますか。Bữa tiệc ngày mai sẽ có bao nhiêu giáo viên đến?男(おとこ)：\n明日(あした)の クラスの パーティーには、全部(ぜんぶ)で 何人(なんにん) くらい 来(き)ますか。Bữa tiệc ngày mai của lớp, tổng cộng khoảng mấy người đến vậy?女(おんな)：\nえーと、来(こ)ない 人(ひと)が ３人(にん) いますから、全部(ぜんぶ)で 24人(にん)です。Ê-tô, vì có 3 người không đến, nên tổng cộng có 24 người.男(おとこ)：\nそうですか。先生(せんせい)たちも 来(き)ますか。Vậy à. Các giáo viên cũng đến phải không?女(おんな)：\nええ。山田先生(やまだせんせい)と 田中先生(たなかせんせい)が 来(き)ます。Vâng. Cô Yamada và thầy Tanaka sẽ đến.男(おとこ)：\n川島先生(かわしませんせい)は？Còn thầy Kawashima thì sao?女(おんな)：\n川島先生(かわしませんせい)は 来(こ)ないと 言(い)って いました。Thầy Kawashima đã nói là không đến.男(おとこ)：\nそうですか。Vậy à.明日(あした)の パーティーに 先生(せんせい)は 何人(なんにん) 来(き)ますか。Bữa tiệc ngày mai sẽ có bao nhiêu giáo viên đến?",
@@ -6747,7 +6802,7 @@
       },
       {
        "q_no": 12,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "5ばん\n男(おとこ)の 人(ひと)と 女(おんな)の 人(ひと)が 話(はな)して います。Người nam và người nữ đang nói chuyện.明日(あした)の 午後(ごご) 女(おんな)の 人(ひと)は どこへ 行(い)きますか。Buổi trưa mai người nữ sẽ đi đâu?男(おとこ)：\n明日(あした)の 午後(ごご)、いっしょに 映画(えいが)を 見(み)に 行(い)きませんか。Trưa mai, cùng đi xem phim nhé?女(おんな)：\nすみません。明日(あした)は ちょっと…。Xin lỗi. Ngày mai thì không được...男(おとこ)：\n忙(いそが)しいですか。Bận hả?女(おんな)：\nええ。午前(ごぜん)は 病院(びょういん)へ 行(い)ったり、荷物(にもつ)を 出(だ)しに 郵便局(ゆうびんきょく)へ 行(い)ったり します。Vâng. Buổi sáng nào là đi bệnh viện, rồi đi bưu điện gửi hành lý.午後(ごご)は、山田先生(やまだせんせい)の 授業(じゅぎょう)の レポートを 書(か)きます。Buổi trưa thì viết báo cáo của tiết học của cô Yamada.月曜日(げつようび)に 出(だ)しますから。Vì thứ hai sẽ nộp.男(おとこ)：\nえ？その レポート 出(だ)すのは 金曜日(きんようび)までですよ。Ể? Ngày nộp báo cáo đó là đến thứ sáu lận đấy!女(おんな)：\n本当(ほんとう)ですか？じゃ、わたしも 映画(えいが)を 見(み)に 行(い)きたいです。Thật hả? Vậy, tui cũng muốn đi xem phim.男(おとこ)：\nじゃ、行(い)きましょう。Vậy, (mình) cùng đi nào!明日(あした)の 午後(ごご)、女(おんな)の 人(ひと)は どこへ 行(い)きますか。Buổi trưa mai người nữ sẽ đi đâu?",
@@ -6799,7 +6854,7 @@
       },
       {
        "q_no": 13,
-       "mondai": null,
+       "mondai": "問題2",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "6ばん\nパーティーで、男(おとこ)の 人(ひと)と 女(おんな)の 人(ひと)が 話(はな)して います。Người nam và người nữ đang nói chuyện trong buổi tiệc.女(おんな)の 人(ひと)は、何を 飲(の)みますか。Người nữ sẽ uống gì?男(おとこ)：\nあ、山田(やまだ)さん、飲(の)み物(もの)が ありませんね。A, Yamada, không có thức uống nhỉ.何を 飲(の)みますか。Uống gì?ビールと ワイン、あと、ジュースと お茶(ちゃ)が ありますけど。Có bia, rượu vang, rồi, nước ép và trà...女(おんな)：\nあのう、コーヒーは ありませんか。À nô, không có cà phê hả?男(おとこ)：\nうーん、コーヒーは ありませんねえ。Ừn, không có cà phê đâu.女(おんな)：\nそうですか。温(あたた)かい ものは ありませんか。Vậy à? Đồ (uống) nóng thì có không?男(おとこ)：\nああ、温(あたた)かい お茶(ちゃ)は できますよ。A, trà nóng thì có đó.女(おんな)：\nそうですか。じゃ、それを お願(ねが)いします。Vậy à. Vậy, lấy giùm (tui) cái đó đi.女(おんな)の 人(ひと)は 何を 飲(の)みますか。Người nữ sẽ uống gì?",
@@ -6848,10 +6903,16 @@
        ],
        "script": "男(おとこ)：\nあ、山田(やまだ)さん、飲(の)み物(もの)が ありませんね。A, Yamada, không có thức uống nhỉ.何を 飲(の)みますか。Uống gì?ビールと ワイン、あと、ジュースと お茶(ちゃ)が ありますけど。Có bia, rượu vang, rồi, nước ép và trà...女(おんな)：\nあのう、コーヒーは ありませんか。À nô, không có cà phê hả?男(おとこ)：\nうーん、コーヒーは ありませんねえ。Ừn, không có cà phê đâu.女(おんな)：\nそうですか。温(あたた)かい ものは ありませんか。Vậy à? Đồ (uống) nóng thì có không?男(おとこ)：\nああ、温(あたた)かい お茶(ちゃ)は できますよ。A, trà nóng thì có đó.女(おんな)：\nそうですか。じゃ、それを お願(ねが)いします。Vậy à. Vậy, lấy giùm (tui) cái đó đi.",
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題3",
+     "title": "",
+     "questions": [
       {
        "q_no": 14,
-       "mondai": null,
+       "mondai": "問題3",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "れい\n\n 1 2 3\n1ばん\n\nねます。ほかの 人(ひと)に 何(なん)と 言(い)いますか。Đi ngủ. Sẽ nói gì với người khác?男(おとこ)：\nおつかれさま。(Bạn) đã vất vả rồi!おやすみなさい。Chúc ngủ ngon!また 明日(あした)。Hẹn gặp ngày mai!",
@@ -6899,7 +6960,7 @@
       },
       {
        "q_no": 15,
-       "mondai": null,
+       "mondai": "問題3",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "2ばん\n\n学校(がっこう)へ 出(で)かけます。家族(かぞく)に 何(なん)と 言(い)いますか。Đi học. Sẽ nói gì với gia đình?男(おとこ)：\nしつれいします。Xin thất lễ.今(いま)、行(い)きます。Bây giờ, (con) sẽ đi.行(い)ってきます。(Con) đi (rồi về) nhé.",
@@ -6946,7 +7007,7 @@
       },
       {
        "q_no": 16,
-       "mondai": null,
+       "mondai": "問題3",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "3ばん\n\n電車(でんしゃ)に 乗(の)ります。Đi tàu điện.東京(とうきょう)まで 何分(なんぷん)で 行(い)くか 聞(き)きたいです。Muốn hỏi rằng đến Tokyo sẽ mất bao nhiêu phút?何(なん)と いいますか。Sẽ nói gì?男(おとこ)：\nどのぐらい かかりますか。Sẽ mất bao lâu vậy?いくらですか。Bao nhiêu tiền vậy?いま 何時(なんじ)ですか。Bây giờ mấy giờ rồi ạ?",
@@ -6993,7 +7054,7 @@
       },
       {
        "q_no": 17,
-       "mondai": null,
+       "mondai": "問題3",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "4ばん\n\nタクシーの 中(なか)です。Bên trong xe taxi.どこへ 行(い)きたいか、言(い)います。(Bạn) sẽ nói (mình) muốn đi đâu.何(なん)と 言(い)いますか。(Bạn) sẽ nói gì?男(おとこ)：\n近(ちか)くの 駅(えき)まで、お願(ねが)いします。Làm ơn cho (tui) đi đến ga gần đây!近(ちか)くの 駅(えき)まで、行(い)きます。(Tui) sẽ đi đến ga gần đây.近(ちか)くの 駅(えき)まで、来(き)て ください。(Bạn) hãy đến ga gần đây!",
@@ -7040,7 +7101,7 @@
       },
       {
        "q_no": 18,
-       "mondai": null,
+       "mondai": "問題3",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "5ばん\n\nきっさてんに います。Đang ở quán nước.コーヒーを 飲(の)みたいです。Muốn uống cà phê.何(なん)と いいますか。Sẽ nói gì?女(おんな)：\nコーヒーを お願(ねが)いします。Làm ơn cho (tui) ly cà phê!コーヒーを 取(と)って ください。Hãy lấy ly cà phê!コーヒーが あります。Có cà phê.",
@@ -7084,10 +7145,16 @@
        ],
        "script": "女(おんな)：\nコーヒーを お願(ねが)いします。Làm ơn cho (tui) ly cà phê!コーヒーを 取(と)って ください。Hãy lấy ly cà phê!コーヒーが あります。Có cà phê.",
        "script_translations": []
-      },
+      }
+     ]
+    },
+    {
+     "mondai": "問題4",
+     "title": "",
+     "questions": [
       {
        "q_no": 19,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "れい\n 1 2 3\n1ばん\n男(おとこ)：\nあの方(かた)は どなたですか。Vị kia là ai vậy?女(おんな)：\nとても 親切(しんせつ)な 人(ひと)です。Là người rất tử tế.いいえ、違(ちが)います。Không, sai rồi.山田先生(やまだせんせい)です。Là thầy Yamada.",
@@ -7132,7 +7199,7 @@
       },
       {
        "q_no": 20,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "2ばん\n女(おんな)：\nお父(とう)さんは おいくつですか。Ba (bạn) bao nhiêu tuổi rồi?男(おとこ)：\nええ、そうです。Vâng, đúng vậy.50枚(まい)です。50 tờ.50歳(さい)です。50 tuổi.",
@@ -7177,7 +7244,7 @@
       },
       {
        "q_no": 21,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "3ばん\n男(おとこ)：\n日本料理(にほんりょうり)は 何(なに)が 好(す)きですか。Món Nhật thì (bạn) thích món gì?女(おんな)：\nおいしいです。Ngon.てんぷらが すきです。(Tui) thích món Tempura.ときどき 食(た)べます。Thỉnh thoảng (tui) có ăn.",
@@ -7222,7 +7289,7 @@
       },
       {
        "q_no": 22,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "4ばん\n女(おんな)：\n窓(まど)を 開(あ)けましょうか。Để (Tui) mở cửa sổ nhé?男(おとこ)：\nええ、お願(ねが)いします。Vâng, làm ơn (mở giùm).ええ、開(あ)けますね。Vâng, (tui) sẽ mở nhỉ?いいえ、開(あ)けて ください。Không, xin hãy mở!",
@@ -7267,7 +7334,7 @@
       },
       {
        "q_no": 23,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "5ばん\n女(おんな)：\nすみません、オレンジジュースを お願(ねが)いします。Xin lỗi, làm ơn cho (tui) ly nước ép cam!男(おとこ)：\nけっこうです。Thôi đủ rồi.かしこまりました。Vâng ạ!はい、おいしいです。Vâng, ngon ạ.",
@@ -7312,7 +7379,7 @@
       },
       {
        "q_no": 24,
-       "mondai": null,
+       "mondai": "問題4",
        "mondai_title": "",
        "subgroup": "choukai",
        "stem": "6ばん\n男(おとこ)：\n会社(かいしゃ)まで 何で 行(い)きますか。(Bạn) đi đến công ty bằng gì?女(おんな)：\nとても 遠(とお)いです。Rất xa.バスで 行(い)きます。Đi bằng xe buýt.９時(じ)に 行(い)きます。Đi lúc 9 giờ.",
@@ -7361,7 +7428,7 @@
    "questions": [
     {
      "q_no": 1,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "れい\n\n 1 2 3 4\n1ばん\n\nデパートで、男(おとこ)の 人(ひと)と 店(みせ)の 人(ひと)が 話(はな)して います。Người nam và nhân viên cửa hàng đang nói chuyện ở cửa hàng bách hóa.男(おとこ)の 人(ひと)は、どこへ 行(い)きますか。Người nam sẽ đi đâu?男(おとこ)：\nあのう、すみません、お手洗(てあら)いは どこですか。À nô, xin lỗi, nhà vệ sinh ở đâu vậy?女(おんな)：\nお手洗(てあら)いは あちらの 階段(かいだん)の 横(よこ)に ございます。Nhà vệ sinh ở bên cạnh cầu thang đằng kia ạ!男(おとこ)：\nかばん売(う)り場(ば)の むこうですね。Đối diện quầy túi xách nhỉ?女(おんな)：\nええ。Vâng.男(おとこ)：\nわかりました。どうも。(Tui) hiểu rồi. Cảm ơn!男(おとこ)の 人(ひと)は、どこへ 行(い)きますか。Người nam sẽ đi đâu?",
@@ -7427,7 +7494,7 @@
     },
     {
      "q_no": 2,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "2ばん\n教室(きょうしつ)で、先生(せんせい)が 話(はな)して います。Giáo viên đang nói chuyện trong lớp.学生(がくせい)は はじめに どのページを 開(あ)けますか。Học sinh trước tiên sẽ mở trang nào?女(おんな)：\n今(いま)から 日本語(にほんご)の テストを します。Từ bây giờ ta sẽ làm kiểm tra tiếng Nhật.テストは 全部(ぜんぶ)で ４ページ あります。Bài kiểm tra tổng cộng có 4 trang.１ページは 聞(き)く 問題(もんだい)です。Trang 1 là phần nghe.２ページから ４ページは 書(か)く 問題(もんだい)で、Từ trang 2 đến trang 4 là phần viết,４ページには 漢字(かんじ)の 問題(もんだい)も あります。ở trang 4 cũng có phần hán tự.はじめに 聞(き)く 問題(もんだい)を します。Trước tiên ta sẽ làm bài nghe.時間(じかん)は 10分(ぷん)です。Thời gian là 10 phút.では、問題(もんだい)を 開(あ)けて ください。Vậy thì, hãy mở bài kiểm ra!学生(がくせい)は、はじめに どのページを 開(あ)けますか。Học sinh trước tiên sẽ mở trang nào?",
@@ -7482,7 +7549,7 @@
     },
     {
      "q_no": 3,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "3ばん\n\n学校(がっこう)で 女(おんな)の 学生(がくせい)と 男(おとこ)の 学生(がくせい)が 話(はな)して います。Học sinh nữ và học sinh nam đang nói chuyện ở trường.女(おんな)の 学生(がくせい)は どの先生(せんせい)の ところへ 行(い)きますか。Học sinh nữ sẽ đi đến chỗ của giáo viên nào?女(おんな)：\n山田(やまだ)さん、この 紙(かみ)は 書(か)いた あと、Yamada, tờ giấy này sau khi viết xong,どの先生(せんせい)に 出(だ)しますか。sẽ nộp cho giáo viên nào?男(おとこ)：\n田中(たなか)さんですよ。(Giáo viên) Tanaka đó.女(おんな)：\n田中先生(たなかせんせい)？Giáo viên Tanaka hả?男(おとこ)の 先生(せんせい)ですか。女(おんな)の 先生(せんせい)ですか。Là thầy hay cô vậy?男(おとこ)：\n男(おとこ)の 先生(せんせい)です。Là thầy.めがねを かけていて、背(せ)が 高(たか)い先生(せんせい)です。Thầy đeo kính, dáng cao.女(おんな)：\nそうですか。じゃ、あとで 田中先生(たなかせんせい)の ところに 持(も)って いきます。Vậy à. Vậy, lát sau (tui) sẽ mang đến chỗ thầy Tanaka.女(おんな)の 学生(がくせい)は どの先生(せんせい)の ところへ 行(い)きますか。Học sinh nữ sẽ đi đến chỗ của giáo viên nào?",
@@ -7543,7 +7610,7 @@
     },
     {
      "q_no": 4,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "4ばん\n\n店(みせ)で、女(おんな)の 人(ひと)と 男(おとこ)の 人(ひと)が 話(はな)して います。Người nữ và người nam đang nói chuyện ở cửa hàng.男(おとこ)の 人(ひと)は、どの ハンカチを 買(か)いますか。Người nam sẽ mua khăn tay nào?女(おんな)：\n山田(やまだ)さんの 娘(むすめ)さんの 誕生日(たんじょうび)プレゼント、Quà sinh nhật cho con gái của Yamada,ハンカチに しませんか。Chọn khăn tay được không?男(おとこ)：\nああ、いいですね。À, được đó.女(おんな)：\nこの ピンクの 花(はな)のは どうですか。Cái khăn tay hoa màu hồng này thì sao?女(おんな)の 子(こ)は 好(す)きだと 思(おも)いますよ。(Tui) nghĩ bé gái sẽ thích đấy.ああ、こっちのくだものが いろいろ かいて あるのも、かわいいですね。A, cái có vẽ nhiều hình trái cây ở đây, dễ thương quá nhỉ.男(おとこ)：\nどっちも いいですね。Cái nào cũng đẹp nhỉ.あ、これは どうですか。A, cái này thế nào?山田(やまだ)さんの 家 犬(いぬ)が ２匹(ひき) いますよね。Nhà Yamada có 2 con chó đấy.女(おんな)：\nええ。ちょうど これと 同(おな)じですよ。Vâng. Vừa giống với cái này luôn đó.黒(くろ)いのと 白(しろ)いのです。Con màu đen và con màu trắng.いいですね、これに しましょう。Được đó, chọn cái này đi.男(おとこ)：\nじゃ、買(か)って きますね。Vậy, (tui) đi mua rồi về he.男(おとこ)の 人(ひと)は どのンカチを 買(か)いますか。Người nam sẽ mua khăn tay nào?",
@@ -7604,7 +7671,7 @@
     },
     {
      "q_no": 5,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "5ばん\n\n学校(がっこう)で、先生(せんせい)と 学生(がくせい)が 話(はな)して います。Giáo viên và học sinh đang nói chuyện ở trường học.学生(がくせい)は いすを どう並(なら)べますか。Học sinh sẽ sắp xếp ghế như thế nào?女(おんな)：\n明日(あした) この 教室(きょうしつ)で スピーチコンテストを しますから、Vì ngày mai sẽ tổ chức thi hùng biện ở phòng học này,いすを 並(なら)べて ください。nên (các em) hãy xếp ghế nhé!男(おとこ)：\nはい。どう並べますか。Vâng. Xếp thế nào vậy cô?女(おんな)：\n横(よこ)に ６つ、縦(たて)に ８つ、並(なら)べて ください。Hãy xếp ngang 6 cái, dọc 8 cái!男(おとこ)：\n横(よこ)に ６つ、縦(たて)に ８つですね。わかりました。Ngang 6 cái, dọc 8 cái phải không? Đã rõ ạ.学生(がくせい)は いすを どう 並(なら)べますか。Học sinh sẽ sắp xếp ghế như thế nào?",
@@ -7665,7 +7732,7 @@
     },
     {
      "q_no": 6,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "6ばん\n\n病院(びょういん)で、病院(びょういん)の 人(ひと)と 女(おんな)の 人(ひと)が 話(はな)して います。Nhân viên bệnh viện và người nữ đang nói chuyện ở bệnh viện.女(おんな)の 人(ひと)は どこに 座(すわ)りますか。Người nữ sẽ ngồi ở đâu?男(おとこ)：\n山田(やまだ)さん。Cô Yamada.女(おんな)：\nはい。Vâng.男(おとこ)：\nじゃあ、名前(なまえ)を 呼(よ)びますから、Vậy, vì sẽ gọi tên,それまで、あそこの いすで ちょっと 待(ま)って いて ください。nên hãy ngồi đằng kia đợi cho đến lúc đó (gọi) nhé!女(おんな)：\nあの 窓(まど)の そばの ソファーですか。Ghế sofa ở cạnh cửa sổ kia phải không?男(おとこ)：\nええ、そうです。Vâng, đúng vậy!女(おんな)の 人(ひと)は どこに 座(すわ)りますか。Người nữ sẽ ngồi ở đâu?",
@@ -7726,7 +7793,7 @@
     },
     {
      "q_no": 7,
-     "mondai": null,
+     "mondai": "問題1",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "7ばん\n学校(がっこう)で、男(おとこ)の 学生(がくせい)と 学校(がっこう)の 人(ひと)が 話(はな)して います。Học sinh nam và nhân viên của trường học đang nói chuyện ở trường học.男(おとこ)の 学生(がくせい)は 何時(なんじ)ごろに もう 一度(いちど) 来(き)ますか。Học sinh nam sẽ đến một lần nữa vào khoảng mấy giờ?男(おとこ)：\nすみません、山田先生(やまだせんせい)は いますか。Xin lỗi, có thầy Yamada ở đây không ạ?女(おんな)：\nいいえ、まだ 来(き)て いませんが…。Không, thầy vẫn chưa đến…男(おとこ)：\nそうですか。何時(なんじ)ごろに 来(き)ますか。Vậy à? Khoảng mấy giờ thầy đến ạ?女(おんな)：\nもうすぐ 来(き)ますよ。10時(じ)から 授業(じゅぎょう)が ありますから。Thầy sắp đến rồi đó. Vì có tiết học từ 10 giờ.男(おとこ)：\nそうですか。あのう…次(つぎ)の 11時(じ)からの 授業(じゅぎょう)も ありますか。Vậy à. À nô…(Thầy ấy) cũng có tiết học từ 11 giờ sau đó phải không ạ?女(おんな)：\nいいえ、午前中(ごぜんちゅう)は その 授業(じゅぎょう)だけ ですから、Không, vì trong buổi sáng chỉ có tiết học đó thôi,また、ここに 戻(もど)って きますよ。nên (thầy) sẽ quay lại đây nữ đó.男(おとこ)：\nわかりました。じゃ、授業(じゅぎょう)が 終(お)わる ころ、また 来(き)ます。(Em) hiểu rồi. Vậy, em sẽ lại đến vào lúc tiết học kết thúc.男(おとこ)の 学生(がくせい)は 何時(なんじ)ごろに もう一度(いちど) 来(き)ますか。Học sinh nam sẽ đến một lần nữa vào khoảng mấy giờ?",
@@ -7781,7 +7848,7 @@
     },
     {
      "q_no": 8,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "れい\n としょかんThư viện えきNhà ga デパートCửa hàng bách hóa レストランNhà hàng\n1ばん\n男(おとこ)の 人(ひと)と 女(おんな)の 人(ひと)が 話(はな)して います。Người nam và người nữ đang nói chuyện.女(おんな)の 人(ひと)の 誕生日(たんじょうび)は いつですか。Sinh nhật của người nữ là khi nào?男(おとこ)：\nきれいな 花(はな)ですね。Hoa đẹp nhỉ.女(おんな)：\nええ、たんじょうびに 友(とも)だちに もらいました。Vâng, (tui) đã nhận được từ bạn bè vào ngày sinh nhật.男(おとこ)：\nへえ。いつですか。Hê. Khi nào vậy?女(おんな)：\nおとといです。11日(にち)です。Hôm kia. Ngày 11.男(おとこ)：\nそうですか。えっ、じゃあ、１が４つ並(なら)びますね。Vậy à? Ể, vậy là, số 1 được xếp bốn số nhỉ (11/11).女(おんな)：\nええ、そうですよ。Vâng, đúng đó.女(おんな)の 人(ひと)の 誕生日(たんじょうび)は いつですか。Sinh nhật của người nữ là khi nào?",
@@ -7836,7 +7903,7 @@
     },
     {
      "q_no": 9,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "2ばん\n大学(だいがく)で、男(おとこ)の 学生(がくせい)と 女(おんな)の 学生(がくせい)が 話(はな)して います。Học sinh nam và học sinh nữ đang nói chuyện ở trường đại học.二人(ふたり)は、どこで 食(た)べますか。Hai người sẽ ăn ở đâu?男(おとこ)：\n山田(やまだ)さん、お昼(ひる)、いっしょに 食(た)べませんか。Yamada, trưa nay, cùng đi ăn nhé?女(おんな)：\nいいですよ。Được đó!男(おとこ)：\nじゃあ、学生食堂(がくせいしょくどう)が 新(あたら)しく なったから、Vậy, vì nhà ăn sinh viên đã trở nên mới,行(い)きませんか。đi (nhà ăn sinh viên) nhé?女(おんな)：\nそうですねえ…。Để xem…でも、今日(きょう)は 天気(てんき)が いいから、Nhưng, vì hôm nay thời tiết tốt,外(そと)で 食(た)べたいです。nên (tui) muốn ăn ở ngoài.朝(あさ)から ずっと教室(きょうしつ)の 中(なか)に いましたから。Vì sáng giờ cứ ở trong lớp học suốt.男(おとこ)：\nじゃあ、お店(みせ)で パンか お弁当(べんとう)を 買(か)って、Vậy, (tui) sẽ mua bánh mì hay cơm hộp ở tiệm,さくら公園(こうえん)まで 行(い)きましょうか。rồi đi đến công viên Sakura nhé?女(おんな)：\nええ、そう しましょう。Vâng, quyết định vậy đi!二人(ふたり)は、どこで 食(た)べますか。Hai người sẽ ăn ở đâu?",
@@ -7891,7 +7958,7 @@
     },
     {
      "q_no": 10,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "3ばん\nレストランで、女(おんな)の 人(ひと)と 店(みせ)の 人(ひと)が 話(はな)して います。Người nữ và nhân viên đang nói chuyện ở nhà hàng.女(おんな)の 人(ひと)は、何(なに)を 食(た)べますか。Người nữ sẽ ăn cái gì?女(おんな)：\nすみません、これは とり肉(にく)ですか。Xin lỗi, đây là thịt gà phải không?男(おとこ)：\nいいえ、こちらは ぶた肉(にく) でございます。Dạ không, đây là thịt heo ạ!女(おんな)：\nそうですか。これは？Vậy à. Còn cái này?男(おとこ)：\nこちらは 魚(さかな)です。Đây là cá ạ!女(おんな)：\nそうですか。あのう、とり肉(にく)の 料理(りょうり)が ありませんか。Vậy à. À nô, có món thịt gà không?男(おとこ)：\nはい。こちらです。Có. Ở đây ạ!女(おんな)：\nじゃ、これを お願(ねが)いします。Vậy, làm ơn lấy cho (tui) cái này!女(おんな)の 人(ひと)は 何(なん)を 食(た)べますか。Người nữ sẽ ăn cái gì?",
@@ -7946,7 +8013,7 @@
     },
     {
      "q_no": 11,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "4ばん\n大学(だいがく)で、男(おとこ)の 学生(がくせい)と 女(おんな)の 学生(がくせい)が 話(はな)して います。Học sinh nam và học sinh nữ đang nói chuyện ở trường đại học.明日(あした)の バーティーに、先生(せんせい)は 何人(なんにん) 来(き)ますか。Bữa tiệc ngày mai sẽ có bao nhiêu giáo viên đến?男(おとこ)：\n明日(あした)の クラスの パーティーには、全部(ぜんぶ)で 何人(なんにん) くらい 来(き)ますか。Bữa tiệc ngày mai của lớp, tổng cộng khoảng mấy người đến vậy?女(おんな)：\nえーと、来(こ)ない 人(ひと)が ３人(にん) いますから、全部(ぜんぶ)で 24人(にん)です。Ê-tô, vì có 3 người không đến, nên tổng cộng có 24 người.男(おとこ)：\nそうですか。先生(せんせい)たちも 来(き)ますか。Vậy à. Các giáo viên cũng đến phải không?女(おんな)：\nええ。山田先生(やまだせんせい)と 田中先生(たなかせんせい)が 来(き)ます。Vâng. Cô Yamada và thầy Tanaka sẽ đến.男(おとこ)：\n川島先生(かわしませんせい)は？Còn thầy Kawashima thì sao?女(おんな)：\n川島先生(かわしませんせい)は 来(こ)ないと 言(い)って いました。Thầy Kawashima đã nói là không đến.男(おとこ)：\nそうですか。Vậy à.明日(あした)の パーティーに 先生(せんせい)は 何人(なんにん) 来(き)ますか。Bữa tiệc ngày mai sẽ có bao nhiêu giáo viên đến?",
@@ -8001,7 +8068,7 @@
     },
     {
      "q_no": 12,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "5ばん\n男(おとこ)の 人(ひと)と 女(おんな)の 人(ひと)が 話(はな)して います。Người nam và người nữ đang nói chuyện.明日(あした)の 午後(ごご) 女(おんな)の 人(ひと)は どこへ 行(い)きますか。Buổi trưa mai người nữ sẽ đi đâu?男(おとこ)：\n明日(あした)の 午後(ごご)、いっしょに 映画(えいが)を 見(み)に 行(い)きませんか。Trưa mai, cùng đi xem phim nhé?女(おんな)：\nすみません。明日(あした)は ちょっと…。Xin lỗi. Ngày mai thì không được...男(おとこ)：\n忙(いそが)しいですか。Bận hả?女(おんな)：\nええ。午前(ごぜん)は 病院(びょういん)へ 行(い)ったり、荷物(にもつ)を 出(だ)しに 郵便局(ゆうびんきょく)へ 行(い)ったり します。Vâng. Buổi sáng nào là đi bệnh viện, rồi đi bưu điện gửi hành lý.午後(ごご)は、山田先生(やまだせんせい)の 授業(じゅぎょう)の レポートを 書(か)きます。Buổi trưa thì viết báo cáo của tiết học của cô Yamada.月曜日(げつようび)に 出(だ)しますから。Vì thứ hai sẽ nộp.男(おとこ)：\nえ？その レポート 出(だ)すのは 金曜日(きんようび)までですよ。Ể? Ngày nộp báo cáo đó là đến thứ sáu lận đấy!女(おんな)：\n本当(ほんとう)ですか？じゃ、わたしも 映画(えいが)を 見(み)に 行(い)きたいです。Thật hả? Vậy, tui cũng muốn đi xem phim.男(おとこ)：\nじゃ、行(い)きましょう。Vậy, (mình) cùng đi nào!明日(あした)の 午後(ごご)、女(おんな)の 人(ひと)は どこへ 行(い)きますか。Buổi trưa mai người nữ sẽ đi đâu?",
@@ -8056,7 +8123,7 @@
     },
     {
      "q_no": 13,
-     "mondai": null,
+     "mondai": "問題2",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "6ばん\nパーティーで、男(おとこ)の 人(ひと)と 女(おんな)の 人(ひと)が 話(はな)して います。Người nam và người nữ đang nói chuyện trong buổi tiệc.女(おんな)の 人(ひと)は、何を 飲(の)みますか。Người nữ sẽ uống gì?男(おとこ)：\nあ、山田(やまだ)さん、飲(の)み物(もの)が ありませんね。A, Yamada, không có thức uống nhỉ.何を 飲(の)みますか。Uống gì?ビールと ワイン、あと、ジュースと お茶(ちゃ)が ありますけど。Có bia, rượu vang, rồi, nước ép và trà...女(おんな)：\nあのう、コーヒーは ありませんか。À nô, không có cà phê hả?男(おとこ)：\nうーん、コーヒーは ありませんねえ。Ừn, không có cà phê đâu.女(おんな)：\nそうですか。温(あたた)かい ものは ありませんか。Vậy à? Đồ (uống) nóng thì có không?男(おとこ)：\nああ、温(あたた)かい お茶(ちゃ)は できますよ。A, trà nóng thì có đó.女(おんな)：\nそうですか。じゃ、それを お願(ねが)いします。Vậy à. Vậy, lấy giùm (tui) cái đó đi.女(おんな)の 人(ひと)は 何を 飲(の)みますか。Người nữ sẽ uống gì?",
@@ -8111,7 +8178,7 @@
     },
     {
      "q_no": 14,
-     "mondai": null,
+     "mondai": "問題3",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "れい\n\n 1 2 3\n1ばん\n\nねます。ほかの 人(ひと)に 何(なん)と 言(い)いますか。Đi ngủ. Sẽ nói gì với người khác?男(おとこ)：\nおつかれさま。(Bạn) đã vất vả rồi!おやすみなさい。Chúc ngủ ngon!また 明日(あした)。Hẹn gặp ngày mai!",
@@ -8170,7 +8237,7 @@
     },
     {
      "q_no": 15,
-     "mondai": null,
+     "mondai": "問題3",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "2ばん\n\n学校(がっこう)へ 出(で)かけます。家族(かぞく)に 何(なん)と 言(い)いますか。Đi học. Sẽ nói gì với gia đình?男(おとこ)：\nしつれいします。Xin thất lễ.今(いま)、行(い)きます。Bây giờ, (con) sẽ đi.行(い)ってきます。(Con) đi (rồi về) nhé.",
@@ -8224,7 +8291,7 @@
     },
     {
      "q_no": 16,
-     "mondai": null,
+     "mondai": "問題3",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "3ばん\n\n電車(でんしゃ)に 乗(の)ります。Đi tàu điện.東京(とうきょう)まで 何分(なんぷん)で 行(い)くか 聞(き)きたいです。Muốn hỏi rằng đến Tokyo sẽ mất bao nhiêu phút?何(なん)と いいますか。Sẽ nói gì?男(おとこ)：\nどのぐらい かかりますか。Sẽ mất bao lâu vậy?いくらですか。Bao nhiêu tiền vậy?いま 何時(なんじ)ですか。Bây giờ mấy giờ rồi ạ?",
@@ -8278,7 +8345,7 @@
     },
     {
      "q_no": 17,
-     "mondai": null,
+     "mondai": "問題3",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "4ばん\n\nタクシーの 中(なか)です。Bên trong xe taxi.どこへ 行(い)きたいか、言(い)います。(Bạn) sẽ nói (mình) muốn đi đâu.何(なん)と 言(い)いますか。(Bạn) sẽ nói gì?男(おとこ)：\n近(ちか)くの 駅(えき)まで、お願(ねが)いします。Làm ơn cho (tui) đi đến ga gần đây!近(ちか)くの 駅(えき)まで、行(い)きます。(Tui) sẽ đi đến ga gần đây.近(ちか)くの 駅(えき)まで、来(き)て ください。(Bạn) hãy đến ga gần đây!",
@@ -8332,7 +8399,7 @@
     },
     {
      "q_no": 18,
-     "mondai": null,
+     "mondai": "問題3",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "5ばん\n\nきっさてんに います。Đang ở quán nước.コーヒーを 飲(の)みたいです。Muốn uống cà phê.何(なん)と いいますか。Sẽ nói gì?女(おんな)：\nコーヒーを お願(ねが)いします。Làm ơn cho (tui) ly cà phê!コーヒーを 取(と)って ください。Hãy lấy ly cà phê!コーヒーが あります。Có cà phê.",
@@ -8386,7 +8453,7 @@
     },
     {
      "q_no": 19,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "れい\n 1 2 3\n1ばん\n男(おとこ)：\nあの方(かた)は どなたですか。Vị kia là ai vậy?女(おんな)：\nとても 親切(しんせつ)な 人(ひと)です。Là người rất tử tế.いいえ、違(ちが)います。Không, sai rồi.山田先生(やまだせんせい)です。Là thầy Yamada.",
@@ -8434,7 +8501,7 @@
     },
     {
      "q_no": 20,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "2ばん\n女(おんな)：\nお父(とう)さんは おいくつですか。Ba (bạn) bao nhiêu tuổi rồi?男(おとこ)：\nええ、そうです。Vâng, đúng vậy.50枚(まい)です。50 tờ.50歳(さい)です。50 tuổi.",
@@ -8482,7 +8549,7 @@
     },
     {
      "q_no": 21,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "3ばん\n男(おとこ)：\n日本料理(にほんりょうり)は 何(なに)が 好(す)きですか。Món Nhật thì (bạn) thích món gì?女(おんな)：\nおいしいです。Ngon.てんぷらが すきです。(Tui) thích món Tempura.ときどき 食(た)べます。Thỉnh thoảng (tui) có ăn.",
@@ -8530,7 +8597,7 @@
     },
     {
      "q_no": 22,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "4ばん\n女(おんな)：\n窓(まど)を 開(あ)けましょうか。Để (Tui) mở cửa sổ nhé?男(おとこ)：\nええ、お願(ねが)いします。Vâng, làm ơn (mở giùm).ええ、開(あ)けますね。Vâng, (tui) sẽ mở nhỉ?いいえ、開(あ)けて ください。Không, xin hãy mở!",
@@ -8578,7 +8645,7 @@
     },
     {
      "q_no": 23,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "5ばん\n女(おんな)：\nすみません、オレンジジュースを お願(ねが)いします。Xin lỗi, làm ơn cho (tui) ly nước ép cam!男(おとこ)：\nけっこうです。Thôi đủ rồi.かしこまりました。Vâng ạ!はい、おいしいです。Vâng, ngon ạ.",
@@ -8626,7 +8693,7 @@
     },
     {
      "q_no": 24,
-     "mondai": null,
+     "mondai": "問題4",
      "mondai_title": "",
      "subgroup": "choukai",
      "stem": "6ばん\n男(おとこ)：\n会社(かいしゃ)まで 何で 行(い)きますか。(Bạn) đi đến công ty bằng gì?女(おんな)：\nとても 遠(とお)いです。Rất xa.バスで 行(い)きます。Đi bằng xe buýt.９時(じ)に 行(い)きます。Đi lúc 9 giờ.",
@@ -8691,7 +8758,8 @@
  "answer_coverage": 1.0,
  "category_counts": {
   "goi": 35,
-  "bunpou": 32,
+  "bunpou": 27,
+  "bunpou_ordering": 5,
   "choukai": 24
  },
  "media_missing": 2
