@@ -9656,6 +9656,7 @@
  "turn": "202407",
  "year": 2024,
  "month": 7,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 101,
  "answered": 101,

@@ -9573,6 +9573,7 @@
  "turn": "202207",
  "year": 2022,
  "month": 7,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 100,
  "answered": 100,

@@ -10246,6 +10246,7 @@
  "turn": "201607",
  "year": 2016,
  "month": 7,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 107,
  "answered": 107,

@@ -133,7 +133,7 @@
     "bunpou": 35,
     "choukai": 28
    },
-   "media_missing": 44
+   "media_missing": 0
   },
   "shin2": {
    "questions": 98,
@@ -145,7 +145,7 @@
     "bunpou": 35,
     "choukai": 28
    },
-   "media_missing": 42
+   "media_missing": 0
   },
   "shin3": {
    "questions": 98,
@@ -157,7 +157,7 @@
     "bunpou": 35,
     "choukai": 28
    },
-   "media_missing": 38
+   "media_missing": 0
   },
   "shin4": {
    "questions": 98,
@@ -169,7 +169,7 @@
     "bunpou": 35,
     "choukai": 28
    },
-   "media_missing": 42
+   "media_missing": 0
   },
   "shin5": {
    "questions": 98,
@@ -181,7 +181,7 @@
     "bunpou": 35,
     "choukai": 28
    },
-   "media_missing": 38
+   "media_missing": 0
   },
   "shin6": {
    "questions": 98,
@@ -193,7 +193,7 @@
     "bunpou": 35,
     "choukai": 28
    },
-   "media_missing": 37
+   "media_missing": 0
   },
   "zet1": {
    "questions": 97,
@@ -205,7 +205,7 @@
     "bunpou": 35,
     "choukai": 28
    },
-   "media_missing": 38
+   "media_missing": 0
   },
   "zet2": {
    "questions": 97,
@@ -217,7 +217,7 @@
     "bunpou": 35,
     "choukai": 28
    },
-   "media_missing": 42
+   "media_missing": 0
   },
   "zet3": {
    "questions": 97,
@@ -229,7 +229,7 @@
     "bunpou": 35,
     "choukai": 28
    },
-   "media_missing": 38
+   "media_missing": 0
   }
  }
 }

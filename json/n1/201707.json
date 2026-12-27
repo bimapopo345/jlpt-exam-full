@@ -10091,6 +10091,7 @@
  "turn": "201707",
  "year": 2017,
  "month": 7,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 105,
  "answered": 105,

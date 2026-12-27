@@ -249,6 +249,48 @@ jq -s '[.[] | .category_counts | to_entries[]] | group_by(.key)
 
 > JLPT resmi baru memakai format N1–N5 sejak **Juli 2010**. Ujian sebelum 2010 memakai format lama (1級–4級) dan tidak dipublikasikan dalam format ini oleh sumber. Cakupan dataset mengikuti ketersediaan aktual di sumber.
 
+### Bukti: era 1999–2009 (format 1級–4級) tidak tersedia di sumber
+
+Klaim "tidak ada ujian sebelum 2010" diuji lewat **lima kanal terpisah**, semuanya nihil. Semua probe dapat direproduksi dengan script di `tools/`.
+
+| # | Kanal | Script | Metode | Hasil |
+|---|---|---|---|---|
+| 1 | Halaman index level | `tools/probe_legacy.py` | Ambil semua `<a href>` di `/en/jlpt-n{1..5}-exams/` | Hanya berisi turn `YYYYMM` ≥ 201007 + slug `shin`/`zet`. **0 tautan pra-2010** |
+| 2 | Pagination index | `tools/enumerate_all.py` | Iterasi halaman `/en/jlpt-nX-exams/2/`, `/3/`, … sampai tidak ada tautan baru | N1: 32, N2: 32, N3: 31, N4: 19, N5: 12 — seluruhnya ≥ 2010 atau slug. **0 tambahan pra-2010** |
+| 3 | Slug legacy | `tools/probe_legacy.py` | Uji `jlpt-1-exams`, `jlpt-2-exams`, `jlpt-3-exams`, `jlpt-4-exams`, `kyu-jlpt-exams`, `old-jlpt-exams`, `jlpt-old-exams`, `jlpt-exams`, `jlpt-level-exams` | **Semua HTTP 404** |
+| 4 | Sitemap | `tools/probe_pre2010.py` | Parse `/wp-sitemap.xml` + seluruh sub-sitemap, cari URL `test-`/`jlpt-` | 0 URL ujian di sitemap (sitemap hanya memuat halaman statis) |
+| 5 | Brute-force tanggal | `tools/probe_pre2010.py`, `tools/bruteforce_turns.py` | GET `/en/jlpt-n{1..5}-test-YYYYMM/` untuk 1999–2009 × {07,12} | **0 halaman valid** (`startExamBtn` tidak ditemukan) |
+
+Brute-force pembanding untuk 2010–2026 dengan metode yang sama menghasilkan 109 ujian, jadi metode probe terbukti mampu mendeteksi ujian bila memang ada — nihilnya hasil 1999–2009 bukan artefak metode.
+
+**Kesimpulan:** sumber tidak menyimpan ujian sebelum Juli 2010 dalam format N1–N5. Dataset tidak dapat memperluas ke 1999–2009 tanpa sumber lain di luar testjlpt.com.
+
+### Tipe ujian di dataset
+
+Field `exam_type` membedakan asal tiap ujian:
+
+| `exam_type` | Jumlah | Contoh `title` | `date_known` |
+|---|---:|---|---|
+| `official_past_paper` | 109 | – (tanggal di `year`/`month`) | `true` |
+| `mock` | 3 | 完全模試N4_1 | `false` |
+| `textbook` | 14 | 新日本語N4_1 | `false` |
+
+Ujian `mock` dan `textbook` adalah materi latihan terbitan (完全模試 / 新日本語), bukan kertas ujian resmi, dan sumber tidak menerbitkan tanggal untuknya — karena itu `year`/`month` bernilai `null` dengan `date_known: false` sebagai penanda eksplisit, bukan kegagalan parsing.
+
+### Media yang benar-benar hilang di sumber
+
+Dari 4.315 aset (3.710 audio, 737 gambar), **3 file mengembalikan HTTP 404** dan sudah diverifikasi tidak punya varian nama lain (`.mp3`, `kotae`, `MD1`, huruf besar) maupun salinan di Wayback Machine:
+
+| File | Ujian | Keterangan |
+|---|---|---|
+| `jlptn2aud/u202307/JLPTN2-202307-MD4 (11).m4a` | N2 202307 | Audio soal 11; `MD4 (10)` dan `MD5 (1)` ada, `(11)` tidak |
+| `jlptn5img/ShinN5D4dk32.jpg` | N5 shin4 | Gambar soal 32 (もんだい6) |
+| `jlptn5img/ShinN5D4dk32-kotae.jpg` | N5 shin4 | Gambar kunci soal 32 |
+
+Daftar lengkap ada di [`json/_missing_media.json`](json/_missing_media.json). Semua entri lain bertanda `available: true`.
+
+> Catatan: sebagian URL audio di sumber memakai penamaan rusak `...-MDs (n).m4a` padahal file sebenarnya `...-MD1 (n).m4a`. Dataset menyimpan `src` asli apa adanya dan menambahkan `resolved_src` berisi URL yang benar-benar ada, sehingga jejak sumber tetap utuh.
+
 ---
 
 ## Sumber Data & Metode Scraping

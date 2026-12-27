@@ -9349,6 +9349,7 @@
  "turn": "201612",
  "year": 2016,
  "month": 12,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 98,
  "answered": 98,

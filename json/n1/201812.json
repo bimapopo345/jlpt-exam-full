@@ -10099,6 +10099,7 @@
  "turn": "201812",
  "year": 2018,
  "month": 12,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 105,
  "answered": 105,

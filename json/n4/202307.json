@@ -8150,6 +8150,7 @@
  "turn": "202307",
  "year": 2023,
  "month": 7,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 85,
  "answered": 85,

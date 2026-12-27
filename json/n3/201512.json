@@ -10669,6 +10669,7 @@
  "turn": "201512",
  "year": 2015,
  "month": 12,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 102,
  "answered": 102,

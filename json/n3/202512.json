@@ -9656,6 +9656,7 @@
  "turn": "202512",
  "year": 2025,
  "month": 12,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 101,
  "answered": 101,

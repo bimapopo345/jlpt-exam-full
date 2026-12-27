@@ -10176,6 +10176,7 @@
  "turn": "201012",
  "year": 2010,
  "month": 12,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 106,
  "answered": 106,

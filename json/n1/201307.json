@@ -10168,6 +10168,7 @@
  "turn": "201307",
  "year": 2013,
  "month": 7,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 106,
  "answered": 106,

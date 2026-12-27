@@ -10359,6 +10359,7 @@
  "turn": "201907",
  "year": 2019,
  "month": 7,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 102,
  "answered": 102,

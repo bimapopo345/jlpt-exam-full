@@ -61,7 +61,7 @@
     "bunpou": 32,
     "choukai": 24
    },
-   "media_missing": 35
+   "media_missing": 0
   },
   "shin2": {
    "questions": 91,
@@ -73,7 +73,7 @@
     "bunpou": 32,
     "choukai": 24
    },
-   "media_missing": 35
+   "media_missing": 0
   },
   "shin3": {
    "questions": 91,
@@ -85,7 +85,7 @@
     "bunpou": 32,
     "choukai": 24
    },
-   "media_missing": 34
+   "media_missing": 0
   },
   "shin4": {
    "questions": 91,
@@ -97,7 +97,7 @@
     "bunpou": 32,
     "choukai": 24
    },
-   "media_missing": 36
+   "media_missing": 2
   },
   "shin5": {
    "questions": 91,
@@ -109,7 +109,7 @@
     "bunpou": 32,
     "choukai": 24
    },
-   "media_missing": 34
+   "media_missing": 0
   },
   "shin6": {
    "questions": 91,
@@ -121,7 +121,7 @@
     "bunpou": 32,
     "choukai": 24
    },
-   "media_missing": 35
+   "media_missing": 0
   },
   "shin7": {
    "questions": 91,
@@ -133,7 +133,7 @@
     "bunpou": 32,
     "choukai": 24
    },
-   "media_missing": 36
+   "media_missing": 0
   },
   "shin8": {
    "questions": 91,
@@ -145,7 +145,7 @@
     "bunpou": 32,
     "choukai": 24
    },
-   "media_missing": 35
+   "media_missing": 0
   }
  }
 }

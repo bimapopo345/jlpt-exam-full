@@ -7410,8 +7410,7 @@
      ],
      "script": "男(おとこ)：\nすみません。お茶(ちゃ)をください。Xin lỗi. Hãy cho (tui) trà.女(おんな)：\nはい。お茶(ちゃ)です。Vâng. Trà nhé.男(おとこ)：\n後(あと)、ケーキもください。Sau đó, hãy lấy cho (tui) bánh ngọt.女(おんな)：\nあ、すみません。ケーキはもうないんですけど、サンドイッチはいかがでしょうか。A, xin lỗi. Bánh ngọt đã hết nhưng, Sandwich được không?男(おとこ)：\nじゃ、それでいいです。Vậy thì, cái đó cũng được.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 2,
@@ -7466,8 +7465,7 @@
      ],
      "script": "男(おとこ)：\n先生(せんせい)、ピアノの練習(れんしゅう)は終(お)わりましたが。Cô ơi, việc luyện tập piano đã xong rồi.女(おんな)：\nじゃ、これから英語(えいご)を練習(れんしゅう)しましょう。Vậy, từ bây giờ sẽ cùng luyện tiếng anh.あ、その前(まえ)に、中国語(ちゅうごくご)の練習(れんしゅう)をさきにしましょう。A, trước cái đó, sẽ cùng luyện tiếng Trung trước.男(おとこ)：\nはい。Vâng.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 3,
@@ -7522,8 +7520,7 @@
      ],
      "script": "男(おとこ)：\n洋子(ようこ)さん、洋子(ようこ)さんの妹(いもうと)さんは、ずいぶん大(おお)きくなりましたね。Youko, em gái của Youko, đã khá là lớn lên rồi nhỉ.洋子(ようこ)さんよりも背(せ)が高(たか)いんじゃありませんか。Có cao hơn Youko không?女(おんな)：\nいいえ、父(ちち)や母(はは)よりは高(たか)いですが、まだ私(わたし)ほどじゃありませんよ。Không, cao hơn ba và mẹ nhưng, chưa (cao) cỡ tui đâu.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 4,
@@ -7578,8 +7575,7 @@
      ],
      "script": "男(おとこ)：\nあ、木村(きむら)さん。A, Kimura.女(おんな)：\nはい。Vâng.男(おとこ)：\n明日(あした)、駅(えき)へ留学生(りゅうがくせい)を迎(むか)えに行(い)ってくれない？Ngày mai, đi đến nhà ga đón du học sinh giúp (tui) được không?女(おんな)：\nはい。空港(くうこう)じゃないんですか。Vâng. Không phải (ở) sân bay hả?男(おとこ)：\n昨日(きのう)、成田空港(なりたくうこう)に着(つ)いたんだけど、Hôm qua đã tới sân bay Narita rồi nhưng,明日(あした)、ngày mai,新幹線(しんかんせん)で仙台(せんだい)に来(く)るんだから。vì sẽ đến Sendai bằng Shinkansen.女(おんな)：\nわかりました。Đã rõ.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 5,
@@ -7634,8 +7630,7 @@
      ],
      "script": "男(おとこ)：\nへえ、辞書(じしょ)はここに置(お)いてないのか。Hê, cuốn từ điển không có ở đây rồi?女(おんな)：\n日本語(にほんご)の辞書(じしょ)なら、すぐ左(ひだり)ですよ。Nếu là từ điển tiếng Nhật, thì ở ngay bên trái.男(おとこ)：\nいいえ、英語(えいご)の辞書(じしょ)を探(さが)しているんです。Không, (tui) đang tìm từ điển tiếng anh.女(おんな)：\nあ、外国語(がいこくご)の辞書(じしょ)は窓(まど)の前(まえ)にあります。A, từ điển tiếng nước ngoài thì ở trước cửa sổ.男(おとこ)：\nあ、ありがとう。A, cảm ơn.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 6,
@@ -7690,8 +7685,7 @@
      ],
      "script": "男(おとこ)：\n田中(たなか)さん、三月(さんがつ)に北京(ぺきん)に行(い)くんでしょう。いつですか。Tanaka, Tháng 3 sẽ đi Bắc Kinh đúng không! Khi nào (ngày)?女(おんな)：\n3月(がつ)10日(とおか)です。Ngày 10 tháng 3.男(おとこ)：\nあ、10日(とおか)ですか。A, ngày 10 à?女(おんな)：\n太郎君(たろうくん)も行(い)くんでしょう。Taro cũng đi đúng không!男(おとこ)：\nええ、私(わたし)は4日(よっか)ですけど...。Vâng, tui thì (đi) ngày 4 ...女(おんな)：\nじゃ、向(む)こうであいましょうね。Vậy, hẹn gặp bên đó nhé!",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 7,
@@ -7746,8 +7740,7 @@
      ],
      "script": "男(おとこ)：\nこの宿題(しゅくだい)、あさっての金曜日(きんようび)までですよね。Bài tập này, đến thứ 6 - ngày mốt nhỉ.女(おんな)：\nえっ、違(ちが)います。あしたまでですよ。Ể, không phải. Đến ngày mai đấy.男(おとこ)：\n明日(あした)まで？Đến ngày mai hả?女(おんな)：\n本当(ほんとう)ですよ。Thiệt đó.木曜日(もくようび)の朝(あさ)までですよ。Đến sáng thứ 5 đó.今日(きょう)は水曜日(すいようび)です。Hôm nay là thứ 4.男(おとこ)：\nああ、大変(たいへん)だ。A, toang rồi.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 8,
@@ -7802,8 +7795,7 @@
      ],
      "script": "男(おとこ)：\n今夜(こんや)は、月(つき)がきれいだね。電気(でんき)を消(け)して、窓(まど)を開(あ)けようよ。Tối nay, trăng đẹp đó. Tất đèn, mở cửa sổ nghe!女(おんな)：\nでも寒(さむ)いわよ。少(すこ)しでいいでしょう。Nhưng, lạnh lắm. (Mở) 1 chút thôi được không?男(おとこ)：\nそれじゃ、よく見(み)えないよ。Nếu thế thì, sẽ không thấy rõ đâu.半分(はんぶん)ぐらい開(あ)けようよ。(Mở) khoảng phân nửa nhé!女(おんな)：\nはい、はい。Vâng, vâng.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 9,
@@ -7864,8 +7856,7 @@
      ],
      "script": "女(おんな)：\n朝(あさ)は普通(ふつう)、パンですか。Buổi sáng thì thông thường, (ăn) bánh mì hả?男(おとこ)：\nいいえ、お粥(かゆ)です。それに卵(たまご)が一(ひと)つ、饅頭(まんじゅう)二(ふた)つです。Không, ăn cháo. Rồi 1 quả trứng, 2 cái bánh bao.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 10,
@@ -7926,8 +7917,7 @@
      ],
      "script": "男(おとこ)：\nへんだなあ、ないなあ。Lạ nhỉ, không có nhỉ.女(おんな)：\nどうしたの？Sao vậy?男(おとこ)：\n忘(わす)れたのかな。Chắc đã quên rồi nhỉ.今日(きょう)は珍(めずら)しい鳥(とり)を見(み)に行(い)くのに...。Hôm nay đi xem loài chim quý hiếm vậy mà ...女(おんな)：\nカメラ？Máy ảnh hả?男(おとこ)：\nううん。写真(しゃしん)じゃなくて、声(こえ)。ないんだよ。Không. Không phải hình, mà là âm thanh. Không có.女(おんな)：\nああ、声(こえ)のほうね。A, là loại âm thanh à.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 11,
@@ -7988,8 +7978,7 @@
      ],
      "script": "女(おんな)：\nこれは、私(わたし)の家族(かぞく)の写真(しゃしん)です。Đây, là ảnh gia đình tui.男(おとこ)：\nいつの写真(しゃしん)ですか。Ảnh của hồi nào vậy?女(おんな)：\n一年前(いちねんまえ)に取(と)ったものです。Ảnh đã chụp vào 1 năm trước.男(おとこ)：\n一番右(いちばんみぎ)の人(ひと)はお母(かあ)さんですか。Người bên phải nhất là mẹ hả?女(おんな)：\nそうです。一番左(いちばんひだり)は父(ちち)で、Đúng. Bên trái nhất là bố.父(ちち)の右(みぎ)は私(わたし)です。Bên phải bố là tui.男(おとこ)：\nお母(かあ)さんの隣(となり)は弟(おとうと)さんですか。Bên cạnh mẹ là em trai hả?女(おんな)：\nいいえ、兄(あに)です。兄(あに)は背(せ)が高(たか)いでしょう。Không, là anh trai. Anh trai (tui) cao đúng không!",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 12,
@@ -8050,8 +8039,7 @@
      ],
      "script": "女(おんな)：\nお兄(にい)ちゃん、お母(かあ)さんは？Anh, mẹ (đâu)?男(おとこ)：\nさっきここにいたけど...。Hồi nảy ở đây nhưng ...女(おんな)：\n電話(でんわ)なのに...。Điện thoại vậy mà...男(おとこ)：\nああ、外(そと)で車(くるま)を洗(あら)っているよ。A, đang rửa xe bên ngoài đấy!女(おんな)：\n車(くるま)を洗(あら)っているのはお父さんでしょう。Đang rửa xe là bố mà.男(おとこ)：\nああ、そうだった。お母(かあ)さんはさっき洗濯(せんたく)していたよ。A, đúng he. Mẹ thì lúc nảy giặt đồ mà.女(おんな)：\n今(いま)、どこにいるのかしら...。Bây giờ, ở đâu rồi...",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 13,
@@ -8112,8 +8100,7 @@
      ],
      "script": "男(おとこ)：\nはい、では撮(と)りますよ。Vâng, vậy sẽ chụp (ảnh) nhé.ああ、顔(かお)はまっすぐじゃなくて、A, cái mặt đừng có (nhìn) thẳng,少(すこ)し横(よこ)のほうを見(み)てください。mà hãy nhìn hướng ngang 1 chút.女(おんな)：\nはい。Vâng.男(おとこ)：\n笑(わら)ってくださいね。Hãy cười lên.あ、口(くち)を開(ひら)けないようにお願(ねが)いします。A, làm ơn đừng (cười) hở miệng.女(おんな)：\nはい。Vâng.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 14,
@@ -8172,8 +8159,7 @@
      ],
      "script": "女(おんな)：\n何(なん)の才能(さいのう)がありますか。(Bạn) có tài năng gì?あなたの長所(ちょうしょ)は何(なん)ですか。Sở trường của bạn là gì?ご趣味は何ですか。Sở thích của (bạn) là gì?",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 15,
@@ -8227,8 +8213,7 @@
      ],
      "script": "男(おとこ)：\nありがとうございました。Cảm ơn.お世話(せわ)になりました。Cảm ơn vì đã giúp đỡ.お邪魔(じゃま)しました。Đã làm phiền rồi.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 16,
@@ -8282,8 +8267,7 @@
      ],
      "script": "男(おとこ)：\n社長(しゃちょう)、おはよう。Giám đốc, chào.社長(しゃちょう)、おはようございます。Giám đốc, xin chào.社長(しゃちょう)、どうも。Giám đốc, chào.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 17,
@@ -8337,8 +8321,7 @@
      ],
      "script": "女(おんな)：\nもしもし、誰(だれ)ですか。Alo, ai vậy?名前(なまえ)は何(なん)ですか。Tên (bạn) là gì vậy?失礼ですが、どちら様でしょうか。Xin thất lễ, là vị nào vậy?",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 18,
@@ -8392,8 +8375,7 @@
      ],
      "script": "男(おとこ)：\nこんばんは。Chào buổi tối.さようなら。Tạm biệtおやすみなさい。Chúc ngủ ngon.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 2
+     "category": "choukai"
     },
     {
      "q_no": 19,
@@ -8441,8 +8423,7 @@
      ],
      "script": "女(おんな)：\nすみません。これはいくらですか。Xin lỗi. Cái này bao nhiêu tiền?",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 20,
@@ -8490,8 +8471,7 @@
      ],
      "script": "女(おんな)：\nすみません、お茶(ちゃ)をください。Xin lỗi, hãy cho (tui) trà.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 21,
@@ -8539,8 +8519,7 @@
      ],
      "script": "男(おとこ)：\nこのカバンはだれのですか。Cái cặp này là của ai vậy?",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 22,
@@ -8588,8 +8567,7 @@
      ],
      "script": "女(おんな)：\nあの方(かた)はどなたですか。Vị kia là vị nào vậy?",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 23,
@@ -8637,8 +8615,7 @@
      ],
      "script": "女(おんな)：\n朝食(ちょうしょく)は何(なに)にしますか。Ăn sáng thì sẽ chọn (món) gì?",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     },
     {
      "q_no": 24,
@@ -8686,8 +8663,7 @@
      ],
      "script": "女(おんな)：\nいつもお世話(せわ)になっています。Cảm ơn vì luôn giúp đỡ.",
      "script_translations": [],
-     "category": "choukai",
-     "missing_media": 1
+     "category": "choukai"
     }
    ],
    "categories": {
@@ -8698,9 +8674,11 @@
  "turn": "shin2",
  "year": null,
  "month": null,
+ "date_known": false,
  "exam_type": "textbook",
  "series": "shin",
  "series_no": 2,
+ "title": "新日本語N5_2",
  "total_questions": 91,
  "answered": 91,
  "answer_coverage": 1.0,
@@ -8709,5 +8687,5 @@
   "bunpou": 32,
   "choukai": 24
  },
- "media_missing": 35
+ "media_missing": 0
 }

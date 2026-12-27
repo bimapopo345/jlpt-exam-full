@@ -206,15 +206,32 @@ SECTION_MAP = [('moji_goi.html', 'moji_goi', '文字・語彙', 'Vocabulary'),
 SLUG_KIND = {'shin': 'textbook', 'zet': 'mock'}
 
 
+def load_titles():
+    """Titles harvested from the exam pages (recon/special_harvest.json)."""
+    p = 'recon/special_harvest.json'
+    if not os.path.exists(p):
+        return {}
+    try:
+        return {(m['level'], m['slug']): m.get('title', '')
+                for m in json.load(open(p, encoding='utf-8'))}
+    except Exception:
+        return {}
+
+
 def turn_meta(turn):
-    """Date turns are YYYYMM; the extra exams use slugs (shin1-8, zet1-3)."""
+    """Date turns are YYYYMM; the extra exams use slugs (shin1-8, zet1-3).
+
+    Slug exams are textbook/mock volumes (新日本語N4_1, 完全模試N4_1). The source
+    publishes no exam date for them, so year/month stay null while date_known
+    records that this is absent-by-design rather than a parsing gap.
+    """
     t = str(turn)
     if t.isdigit() and len(t) == 6:
         return {'turn': t, 'year': int(t[:4]), 'month': int(t[4:]),
-                'exam_type': 'official_past_paper'}
+                'date_known': True, 'exam_type': 'official_past_paper'}
     base = t.rstrip('0123456789') or t
     num = t[len(base):]
-    return {'turn': t, 'year': None, 'month': None,
+    return {'turn': t, 'year': None, 'month': None, 'date_known': False,
             'exam_type': SLUG_KIND.get(base, 'supplementary'),
             'series': base, 'series_no': int(num) if num.isdigit() else None}
 
@@ -226,6 +243,9 @@ def build_exam(level, turn, raw_dir):
         'sections': [],
     }
     exam.update(turn_meta(turn))
+    title = load_titles().get((level, str(turn)))
+    if title:
+        exam['title'] = title
     total = 0
     answered = 0
     for fname, key, label_jp, label_en in SECTION_MAP:

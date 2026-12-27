@@ -9984,6 +9984,7 @@
  "turn": "202112",
  "year": 2021,
  "month": 12,
+ "date_known": true,
  "exam_type": "official_past_paper",
  "total_questions": 104,
  "answered": 104,
