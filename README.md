@@ -861,7 +861,7 @@ from jlpt_api import (list_exams, pick_questions, to_quiz,
 | Fungsi | Kegunaan |
 |---|---|
 | `list_exams(level=None, exam_type=None)` | Daftar ujian: level, turn, tahun, tipe, jumlah soal |
-| `pick_questions(count, level, section, category, need_audio, need_image, exam_type, seed)` | Ambil N soal acak sesuai filter |
+| `pick_questions(count, level, section, category, need_audio, need_image, exam_type, seed, unique_exams)` | Ambil N soal acak sesuai filter |
 | `to_quiz(q, reveal=False)` | Payload siap kirim; kunci **disembunyikan** kecuali `reveal=True` |
 | `render_text(q)` | Render soal jadi teks (untuk chat) |
 | `check(q, picked)` | `True` bila jawaban benar |
@@ -877,9 +877,33 @@ qs = pick_questions(count=5, section='choukai', need_audio=True)
 # 2 soal kanji reading N1 dari kertas ujian resmi saja
 qs = pick_questions(count=2, level='n1', category='kanji_reading',
                     exam_type='official_past_paper')
+
+# hasil selalu sama untuk seed yang sama (berguna untuk unit test bot)
+qs = pick_questions(count=5, level='n4', seed=123)
 ```
 
-### 9.2 Ketersediaan media (terverifikasi)
+### 9.2 Perilaku acak (sudah diuji)
+
+Semua klaim di tabel ini berasal dari `examples/test_random.py` (11 kelompok uji, semuanya lulus).
+
+| Skenario | Cara memanggil | Perilaku terverifikasi |
+|---|---|---|
+| Acak satu level | `pick_questions(count=10, level='n3')` | 100% soal N3, tidak pernah bocor ke level lain |
+| Acak semua level | `pick_questions(count=10)` | 5 level terjangkau; 40 undian → 40 soal berbeda |
+| Jumlah soal | `count=1 / 3 / 7 / 25 / 50` | jumlah yang dikembalikan persis sama dengan permintaan |
+| Permintaan melebihi pool | `count=99999, level='n3'` | dikembalikan sebesar pool (3.147), tidak error |
+| Sebar antar kertas | `unique_exams=True` (default) | satu soal per kertas ujian, seluas mungkin |
+| Boleh satu kertas | `unique_exams=False` | acak murni dari seluruh pool, tetap tanpa duplikat |
+| Deterministik | `seed=123` | dua panggilan dengan seed sama → hasil identik |
+| Acak per bagian | `section='moji_goi' \| 'bunpou_dokkai' \| 'choukai'` | section terkunci tepat |
+| Acak per kategori | `category='kanji_reading'` dst. | kategori terkunci tepat |
+| Acak per tipe ujian | `exam_type='official_past_paper'` | hanya kertas resmi, tanpa textbook/mock |
+| Wajib ada audio | `need_audio=True` | semua soal punya file audio yang benar-benar ada di disk |
+| Wajib ada gambar | `need_image=True` | semua soal punya file gambar yang ada di disk |
+
+> **Kenapa ada `unique_exams`?** `q_id` hanya unik di dalam satu kertas ujian (`mg_1_1` ada di setiap ujian), jadi kunci global memakai `_uid` = `level:turn:q_id`, mis. `n2:201207:mg_1_1`. Mode default menyebar satu soal per kertas agar satu sesi kuis tidak didominasi satu ujian; kalau butuh 50 soal dari 32 kertas N2, sisa 18 soal diambil dari kertas yang sudah terpakai.
+
+### 9.3 Ketersediaan media (terverifikasi)
 
 | Level | Soal | Audio tersedia | Gambar tersedia | Punya `passage` |
 |---|---:|---:|---:|---:|
@@ -892,7 +916,7 @@ qs = pick_questions(count=2, level='n1', category='kanji_reading',
 
 Hanya **3 aset** yang hilang di server sumber (lihat §8.6). Semua soal lain bertanda `available: true`, jadi bot aman memanggil `need_audio=True` / `need_image=True` — filter itu otomatis membuang soal yang medianya tidak ada.
 
-### 9.3 Discord — slash command
+### 9.4 Discord — slash command
 
 ```python
 # pip install discord.py
@@ -992,7 +1016,7 @@ client.run(os.environ['DISCORD_TOKEN'])
 
 > Untuk jawaban yang dinilai otomatis, kirim soal satu per satu dan simpan `PENDING[message_id] = q['answer']`, lalu bandingkan pada `on_message`.
 
-### 9.4 Telegram (Node.js, Telegraf)
+### 9.5 Telegram (Node.js, Telegraf)
 
 ```javascript
 // npm i telegraf
@@ -1058,7 +1082,7 @@ bot.on('text', async ctx => {
 bot.launch();
 ```
 
-### 9.5 WhatsApp (whatsapp-web.js)
+### 9.6 WhatsApp (whatsapp-web.js)
 
 ```javascript
 // npm i whatsapp-web.js qrcode-terminal
@@ -1111,7 +1135,7 @@ client.on('message', async msg => {
 client.initialize();
 ```
 
-### 9.6 HTTP API (FastAPI) — dipakai lintas bot
+### 9.7 HTTP API (FastAPI) — dipakai lintas bot
 
 Kalau ingin satu backend untuk banyak bot, bungkus dataset jadi service:
 
@@ -1198,7 +1222,7 @@ curl -s -o audio.m4a \
   'localhost:8000/media/jlptn3aud/u201207/JLPTN3-201207-MD1%20(1).m4a'
 ```
 
-### 9.7 Kerangka bot Diskord minimal (proses sendiri)
+### 9.8 Kerangka bot Diskord minimal (proses sendiri)
 
 Kalau tidak ingin hosting server HTTP, bot bisa memuat `jlpt_api` langsung:
 
@@ -1213,7 +1237,7 @@ quiz = to_quiz(qs[0])
 print(quiz['stem'], quiz['options'], quiz['audio'])
 ```
 
-### 9.8 Tips operasional
+### 9.9 Tips operasional
 
 | Masalah | Solusi |
 |---|---|

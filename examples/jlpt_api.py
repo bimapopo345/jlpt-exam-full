@@ -73,6 +73,10 @@ def iter_questions(level=None, exam_type=None):
                     q['_turn'] = exam['turn']
                     q['_section'] = section['key']
                     q['_exam_type'] = exam.get('exam_type')
+                    # q_id is unique only INSIDE one exam (mg_1_1 exists in every
+                    # paper), so a global key needs level+turn too.
+                    q['_uid'] = '%s:%s:%s' % (exam['level'].lower(),
+                                              exam['turn'], q['q_id'])
                     yield q
 
 
@@ -86,7 +90,7 @@ def _has_media(q, need_audio=False, need_image=False):
 
 def pick_questions(count=1, level=None, section=None, category=None,
                    need_audio=False, need_image=False, exam_type=None,
-                   seed=None):
+                   seed=None, unique_exams=True):
     """Ambil `count` soal acak sesuai filter.
 
     count      : jumlah soal yang diminta
@@ -97,6 +101,11 @@ def pick_questions(count=1, level=None, section=None, category=None,
     need_image : hanya soal yang gambarnya tersedia lokal
     exam_type  : 'official_past_paper' | 'textbook' | 'mock'
     seed       : int untuk hasil deterministik (testing)
+    unique_exams: True = satu ujian hanya menyumbang satu soal, sehingga
+                 satu sesi kuis tidak dipenuhi soal dari satu kertas saja
+
+    Catatan: q_id unik hanya di dalam satu ujian (mg_1_1 ada di setiap kertas),
+    jadi kunci global memakai `_uid` = level:turn:q_id.
     """
     rnd = random.Random(seed)
     pool = [q for q in iter_questions(level, exam_type)
@@ -105,13 +114,41 @@ def pick_questions(count=1, level=None, section=None, category=None,
             and _has_media(q, need_audio, need_image)]
     if not pool:
         raise LookupError('tidak ada soal yang cocok dengan filter')
-    return rnd.sample(pool, min(count, len(pool)))
+
+    if not unique_exams:
+        return rnd.sample(pool, min(count, len(pool)))
+
+    # Acak seluruh pool, lalu ambil satu soal per ujian sampai `count` penuh.
+    # Ujian yang soalnya sudah terpakai dilewati, jadi hasilnya selalu unik dan
+    # tersebar antar kertas ujian.
+    rnd.shuffle(pool)
+    picked, used_exams = [], set()
+    for q in pool:
+        exam_key = (q['_level'], q['_turn'])
+        if exam_key in used_exams:
+            continue
+        used_exams.add(exam_key)
+        picked.append(q)
+        if len(picked) == count:
+            break
+    # Kalau permintaan melebihi jumlah ujian yang tersedia, sisa diisi soal lain
+    # agar count tetap terpenuhi.
+    if len(picked) < count:
+        taken = {q['_uid'] for q in picked}
+        for q in pool:
+            if q['_uid'] in taken:
+                continue
+            picked.append(q)
+            if len(picked) == count:
+                break
+    return picked
 
 
 def to_quiz(q, reveal=False):
     """Bentuk payload siap kirim ke chat. Kunci disembunyikan kecuali reveal."""
     payload = {
         'id': q['q_id'],
+        'uid': q.get('_uid'),
         'level': q['_level'],
         'turn': q['_turn'],
         'section': q['_section'],
