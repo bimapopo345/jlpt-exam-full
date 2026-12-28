@@ -30,12 +30,16 @@ def resolve_audio(url):
     return None, direct
 
 
-def classify(section_key, mondai, title):
+def classify(section_key, mondai, title, subgroup=None):
     """Map 問題N -> fine-grained JLPT category.
 
     Official JLPT structure:
       N1/N2  : 文字・語彙 (kanji reading, kanji writing, goi) / 文法・読解 / 聴解
       N3-N5  : 文字・語彙 (kanji reading, kanji writing, goi) / 文法・読解 / 聴解
+
+    The 問題 title alone is not reliable: 問題13 is "下を読んで…" (no 文章 /
+    パッセージ keyword) yet is a dokkai block. The per-question subgroup scraped
+    from data-examtype is the authoritative signal.
     """
     t = title or ''
     if section_key == 'moji_goi':
@@ -49,6 +53,10 @@ def classify(section_key, mondai, title):
             return 'goi_meaning'
         return 'goi'
     if section_key == 'bunpou_dokkai':
+        # dkType blocks are reading comprehension regardless of the wording of
+        # the 問題 heading (問題13 uses "下を読んで…" with no 文章/パッセージ).
+        if subgroup == 'dokkai':
+            return 'dokkai_passage'
         if '★' in t:
             return 'bunpou_ordering'        # 文の組み立て
         if '文章' in t or 'パッセージ' in t:
@@ -90,7 +98,8 @@ def main():
             counts = collections.Counter()
             for s in e['sections']:
                 for q in s['questions']:
-                    cat = classify(s['key'], q['mondai'], q['mondai_title'])
+                    cat = classify(s['key'], q['mondai'], q['mondai_title'],
+                                   q.get('subgroup'))
                     q['category'] = cat
                     counts[cat] += 1
                     grand[cat] += 1
@@ -122,7 +131,8 @@ def main():
                         missing_total += miss
                         q['missing_media'] = miss
                 s['categories'] = dict(collections.Counter(
-                    classify(s['key'], q['mondai'], q['mondai_title']) for q in s['questions']))
+                    classify(s['key'], q['mondai'], q['mondai_title'], q.get('subgroup'))
+                    for q in s['questions']))
             e['category_counts'] = dict(counts)
             e['media_missing'] = sum(q.get('missing_media', 0) for s in e['sections'] for q in s['questions'])
             with open(p, 'w', encoding='utf-8') as f:

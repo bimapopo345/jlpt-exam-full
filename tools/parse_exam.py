@@ -131,12 +131,67 @@ def options_of(block):
     return opts
 
 
-def passage_of(block):
-    """dokkai reading passage, if present."""
-    m = re.search(r'<div class="jlpt-dk-[a-z]*passage[^"]*">(.*?)</div>', block, re.S)
-    if m:
-        return clean(m.group(1)), translations(m.group(1))
-    return None, []
+# Paragraph classes that are metadata, not question content.
+HEADER_PARAS = ('jlpt_ques_tit', 'jlpt_quest_num', 'jlpt_renshuu')
+# Paragraph classes that carry the dokkai reading body.
+PASSAGE_CLASSES = ('jlpt-dk-indent', 'jlpt-dk-khung')
+
+
+def _split_paras(body):
+    """Yield (outer_html, inner_html, class_attr) for every top-level <p>/<div>.
+
+    The source nests paragraphs inside <div class="jlpt-dk-khung">, so this walks
+    the markup instead of assuming a flat <p> list.
+    """
+    for m in re.finditer(
+            r'<(p|div)\b([^>]*)>(.*?)</\1>', body, re.S):
+        attrs = m.group(2)
+        cm = re.search(r'class="([^"]*)"', attrs)
+        yield m.group(0), m.group(3), (cm.group(1) if cm else '')
+
+
+def split_stem_passage(body, section_key, is_dokkai=False):
+    """Separate the reading passage from the question stem.
+
+    Rules derived from the source markup:
+      * 問題/もんだい titles       -> dropped (kept in mondai_title)
+      * class jlpt-dk-indent/khung -> passage (even when split over many <p>)
+      * plain <p> before the first 問題-badge paragraph, ONLY inside a dkType
+        block                     -> passage (older papers skip the class)
+      * everything else           -> stem
+
+    The plain-paragraph rule must stay scoped to dkType blocks: bunpou 会話
+    questions also start with unclassed dialogue paragraphs, and treating those
+    as a passage would strip the conversation out of the question stem.
+    """
+    stem_parts, pass_parts, pass_tr = [], [], []
+    seen_badge = False
+    for outer, inner, cls in _split_paras(body):
+        if any(h in cls for h in HEADER_PARAS):
+            continue
+        # jlpt-dk-indent is also used for 会話 dialogue inside bunpou questions
+        # (verified on bp_5_31 / bp_6_37 of N1 201007), so the class alone does
+        # not mean "reading passage" - the block has to be a dkType block.
+        is_passage = is_dokkai and any(p in cls for p in PASSAGE_CLASSES)
+        has_badge = 'j-waku-q' in inner or 'j-ck-bango' in inner
+
+        if is_passage:
+            pass_parts.append(inner)
+            pass_tr.extend(translations(inner))
+            continue
+        if has_badge:
+            seen_badge = True
+            stem_parts.append(outer)
+            continue
+        # plain paragraph: only inside a dkType block, before the badge
+        if is_dokkai and not seen_badge and 'j-tool' in inner:
+            pass_parts.append(inner)
+            pass_tr.extend(translations(inner))
+            continue
+        stem_parts.append(outer)
+
+    passage = clean('\n'.join(pass_parts)) if pass_parts else None
+    return '\n'.join(stem_parts), passage, pass_tr
 
 
 def script_of(block):
@@ -155,10 +210,7 @@ def parse_section(html, section_key):
             mondai, mondai_title = num, title
 
         qt = re.search(r'<div class="examQuestionText">(.*?)</div>\s*<ol', b, re.S)
-        stem_html = qt.group(1) if qt else ''
-        stem_html = re.sub(r'<p class="jlpt_ques_tit">.*?</p>', '', stem_html, flags=re.S)
-        stem_html = re.sub(r'<p class="jlpt_quest_num">.*?</p>', '', stem_html, flags=re.S)
-        stem_html = re.sub(r'<p class="jlpt_renshuu">.*?</p>', '', stem_html, flags=re.S)
+        body_html = qt.group(1) if qt else ''
 
         opts = options_of(b)
         if not opts:
@@ -176,11 +228,23 @@ def parse_section(html, section_key):
             subgroup = {'mgType': 'moji_goi', 'bpType': 'bunpou',
                         'dkType': 'dokkai', 'ckType': 'choukai'}.get(sg.group(1), sg.group(1))
 
+        # Stable unique identifier within the exam. The source names each radio
+        # group "<section>_<mondai>_<qno>" (mg_1_1, bp_2_18, ck_4_11) and the
+        # diagnostic pass found 0 blocks without it and 0 duplicates.
+        nm = re.search(r'class="examQuestionInput"[^>]*\bname="([^"]+)"', b)
+        if nm:
+            q_id = nm.group(1)
+        else:
+            mondai_no = re.sub(r'\D', '', mondai or '') or '0'
+            q_id = '%s_%s_%s' % (section_key, mondai_no, qno)
+
         answer = next((o['value'] for o in opts if o['correct']), None)
-        passage, passage_tr = passage_of(b)
+        stem_html, passage, passage_tr = split_stem_passage(
+            body_html, section_key, is_dokkai=(subgroup == 'dokkai'))
         script, script_tr = script_of(b)
 
         qs.append({
+            'q_id': q_id,
             'q_no': qno,
             'mondai': mondai,
             'mondai_title': mondai_title,
@@ -191,7 +255,7 @@ def parse_section(html, section_key):
             'passage_translations': passage_tr,
             'options': opts,
             'answer': answer,
-            'images': images(b),
+            'images': images(body_html),
             'audio': audios(b),
             'script': script,
             'script_translations': script_tr,
