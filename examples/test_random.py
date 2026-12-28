@@ -122,5 +122,102 @@ for _ in range(60):
 print('  60 undian:', dict(sorted(dist.items())))
 check('semua 5 level muncul', len(dist) == 5, '-> %d level' % len(dist))
 
+
+def exams_in_pool(level=None, section=None, category=None):
+    """Jumlah kertas ujian berbeda yang masih punya soal setelah filter."""
+    keys = set()
+    for q in iter_questions(level):
+        if section is not None and q['_section'] != section:
+            continue
+        if category is not None and q['category'] != category:
+            continue
+        keys.add((q['_level'], q['_turn']))
+    return len(keys)
+
+
+print('\n=== 12. unique_exams LINTAS SECTION & KATEGORI ===')
+# Selama jumlah kertas >= count, setiap soal harus dari kertas berbeda.
+for sec in ('moji_goi', 'bunpou_dokkai', 'choukai'):
+    n_exams = exams_in_pool('n3', section=sec)
+    want = min(20, n_exams)
+    qs = pick_questions(count=want, level='n3', section=sec)
+    exams = {(q['_level'], q['_turn']) for q in qs}
+    check('section=%s: 1 soal/kertas pada %d kertas' % (sec, want),
+          len(exams) == want and {q['_section'] for q in qs} == {sec},
+          '-> %d kertas / %d soal (pool %d kertas)'
+          % (len(exams), len(qs), n_exams))
+
+# Tidak semua kategori ada di semua level (kanji_writing hanya N2/N3), jadi
+# level diambil dari data, bukan hardcode. Satu kali pindai untuk semua kategori.
+CAT_LEVELS = collections.defaultdict(set)
+for q in iter_questions():
+    CAT_LEVELS[q['category']].add(q['_level'].lower())
+
+for cat in ('kanji_reading', 'kanji_writing', 'bunpou_ordering',
+            'dokkai_passage', 'goi_meaning'):
+    lv = sorted(CAT_LEVELS[cat])[0]
+    n_exams = exams_in_pool(lv, category=cat)
+    want = min(20, n_exams)
+    qs = pick_questions(count=want, level=lv, category=cat)
+    exams = {(q['_level'], q['_turn']) for q in qs}
+    check('category=%s (%s): 1 soal/kertas pada %d kertas' % (cat, lv.upper(), want),
+          len(exams) == want and {q['category'] for q in qs} == {cat},
+          '-> %d kertas / %d soal (pool %d kertas)'
+          % (len(exams), len(qs), n_exams))
+
+# Kombinasi dua filter sekaligus.
+n_exams = exams_in_pool('n2', section='choukai', category='choukai')
+want = min(20, n_exams)
+qs = pick_questions(count=want, level='n2', section='choukai',
+                    category='choukai')
+exams = {(q['_level'], q['_turn']) for q in qs}
+check('N2 choukai+choukai: 1 soal/kertas', len(exams) == want,
+      '-> %d kertas / %d soal (pool %d kertas)'
+      % (len(exams), len(qs), n_exams))
+
+print('\n=== 13. COUNT BESAR & PERILAKU FALLBACK ===')
+for lv, n in (('n5', 500), ('n5', 1000), ('n1', 1000), ('n4', 500)):
+    qs = pick_questions(count=n, level=lv)
+    uids = [q['_uid'] for q in qs]
+    exams = [(q['_level'], q['_turn']) for q in qs]
+    n_exams = len({e for e in exams})
+    pool = sum(1 for _ in iter_questions(lv))
+    # Semua kertas terpakai dulu, baru sisa diisi ulang dari kertas yang ada.
+    check('%s count=%d -> penuh & tanpa duplikat' % (lv.upper(), n),
+          len(qs) == min(n, pool) and len(uids) == len(set(uids)),
+          '-> %d soal, %d unik, %d kertas (pool %d soal)'
+          % (len(qs), len(set(uids)), n_exams, pool))
+    check('%s count=%d -> semua kertas terpakai sebelum fallback' % (lv.upper(), n),
+          n_exams == min(n, pool, len({(q['_level'], q['_turn'])
+                                       for q in iter_questions(lv)})),
+          '-> %d kertas terpakai' % n_exams)
+
+# Fallback benar-benar menyebar rata: 500 soal dari 12 kertas N5 tidak boleh
+# menumpuk di satu kertas saja.
+qs = pick_questions(count=500, level='n5')
+per_exam = collections.Counter((q['_level'], q['_turn']) for q in qs)
+top = max(per_exam.values())
+avg = 500 / len(per_exam)
+check('fallback menyebar rata (maks <= 2x rata-rata)', top <= 2 * avg,
+      '-> maks %d/kertas, rata-rata %.1f, %d kertas'
+      % (top, avg, len(per_exam)))
+
+# count besar dengan filter section tetap terkunci dan unik.
+qs = pick_questions(count=500, section='choukai')
+uids = [q['_uid'] for q in qs]
+check('count=500 section=choukai -> terkunci & unik',
+      len(qs) == 500 and len(uids) == len(set(uids))
+      and {q['_section'] for q in qs} == {'choukai'},
+      '-> %d soal, %d unik' % (len(qs), len(set(uids))))
+
+# count besar dengan unique_exams=False harus tetap unik (sample tanpa
+# pengembalian), dan hasilnya berbeda dari mode default.
+a = [q['_uid'] for q in pick_questions(count=300, level='n2')]
+b = [q['_uid'] for q in pick_questions(count=300, level='n2',
+                                       unique_exams=False)]
+check('mode default vs unique_exams=False berbeda',
+      a != b and len(b) == len(set(b)),
+      '-> %d vs %d soal, %d unik' % (len(a), len(b), len(set(b))))
+
 print('\n' + ('SEMUA UJI ACAK LULUS' if not FAIL else 'GAGAL: %s' % FAIL))
 sys.exit(1 if FAIL else 0)

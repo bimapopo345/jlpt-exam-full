@@ -884,7 +884,12 @@ qs = pick_questions(count=5, level='n4', seed=123)
 
 ### 9.2 Perilaku acak (sudah diuji)
 
-Semua klaim di tabel ini berasal dari `examples/test_random.py` (11 kelompok uji, semuanya lulus).
+Semua klaim di tabel ini berasal dari `examples/test_random.py` (13 kelompok uji, semuanya lulus). Jalankan sendiri dengan:
+
+```bash
+py examples/test_random.py      # 13 kelompok uji acak
+py examples/test_jlpt_api.py    # smoke test API bot
+```
 
 | Skenario | Cara memanggil | Perilaku terverifikasi |
 |---|---|---|
@@ -892,7 +897,13 @@ Semua klaim di tabel ini berasal dari `examples/test_random.py` (11 kelompok uji
 | Acak semua level | `pick_questions(count=10)` | 5 level terjangkau; 40 undian → 40 soal berbeda |
 | Jumlah soal | `count=1 / 3 / 7 / 25 / 50` | jumlah yang dikembalikan persis sama dengan permintaan |
 | Permintaan melebihi pool | `count=99999, level='n3'` | dikembalikan sebesar pool (3.147), tidak error |
+| Count besar (fallback) | `count=500 / 1000` | penuh tanpa duplikat: N5 500 & 1000, N1 1000, N4 500 — semua `_uid` unik |
+| Fallback pakai semua kertas dulu | `count=1000, level='n5'` | 12 kertas N5 terpakai semuanya sebelum mengulang kertas |
+| Fallback menyebar rata | `count=500, level='n5'` | maks 51 soal/kertas, rata-rata 41,7 pada 12 kertas (tidak menumpuk) |
 | Sebar antar kertas | `unique_exams=True` (default) | satu soal per kertas ujian, seluas mungkin |
+| Sebar + filter bagian | `section='moji_goi' \| 'bunpou_dokkai' \| 'choukai'` | tetap 1 soal/kertas: 20 soal dari 20 kertas berbeda (pool 31 kertas N3) |
+| Sebar + filter kategori | `category='kanji_reading'` dst. | tetap 1 soal/kertas: 20 soal dari 20 kertas (N1 kanji_reading, dokkai_passage, goi_meaning, bunpou_ordering) |
+| Sebar + dua filter | `level='n2', section='choukai', category='choukai'` | 20 soal dari 20 kertas, kedua filter tetap terkunci |
 | Boleh satu kertas | `unique_exams=False` | acak murni dari seluruh pool, tetap tanpa duplikat |
 | Deterministik | `seed=123` | dua panggilan dengan seed sama → hasil identik |
 | Acak per bagian | `section='moji_goi' \| 'bunpou_dokkai' \| 'choukai'` | section terkunci tepat |
