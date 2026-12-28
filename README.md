@@ -20,7 +20,7 @@ Dirancang untuk **bot komunitas** (Discord / Telegram / WhatsApp), aplikasi kuis
 6. [Cookbook — Resep Siap Pakai](#6-cookbook--resep-siap-pakai)
 7. [Filter & Pencarian](#7-filter--pencarian)
 8. [Media: Gambar & Audio](#8-media-gambar--audio)
-9. [Contoh Bot](#9-contoh-bot)
+9. [Bangun Bot](#9-bangun-bot)
 10. [Cakupan Tahun & Level](#10-cakupan-tahun--level)
 11. [Sumber Data & Metode](#11-sumber-data--metode)
 12. [FAQ](#12-faq)
@@ -846,80 +846,153 @@ Daftarnya di [`json/_missing_media.json`](json/_missing_media.json). Semua soal 
 
 ---
 
-## 9. Contoh Bot
+## 9. Bangun Bot
 
-### 9.1 Discord.py — kuis interaktif
+Semua contoh di bagian ini memakai **`examples/jlpt_api.py`** — helper ~200 baris tanpa dependency, yang sudah menangani pemilihan soal, filter, dan pengambilan media.
+
+```python
+import sys; sys.path.insert(0, 'examples')
+from jlpt_api import (list_exams, pick_questions, to_quiz,
+                      render_text, check, stats)
+```
+
+### 9.1 Fungsi yang tersedia
+
+| Fungsi | Kegunaan |
+|---|---|
+| `list_exams(level=None, exam_type=None)` | Daftar ujian: level, turn, tahun, tipe, jumlah soal |
+| `pick_questions(count, level, section, category, need_audio, need_image, exam_type, seed)` | Ambil N soal acak sesuai filter |
+| `to_quiz(q, reveal=False)` | Payload siap kirim; kunci **disembunyikan** kecuali `reveal=True` |
+| `render_text(q)` | Render soal jadi teks (untuk chat) |
+| `check(q, picked)` | `True` bila jawaban benar |
+| `stats()` | Ringkasan ketersediaan media per level |
+
+```python
+# 3 soal acak N3
+qs = pick_questions(count=3, level='n3')
+
+# 5 soal listening yang audionya tersedia lokal
+qs = pick_questions(count=5, section='choukai', need_audio=True)
+
+# 2 soal kanji reading N1 dari kertas ujian resmi saja
+qs = pick_questions(count=2, level='n1', category='kanji_reading',
+                    exam_type='official_past_paper')
+```
+
+### 9.2 Ketersediaan media (terverifikasi)
+
+| Level | Soal | Audio tersedia | Gambar tersedia | Punya `passage` |
+|---|---:|---:|---:|---:|
+| N1 | 3.301 | 1.069 / 1.069 | 37 / 37 | 767 |
+| N2 | 3.334 | 954 / 955 | 59 / 59 | 649 |
+| N3 | 3.147 | 866 / 866 | 240 / 240 | 493 |
+| N4 | 1.755 | 532 / 532 | 233 / 233 | 172 |
+| N5 | 1.044 | 288 / 288 | 166 / 168 | 68 |
+| **Total** | **12.581** | **3.709 / 3.710** | **735 / 737** | **2.149** |
+
+Hanya **3 aset** yang hilang di server sumber (lihat §8.6). Semua soal lain bertanda `available: true`, jadi bot aman memanggil `need_audio=True` / `need_image=True` — filter itu otomatis membuang soal yang medianya tidak ada.
+
+### 9.3 Discord — slash command
 
 ```python
 # pip install discord.py
-import discord, json, glob, random, os
+import os, sys, discord
+from discord import app_commands
+
+sys.path.insert(0, 'examples')
+from jlpt_api import pick_questions, to_quiz, check
 
 intents = discord.Intents.default()
-intents.message_content = True
 client = discord.Client(intents=intents)
+tree = app_commands.CommandTree(client)
 
-_cache = {}
+# state sederhana: pesan_id -> jawaban
+PENDING = {}
 
-def load_exam(level, turn):
-    key = (level, turn)
-    if key not in _cache:
-        _cache[key] = json.load(open(f'json/{level}/{turn}.json', encoding='utf-8'))
-    return _cache[key]
+LEVELS = [
+    app_commands.Choice(name='N1', value='n1'),
+    app_commands.Choice(name='N2', value='n2'),
+    app_commands.Choice(name='N3', value='n3'),
+    app_commands.Choice(name='N4', value='n4'),
+    app_commands.Choice(name='N5', value='n5'),
+]
 
-def pick_question():
-    paths = [p for p in glob.glob('json/*/*.json')
-             if not os.path.basename(p).startswith('_')]
-    exam = json.load(open(random.choice(paths), encoding='utf-8'))
-    s = random.choice(exam['sections'])
-    return exam, s, random.choice(s['questions'])
+SECTIONS = [
+    app_commands.Choice(name='Semua', value='all'),
+    app_commands.Choice(name='文字・語彙 (kosakata)', value='moji_goi'),
+    app_commands.Choice(name='文法・読解 (tata bahasa & bacaan)', value='bunpou_dokkai'),
+    app_commands.Choice(name='聴解 (listening)', value='choukai'),
+]
+
 
 @client.event
 async def on_ready():
+    await tree.sync()
     print('bot siap:', client.user)
 
-@client.event
-async def on_message(msg):
-    if msg.author.bot:
+
+@tree.command(name='quiz', description='Soal JLPT acak')
+@app_commands.describe(level='Level JLPT', jumlah='Berapa soal (1-25)',
+                       bagian='Bagian ujian', audio='Sertakan audio')
+@app_commands.choices(level=LEVELS, bagian=SECTIONS)
+async def quiz(interaction: discord.Interaction,
+               level: app_commands.Choice[str] = None,
+               jumlah: int = 1,
+               bagian: app_commands.Choice[str] = None,
+               audio: bool = False):
+    await interaction.response.defer(thinking=True)
+
+    jumlah = max(1, min(jumlah, 25))
+    section = None if (not bagian or bagian.value == 'all') else bagian.value
+    lvl = level.value if level else None
+
+    try:
+        qs = pick_questions(count=jumlah, level=lvl, section=section,
+                            need_audio=audio)
+    except LookupError:
+        await interaction.followup.send('Tidak ada soal yang cocok dengan filter itu.')
         return
-    if msg.content == '!quiz':
-        exam, section, q = pick_question()
-        lines = [f"**{exam['level']} {exam['turn']} — {section['label_jp']}**",
-                 f"`{q['mondai']}` {q['mondai_title']}", '', q['stem'], '']
-        for o in q['options']:
-            lines.append(f"**{o['value']}.** {o['text']}")
-        lines.append('')
-        lines.append('Jawab dengan angka. Batas 30 detik.')
 
-        # kirim audio bila ada
+    for q in qs:
+        payload = to_quiz(q)                    # kunci tidak ikut terkirim
+        PENDING[str(interaction.id) + q['id']] = q['answer']
+
+        lines = [f"**{payload['level'].upper()} {payload['turn']} — {payload['section']}**",
+                 f"`{payload['mondai']}` {payload['mondai_title'] or ''}", '']
+        if payload['passage']:
+            lines += [payload['passage'][:1200], '']
+        lines += [payload['stem'], '']
+        lines += [f"**{o['value']}.** {o['text']}" for o in payload['options']]
+        lines += ['', f"Jawab 1-{payload['option_count']}"]
+
         files = []
-        for a in q.get('audio', []):
-            if a['available'] and os.path.exists(a['local']):
-                files.append(discord.File(a['local']))
+        for path in payload['audio'] + payload['images']:
+            if os.path.exists(path):
+                files.append(discord.File(path))
 
-        await msg.channel.send('\n'.join(lines)[:1990], files=files)
+        await interaction.followup.send('\n'.join(lines)[:1990], files=files)
 
-        def check(m):
-            return m.author == msg.author and m.content.strip() in ('1','2','3','4')
+        if payload['script']:
+            await interaction.followup.send(f"||**Transkrip:** {payload['script'][:1500]}||")
 
-        try:
-            reply = await client.wait_for('message', timeout=30.0, check=check)
-        except Exception:
-            await msg.channel.send(f"⏰ Waktu habis. Jawaban: **{q['answer']}**")
-            return
 
-        if int(reply.content) == q['answer']:
-            await msg.channel.send(f"✅ Benar! **{q['answer']}. {q['options'][q['answer']-1]['text']}**")
-        else:
-            await msg.channel.send(
-                f"❌ Salah. Jawaban: **{q['answer']}. {q['options'][q['answer']-1]['text']}**")
+@tree.command(name='info', description='Statistik dataset')
+async def info(interaction: discord.Interaction):
+    s = stats()
+    lines = ['**JLPT Exam Full**', '']
+    for lv, r in s.items():
+        lines.append(f"`{lv.upper()}` {r['questions']} soal · "
+                     f"audio {r['audio_ok']}/{r['audio']} · "
+                     f"gambar {r['images_ok']}/{r['images']}")
+    await interaction.response.send_message('\n'.join(lines))
 
-        if q.get('script'):
-            await msg.channel.send(f"**Transkrip:**\n{q['script'][:1500]}")
 
-client.run('TOKEN_DISCORD')
+client.run(os.environ['DISCORD_TOKEN'])
 ```
 
-### 9.2 Telegram (Node.js, Telegraf)
+> Untuk jawaban yang dinilai otomatis, kirim soal satu per satu dan simpan `PENDING[message_id] = q['answer']`, lalu bandingkan pada `on_message`.
+
+### 9.4 Telegram (Node.js, Telegraf)
 
 ```javascript
 // npm i telegraf
@@ -928,44 +1001,64 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const bot = new Telegraf(process.env.BOT_TOKEN);
-const dirs = ['n1','n2','n3','n4','n5'];
+const LEVELS = ['n1', 'n2', 'n3', 'n4', 'n5'];
+const sessions = new Map();          // chatId -> { answer, options }
 
-function randomExam() {
-  const lv = dirs[Math.floor(Math.random() * dirs.length)];
-  const files = fs.readdirSync(path.join('json', lv))
-    .filter(f => f.endsWith('.json') && !f.startsWith('_'));
-  const f = files[Math.floor(Math.random() * files.length)];
-  return JSON.parse(fs.readFileSync(path.join('json', lv, f), 'utf8'));
-}
-
-bot.command('quiz', async ctx => {
-  const exam = randomExam();
+function randomQuestion(level) {
+  const lv = level || LEVELS[Math.floor(Math.random() * LEVELS.length)];
+  const dir = path.join('json', lv);
+  const files = fs.readdirSync(dir).filter(f => f.endsWith('.json') && !f.startsWith('_'));
+  const exam = JSON.parse(
+    fs.readFileSync(path.join(dir, files[Math.floor(Math.random() * files.length)]), 'utf8')
+  );
   const section = exam.sections[Math.floor(Math.random() * exam.sections.length)];
   const q = section.questions[Math.floor(Math.random() * section.questions.length)];
+  return { exam, section, q };
+}
 
-  const opts = q.options.map(o => `${o.value}. ${o.text}`).join('\n');
-  await ctx.reply(`${exam.level} ${exam.turn} — ${q.mondai}\n\n${q.stem}\n\n${opts}`);
+// /quiz [level] [jumlah]
+bot.command('quiz', async ctx => {
+  const [, lv, n] = ctx.message.text.split(' ');
+  const count = Math.max(1, Math.min(Number(n) || 1, 10));
+  const level = LEVELS.includes((lv || '').toLowerCase()) ? lv.toLowerCase() : null;
 
-  const audio = q.audio.find(a => a.available);
-  if (audio && fs.existsSync(audio.local)) {
-    await ctx.replyWithAudio(Input.fromLocalFile(audio.local));
+  for (let i = 0; i < count; i++) {
+    const { exam, section, q } = randomQuestion(level);
+
+    let text = `*${exam.level} ${exam.turn}* — ${q.mondai}\n\n`;
+    if (q.passage) text += `${q.passage.slice(0, 900)}\n\n`;
+    text += `${q.stem}\n\n`;
+    text += q.options.map(o => `${o.value}. ${o.text}`).join('\n');
+    text += `\n\n_Jawab 1-${q.options.length}_`;
+
+    await ctx.replyWithMarkdown(text);
+
+    const audio = q.audio.find(a => a.available && fs.existsSync(a.local));
+    if (audio) await ctx.replyWithAudio(Input.fromLocalFile(audio.local));
+
+    const img = q.images.find(i => i.available && fs.existsSync(i.local));
+    if (img) await ctx.replyWithPhoto(Input.fromLocalFile(img.local));
+
+    sessions.set(ctx.chat.id, { answer: q.answer, total: q.options.length });
   }
-
-  ctx.session = { answer: q.answer };
 });
 
 bot.on('text', async ctx => {
+  const s = sessions.get(ctx.chat.id);
+  if (!s) return;
   const picked = Number(ctx.message.text);
-  const answer = ctx.session?.answer;
-  if (!answer) return;
-  await ctx.reply(picked === answer ? `✅ Benar (${answer})` : `❌ Salah, jawaban ${answer}`);
-  ctx.session = null;
+  if (!Number.isInteger(picked) || picked < 1 || picked > s.total) return;
+
+  await ctx.reply(picked === s.answer
+    ? `✅ Benar! Jawaban ${s.answer}`
+    : `❌ Salah. Jawaban ${s.answer}`);
+  sessions.delete(ctx.chat.id);
 });
 
 bot.launch();
 ```
 
-### 9.3 WhatsApp (whatsapp-web.js)
+### 9.5 WhatsApp (whatsapp-web.js)
 
 ```javascript
 // npm i whatsapp-web.js qrcode-terminal
@@ -974,86 +1067,109 @@ const fs = require('fs');
 const path = require('path');
 
 const client = new Client({ authStrategy: new LocalAuth() });
-const levels = ['n1','n2','n3','n4','n5'];
+const LEVELS = ['n1', 'n2', 'n3', 'n4', 'n5'];
+
+async function buildQuiz(level, count) {
+  const out = [];
+  for (let i = 0; i < count; i++) {
+    const lv = level || LEVELS[Math.floor(Math.random() * LEVELS.length)];
+    const dir = path.join('json', lv);
+    const files = fs.readdirSync(dir).filter(f => f.endsWith('.json') && !f.startsWith('_'));
+    const exam = JSON.parse(
+      fs.readFileSync(path.join(dir, files[Math.floor(Math.random() * files.length)]), 'utf8')
+    );
+    const s = exam.sections[Math.floor(Math.random() * exam.sections.length)];
+    const q = s.questions[Math.floor(Math.random() * s.questions.length)];
+    out.push({ exam, q });
+  }
+  return out;
+}
 
 client.on('message', async msg => {
-  if (msg.body !== '!jlpt') return;
+  const m = msg.body.match(/^!jlpt(?:\s+(n[1-5]))?(?:\s+(\d+))?$/i);
+  if (!m) return;
 
-  const lv = levels[Math.floor(Math.random() * levels.length)];
-  const files = fs.readdirSync(path.join('json', lv))
-    .filter(f => f.endsWith('.json') && !f.startsWith('_'));
-  const exam = JSON.parse(
-    fs.readFileSync(path.join('json', lv, files[Math.floor(Math.random() * files.length)]), 'utf8')
-  );
+  const level = m[1] ? m[1].toLowerCase() : null;
+  const count = Math.max(1, Math.min(Number(m[2]) || 1, 5));
 
-  const s = exam.sections[Math.floor(Math.random() * exam.sections.length)];
-  const q = s.questions[Math.floor(Math.random() * s.questions.length)];
+  for (const { exam, q } of await buildQuiz(level, count)) {
+    let text = `*${exam.level} ${exam.turn}* — ${q.mondai}\n\n`;
+    if (q.passage) text += `${q.passage.slice(0, 800)}\n\n`;
+    text += `${q.stem}\n\n`;
+    text += q.options.map(o => `${o.value}. ${o.text}`).join('\n');
+    text += `\n\n_Jawab 1-${q.options.length}_`;
+    await msg.reply(text);
 
-  let text = `*${exam.level} ${exam.turn}* — ${q.mondai}\n\n${q.stem}\n\n`;
-  text += q.options.map(o => `${o.value}. ${o.text}`).join('\n');
-  text += `\n\n_Jawab dengan angka 1-${q.options.length}_`;
-  await msg.reply(text);
+    const a = q.audio.find(x => x.available);
+    if (a && fs.existsSync(a.local)) await msg.reply(MessageMedia.fromFilePath(a.local));
 
-  const a = q.audio.find(x => x.available);
-  if (a) {
-    const media = MessageMedia.fromFilePath(a.local);
-    await msg.reply(media);
+    const i = q.images.find(x => x.available);
+    if (i && fs.existsSync(i.local)) await msg.reply(MessageMedia.fromFilePath(i.local));
   }
 });
 
 client.initialize();
 ```
 
-### 9.4 HTTP API tipis (FastAPI)
+### 9.6 HTTP API (FastAPI) — dipakai lintas bot
 
-Kalau bot butuh endpoint, bungkus dataset dengan server kecil:
+Kalau ingin satu backend untuk banyak bot, bungkus dataset jadi service:
 
 ```python
 # pip install fastapi uvicorn
-import json, glob, os, random
+import os, sys, json
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 
-app = FastAPI(title='JLPT Dataset API')
+sys.path.insert(0, 'examples')
+from jlpt_api import (list_exams, load_exam, pick_questions,
+                      to_quiz, check)
 
-def exam_path(level: str, turn: str) -> str:
-    p = f'json/{level.lower()}/{turn}.json'
-    if not os.path.exists(p):
-        raise HTTPException(404, 'exam not found')
-    return p
+app = FastAPI(title='JLPT Dataset API', version='2.0.0')
 
-@app.get('/levels')
-def levels():
-    return json.load(open('json/index.json', encoding='utf-8'))
+
+@app.get('/health')
+def health():
+    return {'ok': True, 'version': '2.0.0'}
+
+
+@app.get('/exams')
+def exams(level: str = None, exam_type: str = None):
+    return list_exams(level=level, exam_type=exam_type)
+
 
 @app.get('/exam/{level}/{turn}')
 def exam(level: str, turn: str):
-    return json.load(open(exam_path(level, turn), encoding='utf-8'))
+    try:
+        return load_exam(level.lower(), turn)
+    except FileNotFoundError:
+        raise HTTPException(404, 'exam not found')
 
-@app.get('/exam/{level}/{turn}/quiz')
-def quiz(level: str, turn: str):
-    e = json.load(open(exam_path(level, turn), encoding='utf-8'))
-    s = random.choice(e['sections'])
-    q = random.choice(s['questions'])
-    return {
-        'level': e['level'], 'turn': e['turn'], 'section': s['key'],
-        'q_no': q['q_no'], 'mondai': q['mondai'], 'stem': q['stem'],
-        'options': [{'value': o['value'], 'text': o['text']} for o in q['options']],
-        'images': q['images'], 'audio': q['audio'],
-        'option_count': len(q['options']),
-    }
 
-@app.get('/answer/{level}/{turn}/{section}/{q_no}')
-def answer(level: str, turn: str, section: str, q_no: int):
-    e = json.load(open(exam_path(level, turn), encoding='utf-8'))
-    for s in e['sections']:
-        if s['key'] != section:
-            continue
+@app.get('/quiz')
+def quiz(level: str = None, section: str = None, category: str = None,
+         count: int = 1, audio: bool = False, image: bool = False,
+         exam_type: str = None, reveal: bool = False):
+    """Ambil N soal acak. Kunci hanya dikirim bila reveal=true."""
+    try:
+        qs = pick_questions(count=count, level=level, section=section,
+                            category=category, need_audio=audio,
+                            need_image=image, exam_type=exam_type)
+    except LookupError:
+        raise HTTPException(404, 'no question matches the filter')
+    return [to_quiz(q, reveal=reveal) for q in qs]
+
+
+@app.post('/quiz/{level}/{turn}/{q_id}/check')
+def answer(level: str, turn: str, q_id: str, picked: int):
+    exam = load_exam(level.lower(), turn)
+    for s in exam['sections']:
         for q in s['questions']:
-            if q['q_no'] == q_no:
-                return {'answer': q['answer'],
-                        'correct_text': q['options'][q['answer'] - 1]['text']}
+            if q['q_id'] == q_id:
+                return {'correct': check(q, picked), 'answer': q['answer'],
+                        'option_count': len(q['options'])}
     raise HTTPException(404, 'question not found')
+
 
 @app.get('/media/{path:path}')
 def media(path: str):
@@ -1065,14 +1181,47 @@ def media(path: str):
 # uvicorn main:app --reload
 ```
 
-Contoh pemakaian:
+Pemakaian:
 
 ```bash
-curl -s localhost:8000/levels | jq '.total_questions'          # 12581
-curl -s localhost:8000/exam/n3/201207 | jq '.total_questions'  # 102
-curl -s localhost:8000/exam/n3/201207/quiz | jq '{mondai, option_count}'
-curl -s -o audio.m4a localhost:8000/media/jlptn3aud/u201207/JLPTN3-201207-MD1%20(1).m4a
+# 5 soal N3, sertakan audio
+curl -s 'localhost:8000/quiz?level=n3&count=5&audio=true' | jq '.[0]'
+
+# soal listening dengan pembahasan lengkap
+curl -s 'localhost:8000/quiz?section=choukai&count=1&reveal=true' | jq
+
+# nilai jawaban
+curl -s -X POST 'localhost:8000/quiz/n3/201207/ck_1_1/check' -H 'Content-Type: application/json' -d '4'
+
+# ambil audio langsung
+curl -s -o audio.m4a \
+  'localhost:8000/media/jlptn3aud/u201207/JLPTN3-201207-MD1%20(1).m4a'
 ```
+
+### 9.7 Kerangka bot Diskord minimal (proses sendiri)
+
+Kalau tidak ingin hosting server HTTP, bot bisa memuat `jlpt_api` langsung:
+
+```python
+import os, sys
+os.chdir('/path/ke/jlpt-exam-full')
+sys.path.insert(0, 'examples')
+from jlpt_api import pick_questions, to_quiz
+
+qs = pick_questions(count=1, level='n3', need_audio=True, seed=None)
+quiz = to_quiz(qs[0])
+print(quiz['stem'], quiz['options'], quiz['audio'])
+```
+
+### 9.8 Tips operasional
+
+| Masalah | Solusi |
+|---|---|
+| Audio tidak terkirim | Periksa `available: true` **dan** `os.path.exists(a['local'])` |
+| Discord menolak file besar | Konversi ke Opus 32k (§8.5), satu per satu |
+| Kunci jawaban bocor | Jangan pernah kirim `q['answer']`; pakai `to_quiz()` lalu nilai di server |
+| Bot terasa lambat | `load_exam()` sudah cache di memori; jangan `json.load` ulang per request |
+| Perlu soal deterministik untuk tes | Pakai `seed=<int>` di `pick_questions()` |
 
 ---
 
